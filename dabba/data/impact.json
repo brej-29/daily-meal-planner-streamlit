@@ -1,0 +1,23 @@
+{
+ "homes": 100,
+ "days": 5,
+ "dabba": {
+  "at_risk": 707,
+  "lost": 266,
+  "bought": 13.6,
+  "meals": 7.6,
+  "saved_share": 0.623
+ },
+ "fancy": {
+  "at_risk": 707,
+  "lost": 339,
+  "bought": 14.9,
+  "meals": 7.6,
+  "saved_share": 0.52
+ },
+ "coverage": {
+  "homes": 150,
+  "cookbook": 96,
+  "with_improvising": 125
+ }
+}

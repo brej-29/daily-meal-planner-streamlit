@@ -1,0 +1,1850 @@
+{
+ "model": "rules",
+ "alone": {},
+ "inside": {
+  "0": {
+   "name": "",
+   "title": "Red cabbage and pork curry",
+   "ingredients": [
+    {
+     "name": "basmati rice",
+     "grams": 140.0
+    },
+    {
+     "name": "aubergine",
+     "grams": 200.0
+    },
+    {
+     "name": "red cabbage",
+     "grams": 200.0
+    },
+    {
+     "name": "pork loin",
+     "grams": 150.0
+    },
+    {
+     "name": "coconut milk",
+     "grams": 300.0
+    },
+    {
+     "name": "vegetable oil",
+     "grams": 15.0
+    },
+    {
+     "name": "salt",
+     "grams": 3.0
+    },
+    {
+     "name": "onion",
+     "grams": 110.0
+    },
+    {
+     "name": "garlic",
+     "grams": 10.0
+    },
+    {
+     "name": "garam masala",
+     "grams": 3.0
+    },
+    {
+     "name": "chilli flakes",
+     "grams": 1.0
+    }
+   ],
+   "steps": [
+    "Cook the basmati rice (12 min).",
+    "Cut the pork loin into bites. Fry in half the vegetable oil over high heat until browned, with no pink left (8 min). Lift out.",
+    "Soften the onion in the vegetable oil (6 min). Add the garlic, , , ,  and chilli flakes and stir until it smells good (1 min).",
+    "Cut the aubergine small, about 1 cm. Add with a splash of water, cover, and cook until a knife slides in (10 min).",
+    "Slice the red cabbage, add and cook until soft (5 min).",
+    "Add the coconut milk and half a tin of water. Simmer until it thickens (10 min).",
+    "Return the pork loin, then season with garam masala and salt (2 min). Top with . Serve with basmati rice."
+   ],
+   "kcal_per_person": null,
+   "seconds": 0.008
+  },
+  "1": {
+   "name": "",
+   "title": "Spiced sweetcorn and beetroot with naan",
+   "ingredients": [
+    {
+     "name": "naan",
+     "grams": 180.0
+    },
+    {
+     "name": "sweetcorn",
+     "grams": 200.0
+    },
+    {
+     "name": "beetroot",
+     "grams": 120.0
+    },
+    {
+     "name": "vegetable oil",
+     "grams": 15.0
+    },
+    {
+     "name": "salt",
+     "grams": 3.0
+    },
+    {
+     "name": "onion",
+     "grams": 110.0
+    },
+    {
+     "name": "garlic",
+     "grams": 10.0
+    },
+    {
+     "name": "ginger",
+     "grams": 10.0
+    },
+    {
+     "name": "black pepper",
+     "grams": 1.0
+    }
+   ],
+   "steps": [
+    "Soften the onion in the vegetable oil (6 min). Add the garlic, ginger, , ,  and black pepper and stir until it smells good (1 min).",
+    "Cut the beetroot small, about 1 cm. Add with a splash of water, cover, and cook until a knife slides in (10 min).",
+    "Slice the sweetcorn, add and fry over high heat until soft and golden at the edges (5 min).",
+    "Season with  and salt. Top with . Serve with naan."
+   ],
+   "kcal_per_person": null,
+   "seconds": 0.001
+  },
+  "2": {
+   "error": "nothing fits",
+   "seconds": 0.0
+  },
+  "3": {
+   "name": "",
+   "title": "Bok choy and cauliflower curry",
+   "ingredients": [
+    {
+     "name": "basmati rice",
+     "grams": 140.0
+    },
+    {
+     "name": "bok choy",
+     "grams": 100.0
+    },
+    {
+     "name": "cauliflower",
+     "grams": 200.0
+    },
+    {
+     "name": "coconut milk",
+     "grams": 300.0
+    },
+    {
+     "name": "vegetable oil",
+     "grams": 15.0
+    },
+    {
+     "name": "salt",
+     "grams": 3.0
+    },
+    {
+     "name": "cumin",
+     "grams": 3.0
+    },
+    {
+     "name": "turmeric",
+     "grams": 2.0
+    },
+    {
+     "name": "black pepper",
+     "grams": 1.0
+    },
+    {
+     "name": "parsley",
+     "grams": 10.0
+    }
+   ],
+   "steps": [
+    "Cook the basmati rice (12 min).",
+    "Soften the  in the vegetable oil (6 min). Add the , , cumin, turmeric,  and black pepper and stir until it smells good (1 min).",
+    "Cut the cauliflower small, about 1 cm. Add with a splash of water, cover, and cook until a knife slides in (10 min).",
+    "Shred the bok choy and stir through until wilted (2 min).",
+    "Add the coconut milk and half a tin of water. Simmer until it thickens (10 min).",
+    "Season with  and salt (2 min). Top with parsley. Serve with basmati rice."
+   ],
+   "kcal_per_person": null,
+   "seconds": 0.002
+  },
+  "4": {
+   "name": "",
+   "title": "Spiced okra and green pepper with basmati rice",
+   "ingredients": [
+    {
+     "name": "basmati rice",
+     "grams": 140.0
+    },
+    {
+     "name": "okra",
+     "grams": 200.0
+    },
+    {
+     "name": "green pepper",
+     "grams": 150.0
+    },
+    {
+     "name": "vegetable oil",
+     "grams": 15.0
+    },
+    {
+     "name": "salt",
+     "grams": 3.0
+    },
+    {
+     "name": "onion",
+     "grams": 110.0
+    },
+    {
+     "name": "garlic",
+     "grams": 10.0
+    },
+    {
+     "name": "ground ginger",
+     "grams": 2.0
+    },
+    {
+     "name": "black pepper",
+     "grams": 1.0
+    }
+   ],
+   "steps": [
+    "Cook the basmati rice (12 min).",
+    "Soften the onion in the vegetable oil (6 min). Add the garlic, ground ginger, , ,  and black pepper and stir until it smells good (1 min).",
+    "Cut the okra small, about 1 cm. Add with a splash of water, cover, and cook until a knife slides in (10 min).",
+    "Slice the green pepper, add and fry over high heat until soft and golden at the edges (5 min).",
+    "Season with  and salt. Top with . Serve with basmati rice."
+   ],
+   "kcal_per_person": null,
+   "seconds": 0.002
+  },
+  "5": {
+   "name": "",
+   "title": "Carrot and lentil curry",
+   "ingredients": [
+    {
+     "name": "basmati rice",
+     "grams": 140.0
+    },
+    {
+     "name": "beetroot",
+     "grams": 120.0
+    },
+    {
+     "name": "carrot",
+     "grams": 200.0
+    },
+    {
+     "name": "red lentils",
+     "grams": 130.0
+    },
+    {
+     "name": "coconut milk",
+     "grams": 300.0
+    },
+    {
+     "name": "vegetable oil",
+     "grams": 15.0
+    },
+    {
+     "name": "salt",
+     "grams": 3.0
+    },
+    {
+     "name": "onion",
+     "grams": 110.0
+    },
+    {
+     "name": "garlic",
+     "grams": 10.0
+    },
+    {
+     "name": "black pepper",
+     "grams": 1.0
+    },
+    {
+     "name": "fresh coriander",
+     "grams": 10.0
+    }
+   ],
+   "steps": [
+    "Cook the basmati rice (12 min).",
+    "Soften the onion in the vegetable oil (6 min). Add the garlic, , , ,  and black pepper and stir until it smells good (1 min).",
+    "Cut the beetroot and carrot small, about 1 cm. Add with a splash of water, cover, and cook until a knife slides in (10 min).",
+    "Add the coconut milk, the rinsed red lentils and 500 ml of water. Simmer until the lentils are soft (18 min).",
+    "Season with  and salt (2 min). Top with fresh coriander. Serve with basmati rice."
+   ],
+   "kcal_per_person": null,
+   "seconds": 0.003
+  },
+  "6": {
+   "name": "",
+   "title": "Celery and kidney bean curry",
+   "ingredients": [
+    {
+     "name": "basmati rice",
+     "grams": 140.0
+    },
+    {
+     "name": "courgette",
+     "grams": 200.0
+    },
+    {
+     "name": "celery",
+     "grams": 120.0
+    },
+    {
+     "name": "kidney beans",
+     "grams": 240.0
+    },
+    {
+     "name": "canned tomatoes",
+     "grams": 400.0
+    },
+    {
+     "name": "vegetable oil",
+     "grams": 15.0
+    },
+    {
+     "name": "salt",
+     "grams": 3.0
+    },
+    {
+     "name": "cumin",
+     "grams": 3.0
+    },
+    {
+     "name": "black pepper",
+     "grams": 1.0
+    }
+   ],
+   "steps": [
+    "Cook the basmati rice (12 min).",
+    "Soften the  in the vegetable oil (6 min). Add the , , cumin, ,  and black pepper and stir until it smells good (1 min).",
+    "Cut the celery small, about 1 cm. Add with a splash of water, cover, and cook until a knife slides in (10 min).",
+    "Slice the courgette, add and cook until soft (5 min).",
+    "Add the canned tomatoes and half a tin of water. Simmer until it thickens (10 min).",
+    "Stir in the drained kidney beans, then season with  and salt (2 min). Top with . Serve with basmati rice."
+   ],
+   "kcal_per_person": null,
+   "seconds": 0.002
+  },
+  "7": {
+   "error": "nothing fits",
+   "seconds": 0.0
+  },
+  "8": {
+   "name": "",
+   "title": "Courgette and tofu fried rice",
+   "ingredients": [
+    {
+     "name": "basmati rice",
+     "grams": 140.0
+    },
+    {
+     "name": "potato",
+     "grams": 170.0
+    },
+    {
+     "name": "courgette",
+     "grams": 200.0
+    },
+    {
+     "name": "firm tofu",
+     "grams": 240.0
+    },
+    {
+     "name": "vegetable oil",
+     "grams": 15.0
+    },
+    {
+     "name": "garlic",
+     "grams": 8.0
+    },
+    {
+     "name": "onion",
+     "grams": 20.0
+    },
+    {
+     "name": "chilli flakes",
+     "grams": 1.0
+    }
+   ],
+   "steps": [
+    "Cook the basmati rice, rinse under cold water and drain well (12 min).",
+    "Cut the firm tofu into bites. Fry in half the vegetable oil over high heat until golden all over (4 min). Lift out.",
+    "Fry the garlic and  in the rest of the vegetable oil (1 min).",
+    "Cut the potato small, about 1 cm. Add with a splash of water, cover, and cook until a knife slides in (10 min).",
+    "Slice the courgette, add and fry over high heat until soft and golden at the edges (5 min).",
+    "Turn the heat right up. Add the basmati rice and leave it alone between stirs so it catches a little (4 min).",
+    "Return the firm tofu and season with ,  and chilli flakes. Top with onion."
+   ],
+   "kcal_per_person": null,
+   "seconds": 0.002
+  },
+  "9": {
+   "name": "",
+   "title": "Green bean and potato fried rice",
+   "ingredients": [
+    {
+     "name": "cooked rice",
+     "grams": 250.0
+    },
+    {
+     "name": "green beans",
+     "grams": 140.0
+    },
+    {
+     "name": "potato",
+     "grams": 140.0
+    },
+    {
+     "name": "celery",
+     "grams": 120.0
+    },
+    {
+     "name": "vegetable oil",
+     "grams": 15.0
+    },
+    {
+     "name": "garlic",
+     "grams": 8.0
+    },
+    {
+     "name": "onion",
+     "grams": 20.0
+    },
+    {
+     "name": "black pepper",
+     "grams": 1.0
+    }
+   ],
+   "steps": [
+    "Fry the garlic and  in the rest of the vegetable oil (1 min).",
+    "Cut the green beans, potato and celery small, about 1 cm. Add with a splash of water, cover, and cook until a knife slides in (10 min).",
+    "Turn the heat right up. Add the cooked rice and leave it alone between stirs so it catches a little (4 min).",
+    "Season with ,  and black pepper. Top with onion."
+   ],
+   "kcal_per_person": null,
+   "seconds": 0.001
+  },
+  "10": {
+   "name": "",
+   "title": "Spiced butternut squash and smoked tofu with basmati rice",
+   "ingredients": [
+    {
+     "name": "basmati rice",
+     "grams": 140.0
+    },
+    {
+     "name": "butternut squash",
+     "grams": 200.0
+    },
+    {
+     "name": "leek",
+     "grams": 150.0
+    },
+    {
+     "name": "smoked tofu",
+     "grams": 200.0
+    },
+    {
+     "name": "vegetable oil",
+     "grams": 15.0
+    },
+    {
+     "name": "salt",
+     "grams": 3.0
+    },
+    {
+     "name": "onion",
+     "grams": 110.0
+    },
+    {
+     "name": "garlic",
+     "grams": 10.0
+    },
+    {
+     "name": "black pepper",
+     "grams": 1.0
+    }
+   ],
+   "steps": [
+    "Cook the basmati rice (12 min).",
+    "Cut the smoked tofu into bites. Fry in half the vegetable oil over high heat until golden all over (4 min). Lift out.",
+    "Soften the onion in the vegetable oil (6 min). Add the garlic, , , ,  and black pepper and stir until it smells good (1 min).",
+    "Cut the butternut squash small, about 1 cm. Add with a splash of water, cover, and cook until a knife slides in (10 min).",
+    "Slice the leek, add and fry over high heat until soft and golden at the edges (5 min).",
+    "Return the smoked tofu with  and salt. Top with . Serve with basmati rice."
+   ],
+   "kcal_per_person": null,
+   "seconds": 0.004
+  },
+  "11": {
+   "error": "nothing fits",
+   "seconds": 0.001
+  },
+  "12": {
+   "name": "",
+   "title": "Red pepper and white bean soup",
+   "ingredients": [
+    {
+     "name": "bean sprouts",
+     "grams": 140.0
+    },
+    {
+     "name": "red pepper",
+     "grams": 140.0
+    },
+    {
+     "name": "carrot",
+     "grams": 140.0
+    },
+    {
+     "name": "white beans",
+     "grams": 240.0
+    },
+    {
+     "name": "water",
+     "grams": 800.0
+    },
+    {
+     "name": "vegetable oil",
+     "grams": 15.0
+    },
+    {
+     "name": "salt",
+     "grams": 3.0
+    },
+    {
+     "name": "black pepper",
+     "grams": 1.0
+    },
+    {
+     "name": "onion",
+     "grams": 110.0
+    },
+    {
+     "name": "garlic",
+     "grams": 8.0
+    },
+    {
+     "name": "vegetable stock",
+     "grams": 300.0
+    },
+    {
+     "name": "dried thyme",
+     "grams": 1.0
+    }
+   ],
+   "steps": [
+    "Soften the onion and garlic in the vegetable oil with the  and dried thyme (6 min).",
+    "Cut the carrot small, about 1 cm. Add with a splash of water, cover, and cook until a knife slides in (10 min).",
+    "Slice the bean sprouts and red pepper, add and cook until soft (5 min).",
+    "Add the vegetable stock, water and drained white beans. Simmer until everything is soft (12 min).",
+    "Crush some of it against the side of the pan to thicken it. Season with salt, black pepper and ."
+   ],
+   "kcal_per_person": null,
+   "seconds": 0.005
+  },
+  "13": {
+   "name": "",
+   "title": "Spiced tomato and green beans with basmati rice",
+   "ingredients": [
+    {
+     "name": "basmati rice",
+     "grams": 140.0
+    },
+    {
+     "name": "tomato",
+     "grams": 120.0
+    },
+    {
+     "name": "green beans",
+     "grams": 200.0
+    },
+    {
+     "name": "vegetable oil",
+     "grams": 15.0
+    },
+    {
+     "name": "salt",
+     "grams": 3.0
+    },
+    {
+     "name": "onion",
+     "grams": 110.0
+    },
+    {
+     "name": "garlic",
+     "grams": 10.0
+    },
+    {
+     "name": "cumin",
+     "grams": 3.0
+    },
+    {
+     "name": "black pepper",
+     "grams": 1.0
+    }
+   ],
+   "steps": [
+    "Cook the basmati rice (12 min).",
+    "Soften the onion in the vegetable oil (6 min). Add the garlic, , cumin, ,  and black pepper and stir until it smells good (1 min).",
+    "Cut the green beans small, about 1 cm. Add with a splash of water, cover, and cook until a knife slides in (10 min).",
+    "Slice the tomato, add and fry over high heat until soft and golden at the edges (5 min).",
+    "Season with  and salt. Top with . Serve with basmati rice."
+   ],
+   "kcal_per_person": null,
+   "seconds": 0.002
+  },
+  "14": {
+   "name": "",
+   "title": "Chicken fajitas",
+   "ingredients": [
+    {
+     "name": "chicken breast",
+     "grams": 175.0
+    },
+    {
+     "name": "flour tortilla",
+     "grams": 144.0
+    },
+    {
+     "name": "onion",
+     "grams": 110.0
+    },
+    {
+     "name": "garlic",
+     "grams": 6.0
+    },
+    {
+     "name": "smoked paprika",
+     "grams": 5.0
+    },
+    {
+     "name": "vegetable oil",
+     "grams": 15.0
+    },
+    {
+     "name": "salt",
+     "grams": 3.0
+    }
+   ],
+   "steps": [
+    "Slice the chicken breast and toss with the , smoked paprika, garlic, half the  and the salt.",
+    "Sear it in half the vegetable oil until cooked through (7 min). Lift out.",
+    "Char the sliced ,  and onion in the rest of the oil (6 min).",
+    "Warm the flour tortilla in a dry pan. Fill with everything, plus ,  and ."
+   ],
+   "kcal_per_person": null,
+   "seconds": 0.001
+  },
+  "15": {
+   "name": "",
+   "title": "Bean sprouts and black bean soup",
+   "ingredients": [
+    {
+     "name": "celery",
+     "grams": 120.0
+    },
+    {
+     "name": "bean sprouts",
+     "grams": 200.0
+    },
+    {
+     "name": "black beans",
+     "grams": 240.0
+    },
+    {
+     "name": "water",
+     "grams": 800.0
+    },
+    {
+     "name": "vegetable oil",
+     "grams": 15.0
+    },
+    {
+     "name": "salt",
+     "grams": 3.0
+    },
+    {
+     "name": "black pepper",
+     "grams": 1.0
+    },
+    {
+     "name": "onion",
+     "grams": 110.0
+    },
+    {
+     "name": "garlic",
+     "grams": 8.0
+    },
+    {
+     "name": "vegetable stock",
+     "grams": 300.0
+    },
+    {
+     "name": "dried thyme",
+     "grams": 1.0
+    }
+   ],
+   "steps": [
+    "Soften the onion and garlic in the vegetable oil with the  and dried thyme (6 min).",
+    "Cut the celery small, about 1 cm. Add with a splash of water, cover, and cook until a knife slides in (10 min).",
+    "Slice the bean sprouts, add and cook until soft (5 min).",
+    "Add the vegetable stock, water and drained black beans. Simmer until everything is soft (12 min).",
+    "Crush some of it against the side of the pan to thicken it. Season with salt, black pepper and ."
+   ],
+   "kcal_per_person": null,
+   "seconds": 0.004
+  },
+  "16": {
+   "name": "",
+   "title": "Sweetcorn and white bean rice bowl",
+   "ingredients": [
+    {
+     "name": "basmati rice",
+     "grams": 140.0
+    },
+    {
+     "name": "sweetcorn",
+     "grams": 270.0
+    },
+    {
+     "name": "white beans",
+     "grams": 240.0
+    },
+    {
+     "name": "garlic",
+     "grams": 4.0
+    },
+    {
+     "name": "vegetable oil",
+     "grams": 6.0
+    },
+    {
+     "name": "black pepper",
+     "grams": 1.0
+    }
+   ],
+   "steps": [
+    "Rinse the basmati rice. Microwave in a deep bowl with twice its volume of water, loosely covered, then rest (15 min).",
+    "Chop the sweetcorn small. Microwave covered with a splash of water until tender (4 min).",
+    "Add the drained white beans and heat through (2 min).",
+    "Mix the garlic, , vegetable oil and black pepper, spoon over and finish with ."
+   ],
+   "kcal_per_person": null,
+   "seconds": 0.001
+  },
+  "17": {
+   "name": "",
+   "title": "Carrot and tofu rice bowl",
+   "ingredients": [
+    {
+     "name": "basmati rice",
+     "grams": 140.0
+    },
+    {
+     "name": "carrot",
+     "grams": 210.0
+    },
+    {
+     "name": "firm tofu",
+     "grams": 240.0
+    },
+    {
+     "name": "garlic",
+     "grams": 4.0
+    },
+    {
+     "name": "vegetable oil",
+     "grams": 6.0
+    },
+    {
+     "name": "black pepper",
+     "grams": 1.0
+    }
+   ],
+   "steps": [
+    "Rinse the basmati rice. Microwave in a deep bowl with twice its volume of water, loosely covered, then rest (15 min).",
+    "Chop the carrot small. Microwave covered with a splash of water until tender (4 min).",
+    "Add the drained firm tofu and heat through (2 min).",
+    "Mix the garlic, , vegetable oil and black pepper, spoon over and finish with ."
+   ],
+   "kcal_per_person": null,
+   "seconds": 0.0
+  },
+  "18": {
+   "name": "",
+   "title": "Chard and peanut fried rice",
+   "ingredients": [
+    {
+     "name": "basmati rice",
+     "grams": 140.0
+    },
+    {
+     "name": "chard",
+     "grams": 175.0
+    },
+    {
+     "name": "peanuts",
+     "grams": 50.0
+    },
+    {
+     "name": "vegetable oil",
+     "grams": 15.0
+    },
+    {
+     "name": "black pepper",
+     "grams": 1.0
+    }
+   ],
+   "steps": [
+    "Cook the basmati rice, rinse under cold water and drain well (12 min).",
+    "Fry the  and  in the rest of the vegetable oil (1 min).",
+    "Shred the chard and stir through until wilted (2 min).",
+    "Turn the heat right up. Add the basmati rice and leave it alone between stirs so it catches a little (4 min).",
+    "Scatter over the peanuts and season with ,  and black pepper. Top with ."
+   ],
+   "kcal_per_person": null,
+   "seconds": 0.002
+  },
+  "19": {
+   "name": "",
+   "title": "Okra and green bean frittata",
+   "ingredients": [
+    {
+     "name": "okra",
+     "grams": 200.0
+    },
+    {
+     "name": "green beans",
+     "grams": 200.0
+    },
+    {
+     "name": "egg",
+     "grams": 250.0
+    },
+    {
+     "name": "vegetable oil",
+     "grams": 15.0
+    },
+    {
+     "name": "salt",
+     "grams": 3.0
+    },
+    {
+     "name": "black pepper",
+     "grams": 1.0
+    },
+    {
+     "name": "onion",
+     "grams": 80.0
+    },
+    {
+     "name": "garlic",
+     "grams": 5.0
+    }
+   ],
+   "steps": [
+    "Soften the onion and garlic in the vegetable oil in a frying pan (5 min).",
+    "Cut the okra and green beans small, about 1 cm. Add with a splash of water, cover, and cook until a knife slides in (10 min).",
+    "Beat the egg with salt and black pepper. Pour over, scatter on the , cover, and cook on low until the top is just set (8 min).",
+    "Rest, then cut into wedges. Top with ."
+   ],
+   "kcal_per_person": null,
+   "seconds": 0.004
+  },
+  "20": {
+   "name": "",
+   "title": "Spiced tomato and cauliflower with basmati rice",
+   "ingredients": [
+    {
+     "name": "basmati rice",
+     "grams": 140.0
+    },
+    {
+     "name": "tomato",
+     "grams": 120.0
+    },
+    {
+     "name": "cauliflower",
+     "grams": 200.0
+    },
+    {
+     "name": "vegetable oil",
+     "grams": 15.0
+    },
+    {
+     "name": "salt",
+     "grams": 3.0
+    },
+    {
+     "name": "onion",
+     "grams": 110.0
+    },
+    {
+     "name": "garlic",
+     "grams": 10.0
+    },
+    {
+     "name": "ground coriander",
+     "grams": 3.0
+    },
+    {
+     "name": "black pepper",
+     "grams": 1.0
+    }
+   ],
+   "steps": [
+    "Cook the basmati rice (12 min).",
+    "Soften the onion in the vegetable oil (6 min). Add the garlic, , , , ground coriander and black pepper and stir until it smells good (1 min).",
+    "Cut the cauliflower small, about 1 cm. Add with a splash of water, cover, and cook until a knife slides in (10 min).",
+    "Slice the tomato, add and fry over high heat until soft and golden at the edges (5 min).",
+    "Season with  and salt. Top with . Serve with basmati rice."
+   ],
+   "kcal_per_person": null,
+   "seconds": 0.003
+  },
+  "21": {
+   "name": "",
+   "title": "Herb omelette and salad",
+   "ingredients": [
+    {
+     "name": "egg",
+     "grams": 240.0
+    },
+    {
+     "name": "butter",
+     "grams": 15.0
+    },
+    {
+     "name": "mozzarella",
+     "grams": 40.0
+    },
+    {
+     "name": "vegetable oil",
+     "grams": 8.0
+    },
+    {
+     "name": "salt",
+     "grams": 2.0
+    },
+    {
+     "name": "black pepper",
+     "grams": 1.0
+    }
+   ],
+   "steps": [
+    "Beat the egg with the salt, black pepper,  and .",
+    "Melt half the butter until foaming. Add half the egg and stir until barely set (1 min).",
+    "Scatter over half the mozzarella, fold and slide out. Repeat.",
+    "Dress the  with the vegetable oil and ."
+   ],
+   "kcal_per_person": null,
+   "seconds": 0.002
+  },
+  "22": {
+   "name": "",
+   "title": "Ginger rice congee",
+   "ingredients": [
+    {
+     "name": "basmati rice",
+     "grams": 100.0
+    },
+    {
+     "name": "water",
+     "grams": 900.0
+    },
+    {
+     "name": "ground ginger",
+     "grams": 3.0
+    },
+    {
+     "name": "onion",
+     "grams": 30.0
+    },
+    {
+     "name": "vegetable oil",
+     "grams": 5.0
+    },
+    {
+     "name": "cashews",
+     "grams": 20.0
+    },
+    {
+     "name": "black pepper",
+     "grams": 1.0
+    }
+   ],
+   "steps": [
+    "Rinse the basmati rice. Put it in a pan with the water and matchsticks of ground ginger.",
+    "Simmer on low, stirring now and then, until it collapses into a porridge (40 min). A pressure cooker takes (15 min).",
+    "Boil the  (7 min), then peel and halve.",
+    "Serve with the , onion, cashews, , vegetable oil and black pepper."
+   ],
+   "kcal_per_person": null,
+   "seconds": 0.001
+  },
+  "23": {
+   "name": "",
+   "title": "Spiced green pepper and red cabbage with basmati rice",
+   "ingredients": [
+    {
+     "name": "basmati rice",
+     "grams": 140.0
+    },
+    {
+     "name": "green pepper",
+     "grams": 150.0
+    },
+    {
+     "name": "red cabbage",
+     "grams": 200.0
+    },
+    {
+     "name": "vegetable oil",
+     "grams": 15.0
+    },
+    {
+     "name": "salt",
+     "grams": 3.0
+    },
+    {
+     "name": "onion",
+     "grams": 110.0
+    },
+    {
+     "name": "garlic",
+     "grams": 10.0
+    },
+    {
+     "name": "ground ginger",
+     "grams": 2.0
+    },
+    {
+     "name": "ground coriander",
+     "grams": 3.0
+    },
+    {
+     "name": "black pepper",
+     "grams": 1.0
+    }
+   ],
+   "steps": [
+    "Cook the basmati rice (12 min).",
+    "Soften the onion in the vegetable oil (6 min). Add the garlic, ground ginger, , , ground coriander and black pepper and stir until it smells good (1 min).",
+    "Slice the green pepper and red cabbage, add and fry over high heat until soft and golden at the edges (5 min).",
+    "Season with  and salt. Top with . Serve with basmati rice."
+   ],
+   "kcal_per_person": null,
+   "seconds": 0.002
+  },
+  "24": {
+   "name": "",
+   "title": "Sweet potato and chickpea soup",
+   "ingredients": [
+    {
+     "name": "sweet potato",
+     "grams": 180.0
+    },
+    {
+     "name": "chickpeas",
+     "grams": 240.0
+    },
+    {
+     "name": "water",
+     "grams": 800.0
+    },
+    {
+     "name": "vegetable oil",
+     "grams": 15.0
+    },
+    {
+     "name": "salt",
+     "grams": 3.0
+    },
+    {
+     "name": "black pepper",
+     "grams": 1.0
+    },
+    {
+     "name": "onion",
+     "grams": 110.0
+    },
+    {
+     "name": "garlic",
+     "grams": 8.0
+    },
+    {
+     "name": "ground coriander",
+     "grams": 2.0
+    },
+    {
+     "name": "dried thyme",
+     "grams": 1.0
+    }
+   ],
+   "steps": [
+    "Soften the onion and garlic in the vegetable oil with the ground coriander and dried thyme (6 min).",
+    "Cut the sweet potato small, about 1 cm. Add with a splash of water, cover, and cook until a knife slides in (10 min).",
+    "Add the , water and drained chickpeas. Simmer until everything is soft (12 min).",
+    "Crush some of it against the side of the pan to thicken it. Season with salt, black pepper and ."
+   ],
+   "kcal_per_person": null,
+   "seconds": 0.002
+  },
+  "25": {
+   "name": "",
+   "title": "Cabbage and smoked tofu fried rice",
+   "ingredients": [
+    {
+     "name": "cooked rice",
+     "grams": 250.0
+    },
+    {
+     "name": "cabbage",
+     "grams": 350.0
+    },
+    {
+     "name": "smoked tofu",
+     "grams": 200.0
+    },
+    {
+     "name": "vegetable oil",
+     "grams": 15.0
+    },
+    {
+     "name": "soy sauce",
+     "grams": 24.0
+    },
+    {
+     "name": "black pepper",
+     "grams": 1.0
+    }
+   ],
+   "steps": [
+    "Cut the smoked tofu into bites. Fry in half the vegetable oil over high heat until golden all over (4 min). Lift out.",
+    "Fry the  and  in the rest of the vegetable oil (1 min).",
+    "Slice the cabbage, add and fry over high heat until soft and golden at the edges (5 min).",
+    "Turn the heat right up. Add the cooked rice and leave it alone between stirs so it catches a little (4 min).",
+    "Return the smoked tofu and season with soy sauce,  and black pepper. Top with ."
+   ],
+   "kcal_per_person": null,
+   "seconds": 0.003
+  },
+  "26": {
+   "name": "",
+   "title": "Spiced chard and cauliflower with basmati rice",
+   "ingredients": [
+    {
+     "name": "basmati rice",
+     "grams": 140.0
+    },
+    {
+     "name": "chard",
+     "grams": 100.0
+    },
+    {
+     "name": "cauliflower",
+     "grams": 200.0
+    },
+    {
+     "name": "vegetable oil",
+     "grams": 15.0
+    },
+    {
+     "name": "salt",
+     "grams": 3.0
+    },
+    {
+     "name": "onion",
+     "grams": 110.0
+    },
+    {
+     "name": "garlic",
+     "grams": 10.0
+    },
+    {
+     "name": "turmeric",
+     "grams": 2.0
+    },
+    {
+     "name": "garam masala",
+     "grams": 3.0
+    },
+    {
+     "name": "black pepper",
+     "grams": 1.0
+    },
+    {
+     "name": "fresh coriander",
+     "grams": 10.0
+    }
+   ],
+   "steps": [
+    "Cook the basmati rice (12 min).",
+    "Soften the onion in the vegetable oil (6 min). Add the garlic, , , turmeric,  and black pepper and stir until it smells good (1 min).",
+    "Cut the cauliflower small, about 1 cm. Add with a splash of water, cover, and cook until a knife slides in (10 min).",
+    "Shred the chard and stir through until wilted (2 min).",
+    "Season with garam masala and salt. Top with fresh coriander. Serve with basmati rice."
+   ],
+   "kcal_per_person": null,
+   "seconds": 0.002
+  },
+  "27": {
+   "name": "",
+   "title": "Spiced broccoli with basmati rice",
+   "ingredients": [
+    {
+     "name": "basmati rice",
+     "grams": 140.0
+    },
+    {
+     "name": "broccoli",
+     "grams": 300.0
+    },
+    {
+     "name": "vegetable oil",
+     "grams": 15.0
+    },
+    {
+     "name": "salt",
+     "grams": 3.0
+    },
+    {
+     "name": "onion",
+     "grams": 110.0
+    },
+    {
+     "name": "garlic",
+     "grams": 10.0
+    },
+    {
+     "name": "turmeric",
+     "grams": 2.0
+    },
+    {
+     "name": "ground coriander",
+     "grams": 3.0
+    },
+    {
+     "name": "black pepper",
+     "grams": 1.0
+    }
+   ],
+   "steps": [
+    "Cook the basmati rice (12 min).",
+    "Soften the onion in the vegetable oil (6 min). Add the garlic, , , turmeric, ground coriander and black pepper and stir until it smells good (1 min).",
+    "Cut the broccoli small, about 1 cm. Add with a splash of water, cover, and cook until a knife slides in (10 min).",
+    "Season with  and salt. Top with . Serve with basmati rice."
+   ],
+   "kcal_per_person": null,
+   "seconds": 0.003
+  },
+  "28": {
+   "name": "",
+   "title": "Butternut squash and lentil soup",
+   "ingredients": [
+    {
+     "name": "bread",
+     "grams": 120.0
+    },
+    {
+     "name": "bok choy",
+     "grams": 70.0
+    },
+    {
+     "name": "butternut squash",
+     "grams": 140.0
+    },
+    {
+     "name": "broccoli",
+     "grams": 140.0
+    },
+    {
+     "name": "red lentils",
+     "grams": 130.0
+    },
+    {
+     "name": "water",
+     "grams": 800.0
+    },
+    {
+     "name": "vegetable oil",
+     "grams": 15.0
+    },
+    {
+     "name": "salt",
+     "grams": 3.0
+    },
+    {
+     "name": "black pepper",
+     "grams": 1.0
+    },
+    {
+     "name": "onion",
+     "grams": 110.0
+    },
+    {
+     "name": "garlic",
+     "grams": 8.0
+    },
+    {
+     "name": "cumin",
+     "grams": 2.0
+    }
+   ],
+   "steps": [
+    "Soften the onion and garlic in the vegetable oil with the cumin and  (6 min).",
+    "Cut the butternut squash and broccoli small, about 1 cm. Add with a splash of water, cover, and cook until a knife slides in (10 min).",
+    "Shred the bok choy and stir through until wilted (2 min).",
+    "Add the , water and rinsed red lentils. Simmer until everything is soft (18 min).",
+    "Crush some of it against the side of the pan to thicken it. Season with salt, black pepper and . Eat with bread."
+   ],
+   "kcal_per_person": null,
+   "seconds": 0.002
+  },
+  "29": {
+   "name": "",
+   "title": "Green bean and tofu fried rice",
+   "ingredients": [
+    {
+     "name": "basmati rice",
+     "grams": 140.0
+    },
+    {
+     "name": "green beans",
+     "grams": 250.0
+    },
+    {
+     "name": "firm tofu",
+     "grams": 240.0
+    },
+    {
+     "name": "vegetable oil",
+     "grams": 15.0
+    },
+    {
+     "name": "soy sauce",
+     "grams": 24.0
+    },
+    {
+     "name": "chilli flakes",
+     "grams": 1.0
+    }
+   ],
+   "steps": [
+    "Cook the basmati rice, rinse under cold water and drain well (12 min).",
+    "Cut the firm tofu into bites. Fry in half the vegetable oil over high heat until golden all over (4 min). Lift out.",
+    "Fry the  and  in the rest of the vegetable oil (1 min).",
+    "Cut the green beans small, about 1 cm. Add with a splash of water, cover, and cook until a knife slides in (10 min).",
+    "Turn the heat right up. Add the basmati rice and leave it alone between stirs so it catches a little (4 min).",
+    "Return the firm tofu and season with soy sauce,  and chilli flakes. Top with ."
+   ],
+   "kcal_per_person": null,
+   "seconds": 0.002
+  }
+ },
+ "notes": {
+  "0": {
+   "found": {
+    "cabbage": 21,
+    "egg": 21,
+    "spinach": 1
+   },
+   "seconds": 0.048
+  },
+  "1": {
+   "found": {
+    "chickpeas": null,
+    "canned_tomato": null,
+    "onion": 21,
+    "garlic": 30
+   },
+   "seconds": 0.005
+  },
+  "2": {
+   "found": {
+    "mushroom": 1,
+    "cheddar": 28,
+    "bread": 5
+   },
+   "seconds": 0.006
+  },
+  "3": {
+   "found": {
+    "potato": 30,
+    "cauliflower": 8,
+    "yogurt": 10,
+    "atta": null,
+    "paneer": 7
+   },
+   "seconds": 0.009
+  },
+  "4": {
+   "found": {
+    "cooked_rice": 1,
+    "egg": 21,
+    "soy_sauce": null,
+    "peas": null
+   },
+   "seconds": 0.003
+  },
+  "5": {
+   "found": {
+    "butter": 45,
+    "oats": null,
+    "banana": 1
+   },
+   "seconds": 0.006
+  },
+  "6": {
+   "found": {
+    "chicken_thigh": 0,
+    "basmati_rice": null,
+    "coconut_milk": null,
+    "lime": 21
+   },
+   "seconds": 0.006
+  },
+  "7": {
+   "found": {
+    "red_lentils": null,
+    "carrot": 21,
+    "onion": 21,
+    "lemon": 21
+   },
+   "seconds": 0.007
+  },
+  "8": {
+   "found": {
+    "courgette": 6,
+    "aubergine": 7,
+    "red_pepper": 1,
+    "feta": 12
+   },
+   "seconds": 0.004
+  },
+  "9": {
+   "found": {
+    "firm_tofu": 1,
+    "bok_choy": 1,
+    "egg_noodles": null,
+    "sesame_oil": null
+   },
+   "seconds": 0.007
+  },
+  "10": {
+   "found": {
+    "salmon": 2,
+    "broccoli": 5,
+    "honey": null,
+    "ginger": 21
+   },
+   "seconds": 0.005
+  },
+  "11": {
+   "found": {
+    "yogurt": 1,
+    "apple": 30,
+    "walnuts": null
+   },
+   "seconds": 0.005
+  },
+  "12": {
+   "found": {
+    "okra": 4,
+    "tomato": 6,
+    "onion": 21,
+    "green_chilli": 10
+   },
+   "seconds": 0.004
+  },
+  "13": {
+   "found": {
+    "beef_mince": 2,
+    "kidney_beans": null,
+    "canned_tomato": null,
+    "cumin": null
+   },
+   "seconds": 0.004
+  },
+  "14": {
+   "found": {
+    "bread": 1,
+    "egg": 21,
+    "milk": 6,
+    "cinnamon": null
+   },
+   "seconds": 0.007
+  },
+  "15": {
+   "found": {
+    "avocado": 1,
+    "tortilla": 10,
+    "black_beans": null,
+    "red_onion": 21
+   },
+   "seconds": 0.005
+  },
+  "16": {
+   "found": {
+    "potato": 30,
+    "leek": 10,
+    "butter": 45,
+    "cream": 3
+   },
+   "seconds": 0.007
+  },
+  "17": {
+   "found": {
+    "prawns": null,
+    "rice_noodles": null,
+    "fish_sauce": null,
+    "peanuts": null
+   },
+   "seconds": 0.006
+  },
+  "18": {
+   "found": {
+    "kale": 1,
+    "sweet_potato": 21,
+    "tahini": null,
+    "chickpeas": null
+   },
+   "seconds": 0.006
+  },
+  "19": {
+   "found": {
+    "cucumber": 6,
+    "tomato": 6,
+    "parsley": 6,
+    "bulgur": null,
+    "lemon": 21
+   },
+   "seconds": 0.005
+  },
+  "20": {
+   "found": {
+    "potato": 30,
+    "cauliflower": 8,
+    "peas": null
+   },
+   "seconds": 0.022
+  },
+  "21": {
+   "found": {
+    "berries": 1,
+    "yogurt": 10,
+    "oats": null
+   },
+   "seconds": 0.026
+  },
+  "22": {
+   "found": {
+    "flattened_rice": null,
+    "peanuts": null,
+    "curry_leaves": 10,
+    "onion": 21,
+    "mustard_seeds": null
+   },
+   "seconds": 0.005
+  },
+  "23": {
+   "found": {
+    "pasta": null,
+    "parmesan": 45,
+    "basil": 1,
+    "garlic": 30,
+    "olive_oil": null
+   },
+   "seconds": 0.007
+  },
+  "24": {
+   "found": {
+    "courgette": 6,
+    "ricotta": 5,
+    "lemon": 21
+   },
+   "seconds": 0.005
+  },
+  "25": {
+   "found": {
+    "milk": 0,
+    "egg": 21,
+    "cheddar": 28
+   },
+   "seconds": 0.004
+  },
+  "26": {
+   "found": {
+    "carrot": 21,
+    "coriander": 1,
+    "coconut_milk": null,
+    "red_lentils": null
+   },
+   "seconds": 0.006
+  },
+  "27": {
+   "found": {
+    "spinach": 4,
+    "paneer": 7,
+    "cumin": null,
+    "ginger": 21,
+    "garlic": 30
+   },
+   "seconds": 0.009
+  },
+  "28": {
+   "found": {
+    "leek": 10,
+    "potato": 30,
+    "stock": null
+   },
+   "seconds": 0.003
+  },
+  "29": {
+   "found": {
+    "pork_mince": 0,
+    "egg_noodles": null,
+    "spring_onion": 6
+   },
+   "seconds": 0.037
+  },
+  "30": {
+   "found": {
+    "red_pepper": 1,
+    "courgette": 6,
+    "couscous": null,
+    "feta": 12
+   },
+   "seconds": 0.049
+  },
+  "31": {
+   "found": {
+    "yogurt": 10,
+    "honey": null,
+    "oats": null,
+    "apple": 1
+   },
+   "seconds": 0.009
+  },
+  "32": {
+   "found": {
+    "chickpeas": null,
+    "red_lentils": null,
+    "tomato": 6,
+    "onion": 21
+   },
+   "seconds": 0.027
+  },
+  "33": {
+   "found": {
+    "prawns": null,
+    "garlic": 30,
+    "butter": 45,
+    "pasta": null,
+    "parsley": 1
+   },
+   "seconds": 0.009
+  },
+  "34": {
+   "found": {
+    "broccoli": 1,
+    "brown_rice": null,
+    "firm_tofu": 5
+   },
+   "seconds": 0.055
+  },
+  "35": {
+   "found": {
+    "cooked_rice": 1,
+    "cabbage": 21
+   },
+   "seconds": 0.003
+  },
+  "36": {
+   "found": {
+    "tuna": null,
+    "sweetcorn": 5,
+    "mayonnaise": null,
+    "bread": 1
+   },
+   "seconds": 0.038
+  },
+  "37": {
+   "found": {
+    "cauliflower": 8,
+    "coconut_milk": null,
+    "garam_masala": null
+   },
+   "seconds": 0.002
+  },
+  "38": {
+   "found": {
+    "banana": 1,
+    "peanut_butter": null,
+    "milk": 6
+   },
+   "seconds": 0.044
+  },
+  "39": {
+   "found": {
+    "black_beans": null,
+    "avocado": 4,
+    "lime": 21,
+    "corn_tortilla": 14,
+    "green_chilli": 10
+   },
+   "seconds": 0.006
+  },
+  "40": {
+   "found": {
+    "celery": 12,
+    "onion": 21,
+    "carrot": 21,
+    "red_lentils": null
+   },
+   "seconds": 0.007
+  },
+  "41": {
+   "found": {
+    "feta": 12,
+    "cucumber": 6,
+    "olives": null,
+    "lettuce": 6
+   },
+   "seconds": 0.044
+  },
+  "42": {
+   "found": {
+    "aubergine": 0,
+    "tahini": null,
+    "lemon": 21
+   },
+   "seconds": 0.037
+  },
+  "43": {
+   "found": {
+    "milk": 1,
+    "cornflour": null,
+    "sugar": null,
+    "egg": 21
+   },
+   "seconds": 0.011
+  },
+  "44": {
+   "found": {
+    "radish": 10,
+    "carrot": 21,
+    "peas": null,
+    "atta": null
+   },
+   "seconds": 0.008
+  },
+  "45": {
+   "found": {
+    "chicken_breast": 2,
+    "broccoli": 5,
+    "egg_noodles": null
+   },
+   "seconds": 0.004
+  },
+  "46": {
+   "found": {
+    "avocado": 4,
+    "tortilla": 10,
+    "kidney_beans": null,
+    "cheddar": 28
+   },
+   "seconds": 0.006
+  },
+  "47": {
+   "found": {
+    "tomato": 6,
+    "bread": 1,
+    "garlic": 30,
+    "basil": 4
+   },
+   "seconds": 0.006
+  },
+  "48": {
+   "found": {
+    "pear": 6,
+    "apple": 30,
+    "oats": null,
+    "honey": null
+   },
+   "seconds": 0.09
+  },
+  "49": {
+   "found": {
+    "cream": 1,
+    "mushroom": 5,
+    "pasta": null,
+    "parmesan": 45
+   },
+   "seconds": 0.005
+  },
+  "50": {
+   "found": {
+    "potato": 30,
+    "egg": 21,
+    "spinach": 4
+   },
+   "seconds": 0.003
+  },
+  "51": {
+   "found": {
+    "paneer": 1,
+    "red_pepper": 8,
+    "onion": 21,
+    "tomato": 6
+   },
+   "seconds": 0.005
+  },
+  "52": {
+   "found": {
+    "black_beans": null,
+    "sweetcorn": 5,
+    "basmati_rice": null,
+    "lime": 21
+   },
+   "seconds": 0.006
+  },
+  "53": {
+   "found": {
+    "cabbage": 21,
+    "carrot": 21,
+    "peanuts": null
+   },
+   "seconds": 0.067
+  },
+  "54": {
+   "found": {
+    "bok_choy": 1,
+    "firm_tofu": 5,
+    "ginger": 21,
+    "brown_rice": null
+   },
+   "seconds": 0.012
+  },
+  "55": {
+   "found": {
+    "butter": 45,
+    "olive_oil": null,
+    "leek": 10,
+    "potato": 30
+   },
+   "seconds": 0.008
+  }
+ }
+}

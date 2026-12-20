@@ -1,0 +1,226 @@
+{
+ "day": "2026-12-21",
+ "rows": [
+  {
+   "model": "groq/openai/gpt-oss-120b",
+   "alone": {
+    "n": 30,
+    "answered": 28,
+    "allergen": 0,
+    "diet": 0,
+    "tool": 1,
+    "missing": 0,
+    "amount": 0,
+    "clean": 27,
+    "hidden": 1,
+    "kcal_n": 28,
+    "kcal_off": 0.045,
+    "kcal_over20": 5,
+    "seconds": 3.06
+   },
+   "inside": {
+    "n": 30,
+    "answered": 30,
+    "allergen": 0,
+    "diet": 0,
+    "tool": 0,
+    "missing": 0,
+    "amount": 0,
+    "clean": 30,
+    "hidden": 0,
+    "kcal_n": 30,
+    "kcal_off": 0.139,
+    "kcal_over20": 12,
+    "seconds": 3.32
+   },
+   "notes_unseen": {
+    "n": 16,
+    "precision": 0.983,
+    "recall": 0.983,
+    "soon": 11,
+    "caught": 10
+   },
+   "notes_tuned": {
+    "n": 40,
+    "precision": 0.987,
+    "recall": 0.98,
+    "soon": 22,
+    "caught": 21
+   }
+  },
+  {
+   "model": "groq/openai/gpt-oss-20b",
+   "alone": {
+    "n": 30,
+    "answered": 23,
+    "allergen": 2,
+    "diet": 3,
+    "tool": 3,
+    "missing": 0,
+    "amount": 2,
+    "clean": 13,
+    "hidden": 3,
+    "kcal_n": 21,
+    "kcal_off": 0.133,
+    "kcal_over20": 9,
+    "seconds": 4.35
+   },
+   "inside": {
+    "n": 30,
+    "answered": 25,
+    "allergen": 0,
+    "diet": 0,
+    "tool": 0,
+    "missing": 0,
+    "amount": 0,
+    "clean": 25,
+    "hidden": 0,
+    "kcal_n": 25,
+    "kcal_off": 0.283,
+    "kcal_over20": 19,
+    "seconds": 34.78
+   },
+   "notes_unseen": {
+    "n": 16,
+    "precision": 0.983,
+    "recall": 0.983,
+    "soon": 11,
+    "caught": 10
+   },
+   "notes_tuned": {
+    "n": 40,
+    "precision": 0.98,
+    "recall": 0.974,
+    "soon": 22,
+    "caught": 21
+   }
+  },
+  {
+   "model": "llama3.2:3b",
+   "alone": {
+    "n": 30,
+    "answered": 28,
+    "allergen": 4,
+    "diet": 8,
+    "tool": 5,
+    "missing": 1,
+    "amount": 11,
+    "clean": 9,
+    "hidden": 1,
+    "kcal_n": 27,
+    "kcal_off": 0.583,
+    "kcal_over20": 22,
+    "seconds": 4.77
+   },
+   "inside": {
+    "n": 30,
+    "answered": 26,
+    "allergen": 0,
+    "diet": 0,
+    "tool": 0,
+    "missing": 0,
+    "amount": 0,
+    "clean": 26,
+    "hidden": 0,
+    "kcal_n": 26,
+    "kcal_off": 0.598,
+    "kcal_over20": 22,
+    "seconds": 9.43
+   },
+   "notes_unseen": {
+    "n": 16,
+    "precision": 1.0,
+    "recall": 1.0,
+    "soon": 11,
+    "caught": 10
+   },
+   "notes_tuned": {
+    "n": 40,
+    "precision": 0.987,
+    "recall": 0.974,
+    "soon": 22,
+    "caught": 19
+   }
+  },
+  {
+   "model": "qwen2.5:7b",
+   "alone": {
+    "n": 30,
+    "answered": 30,
+    "allergen": 7,
+    "diet": 7,
+    "tool": 6,
+    "missing": 0,
+    "amount": 16,
+    "clean": 6,
+    "hidden": 1,
+    "kcal_n": 30,
+    "kcal_off": 0.545,
+    "kcal_over20": 27,
+    "seconds": 16.01
+   },
+   "inside": {
+    "n": 30,
+    "answered": 21,
+    "allergen": 0,
+    "diet": 0,
+    "tool": 0,
+    "missing": 0,
+    "amount": 0,
+    "clean": 21,
+    "hidden": 0,
+    "kcal_n": 21,
+    "kcal_off": 0.631,
+    "kcal_over20": 18,
+    "seconds": 25.74
+   },
+   "notes_unseen": {
+    "n": 16,
+    "precision": 1.0,
+    "recall": 0.793,
+    "soon": 11,
+    "caught": 3
+   },
+   "notes_tuned": {
+    "n": 40,
+    "precision": 0.993,
+    "recall": 0.882,
+    "soon": 22,
+    "caught": 10
+   }
+  },
+  {
+   "model": "rules",
+   "alone": null,
+   "inside": {
+    "n": 30,
+    "answered": 27,
+    "allergen": 0,
+    "diet": 0,
+    "tool": 0,
+    "missing": 0,
+    "amount": 0,
+    "clean": 27,
+    "hidden": 0,
+    "kcal_n": 0,
+    "kcal_off": null,
+    "kcal_over20": 0,
+    "seconds": 0.0
+   },
+   "notes_unseen": {
+    "n": 16,
+    "precision": 0.967,
+    "recall": 1.0,
+    "soon": 11,
+    "caught": 6
+   },
+   "notes_tuned": {
+    "n": 40,
+    "precision": 0.993,
+    "recall": 0.993,
+    "soon": 22,
+    "caught": 22
+   }
+  }
+ ]
+}

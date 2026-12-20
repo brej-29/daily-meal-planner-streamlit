@@ -1,0 +1,23 @@
+[server]
+# No address here: app.py turns other computers away, unless DABBA_LAN=1 or the app is hosted
+enableStaticServing = true
+maxUploadSize = 12
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+showSidebarNavigation = false
+showErrorDetails = "type"
+
+[theme]
+base = "light"
+primaryColor = "#3A0A2A"
+backgroundColor = "#FFC7D3"
+secondaryBackgroundColor = "#FFFBF5"
+textColor = "#3A0A2A"
+font = "Anek, system-ui, sans-serif"
+headingFont = "Anek, system-ui, sans-serif"
+baseRadius = "14px"
+showWidgetBorder = true

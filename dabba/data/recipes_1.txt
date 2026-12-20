@@ -1,0 +1,273 @@
+# Dabba cookbook. Original write-ups of standard dishes. Amounts are grams for 2 servings.
+# @id | name | cuisine | meals | difficulty 1-3 | minutes hands-on/total | tools ("+" = and, "/" = or) | plate: vessel base colour | shown on the plate
+# ingredients: id grams; "!" = the dish is not itself without it (never swapped), "?" = optional, skipped if you lack it
+# steps: {id} becomes whichever ingredient is really used; (5 min) becomes a timer
+
+@masala_omelette|Masala omelette|Indian|B|1|10/10|hob|plate omelette #F8C83C|onion tomato green_chilli coriander
+egg! 200; onion 50; tomato 60; green_chilli? 5; coriander? 8; turmeric 1; salt 2; vegetable_oil 10; bread 80
+Beat the {egg} with the {turmeric} and {salt} until no streaks remain.
+Chop the {onion}, {tomato}, {green_chilli} and {coriander} small and stir them in.
+Heat the {vegetable_oil} in a frying pan over a medium heat. Pour in the mix and tilt to cover the base.
+Cook until the top is just set (3 min). Fold in half and cook (1 min) more.
+Toast the {bread} and serve alongside.
+
+@poha|Kanda poha|Indian|B,S|1|15/20|hob|plate grain #F6D451|onion peanuts peas coriander lemon
+flattened_rice! 140; onion 100; peas? 60; peanuts 30; mustard_seeds 3; curry_leaves? 2; green_chilli? 8; turmeric 1; vegetable_oil 15; lemon 15; coriander? 10; salt 3
+Rinse the {flattened_rice} in a sieve until damp and soft, then leave to drain.
+Heat the {vegetable_oil} and fry the {peanuts} until golden (2 min). Lift them out.
+Add the {mustard_seeds}. When they pop, add the {curry_leaves}, {green_chilli} and sliced {onion}. Cook until soft (5 min).
+Stir in the {turmeric}, {salt} and {peas} and cook (2 min).
+Fold in the {flattened_rice}, cover and steam on low (3 min). Finish with {lemon}, {coriander} and the {peanuts}.
+
+@upma|Vegetable upma|Indian|B|1|15/20|hob|bowl grain #F3E3B0|carrot peas cashews green_chilli coriander
+semolina! 120; onion 80; carrot 60; peas? 50; cashews 20; mustard_seeds 3; ginger 6; green_chilli? 6; ghee 15; water 420; lemon 10; coriander? 8; salt 3
+Dry-toast the {semolina} in a pan, stirring, until it smells nutty (4 min). Tip it out.
+Melt the {ghee}. Fry the {mustard_seeds} and {cashews} until golden (1 min).
+Add the chopped {onion}, {carrot}, {ginger} and {green_chilli}. Cook until soft (5 min).
+Add the {peas}, {salt} and {water} and bring to a boil.
+Rain in the {semolina} while stirring. Cover on a low heat (3 min). Finish with {lemon} and {coriander}.
+
+@besan_chilla|Chickpea pancakes|Indian|B,S|1|15/20|hob|plate flatbread #EDB93E|tomato onion coriander yogurt
+besan! 140; water 200; onion 60; tomato 60; green_chilli? 6; coriander? 10; turmeric 1; cumin 2; salt 3; vegetable_oil 15; yogurt? 80
+Whisk the {besan} with the {water}, {turmeric}, {cumin} and {salt} to a smooth batter. Rest it (5 min).
+Finely chop the {onion}, {tomato}, {green_chilli} and {coriander} and stir them in.
+Heat a little {vegetable_oil}. Spread a ladle of batter thin and cook until the edges lift (3 min).
+Flip and cook (2 min). Repeat with the rest and serve with {yogurt}.
+
+@moong_chilla|Green moong chilla with paneer|Indian|B|2|20/30|hob+blender|plate flatbread #C9B24A|paneer coriander onion green_chilli
+moong_dal! 140; water 180; ginger 8; green_chilli? 8; paneer 80; onion 50; coriander? 10; salt 3; vegetable_oil 12
+Soak the {moong_dal} in hot water (15 min), then drain.
+Blend it with the {water}, {ginger}, {green_chilli} and {salt} to a batter.
+Crumble the {paneer} and mix with the chopped {onion} and {coriander}.
+Cook ladles of batter in a little {vegetable_oil} until golden underneath (3 min).
+Scatter the {paneer} mix on top, fold and cook (1 min).
+
+@porridge_banana|Banana and cinnamon porridge|British|B|1|8/8|hob/microwave|bowl porridge #F0E1C2|banana walnuts honey
+oats! 100; milk 400; banana 150; cinnamon 2; walnuts? 20; honey 15; salt 1
+Put the {oats}, {milk}, {salt} and half the {banana}, mashed, in a deep pan or bowl.
+[hob] Simmer, stirring, until thick (5 min).
+[microwave] Microwave in a deep bowl until thick, stirring halfway (4 min).
+Stir in the {cinnamon}. Top with the rest of the {banana}, the {walnuts} and {honey}.
+
+@overnight_oats|Overnight oats with berries|British|B|1|5/5|none|bowl porridge #EFE0D2|berries pumpkin_seeds yogurt honey
+oats! 100; yogurt 150; milk 180; berries 150; pumpkin_seeds? 20; honey 15
+Stir the {oats}, {yogurt} and {milk} together in a jar or bowl.
+Fold in half the {berries}. Cover and chill overnight, or for at least two hours.
+Top with the remaining {berries}, the {pumpkin_seeds} and {honey}.
+
+@shakshuka|Shakshuka|Middle Eastern|B,L,D|1|15/25|hob|karahi sauce #C8321F|egg red_pepper feta parsley
+egg! 200; canned_tomato 400; red_pepper 150; onion 100; garlic 8; cumin 3; paprika 3; olive_oil 15; feta? 50; parsley? 10; bread 100; salt 2
+Heat the {olive_oil} and cook the sliced {onion} and {red_pepper} until soft (8 min).
+Add the chopped {garlic}, {cumin} and {paprika} and stir (1 min).
+Pour in the {canned_tomato} with the {salt} and simmer until thick (7 min).
+Make wells and crack in the {egg}. Cover and cook until the whites set (6 min).
+Crumble over the {feta}, add the {parsley} and eat with {bread}.
+
+@avocado_toast|Avocado toast with a soft egg|Australian|B|1|10/10|hob|plate toast #D69A55|avocado egg cherry_tomato chilli_flakes
+bread! 160; avocado! 150; egg 100; cherry_tomato? 80; lemon 10; chilli_flakes? 1; salt 2
+Boil the {egg} for a soft yolk (7 min), then cool under cold water and peel.
+Toast the {bread}. Mash the {avocado} with the {lemon} and {salt}.
+Spread it thickly, then top with halved {egg}, {cherry_tomato} and {chilli_flakes}.
+
+@french_toast|Stale-bread French toast|French|B|1|15/15|hob|plate toast #E0A04A|berries banana maple_syrup
+bread! 200; egg! 100; milk 150; cinnamon 2; butter 15; banana 100; berries? 80; maple_syrup 30
+Whisk the {egg}, {milk} and {cinnamon} in a wide dish.
+Soak the {bread} until heavy but holding together (2 min a side for stale slices).
+Melt the {butter} and fry until deep golden (3 min). Turn and repeat (3 min).
+Pile on the sliced {banana} and {berries} and pour over the {maple_syrup}.
+
+@pancakes_banana|Two-banana oat pancakes|American|B|1|15/15|hob+blender|plate flatbread #DDA052|banana berries honey
+banana! 240; egg! 100; oats! 80; baking_powder 4; cinnamon 2; butter 12; berries? 80; honey 20
+Blend the {banana}, {egg}, {oats}, {baking_powder} and {cinnamon}. Rest the batter (3 min).
+Melt a little {butter} over a medium-low heat and drop in small rounds.
+Cook until bubbles hold their shape (2 min). Flip and cook (1 min).
+Stack with the {berries} and {honey}.
+
+@huevos|Huevos rancheros|Mexican|B,L|1|20/20|hob|plate sauce #C53B22|egg black_beans avocado coriander lime
+egg! 200; corn_tortilla 104; canned_tomato 250; onion 60; green_chilli? 10; black_beans 160; avocado? 80; coriander? 10; lime 10; vegetable_oil 12; cumin 2; salt 2
+Fry the chopped {onion} and {green_chilli} in half the {vegetable_oil} until soft (5 min).
+Add the {canned_tomato}, {cumin} and {salt} and simmer to a thick salsa (7 min).
+Warm the {black_beans} in a small pan, crushing a few.
+Crisp the {corn_tortilla} in a dry pan, then fry the {egg} in the remaining oil (3 min).
+Layer {corn_tortilla}, beans, {egg} and salsa. Finish with {avocado}, {coriander} and {lime}.
+
+@congee|Ginger rice congee|Chinese|B,D|1|10/45|hob/pressure|bowl porridge #F8F2E0|egg spring_onion peanuts chilli_flakes
+basmati_rice! 100; stock 900; ginger 15; egg 100; spring_onion 30; soy_sauce 15; sesame_oil 5; peanuts? 20; chilli_flakes? 1
+Rinse the {basmati_rice}. Put it in a pan with the {stock} and matchsticks of {ginger}.
+Simmer on low, stirring now and then, until it collapses into a porridge (40 min). A pressure cooker takes (15 min).
+Boil the {egg} (7 min), then peel and halve.
+Serve with the {egg}, {spring_onion}, {peanuts}, {soy_sauce}, {sesame_oil} and {chilli_flakes}.
+
+@miso_eggs_rice|Rice bowl with miso greens and egg|Japanese|B,L|1|12/12|hob|bowl rice #FFFDF5|egg spinach spring_onion sesame_seeds
+cooked_rice! 360; egg 100; spinach 150; miso 20; sesame_oil 6; spring_onion 20; sesame_seeds? 6; soy_sauce 8
+Warm the {cooked_rice} in a covered pan with a splash of water until steaming hot throughout (4 min).
+Wilt the {spinach} in the {sesame_oil} (2 min). Stir in the {miso}.
+Fry or boil the {egg} as you like it (5 min).
+Build the bowls with {cooked_rice}, {spinach} and {egg}. Add the {spring_onion}, {sesame_seeds} and {soy_sauce}.
+
+@yogurt_bowl|Yogurt bowl with apple and seeds|Greek|B,S|1|5/5|none|bowl yogurt #FFFFFF|apple berries pumpkin_seeds honey
+yogurt! 400; apple 150; berries? 80; pumpkin_seeds 25; oats 40; honey 20; cinnamon 1
+Dice the {apple} and toss it with the {cinnamon}.
+Spoon the {yogurt} into bowls.
+Add the {apple}, {berries}, {oats} and {pumpkin_seeds}. Trickle over the {honey}.
+
+@mushroom_toast|Garlic mushrooms on toast|British|B,L|1|15/15|hob|plate toast #C98B4A|mushroom parsley black_pepper
+mushroom! 300; bread! 160; garlic 8; butter 20; thyme 1; parsley? 10; lemon 8; salt 2; black_pepper 1
+Slice the {mushroom} thickly. Cook in a hot dry pan until they stop squeaking and brown (6 min).
+Add the {butter}, sliced {garlic}, {thyme} and {salt}. Fry (2 min).
+Toast the {bread}.
+Add the {lemon} and {parsley} to the pan, then pile onto the {bread} with {black_pepper}.
+
+@breakfast_hash|Potato and pepper hash with eggs|American|B,D|1|15/30|hob|karahi hash #D9A24A|potato red_pepper egg spring_onion
+potato! 400; red_pepper 120; onion 100; egg 200; paprika 3; vegetable_oil 18; spring_onion? 20; salt 3
+Dice the {potato} small. Boil until just tender (6 min), then drain well.
+Heat the {vegetable_oil} and fry the {onion} and {red_pepper} (5 min).
+Add the {potato}, {paprika} and {salt}. Press down and leave to crisp, turning twice (12 min).
+Make gaps, crack in the {egg}, cover and cook (4 min). Scatter over the {spring_onion}.
+
+@smoothie|Mango lassi bowl|Indian|B,S|1|5/5|blender|bowl lassi #FBB53A|mango cardamom pumpkin_seeds
+mango! 300; yogurt! 250; cardamom 1; honey 10; pumpkin_seeds? 15; oats 30
+Blend the {mango}, {yogurt}, {cardamom} and {honey} until smooth.
+Pour into bowls and top with the {oats} and {pumpkin_seeds}.
+
+@ful|Ful-style mashed beans|Egyptian|B,L|1|12/15|hob|bowl mash #B98552|tomato parsley lemon egg
+white_beans! 480; garlic 6; cumin 3; lemon 20; olive_oil 20; tomato 100; parsley? 10; egg? 100; flatbread 180; salt 2
+Boil the {egg} (8 min), cool and peel.
+Simmer the {white_beans} with a splash of water, the crushed {garlic} and {cumin} (6 min).
+Mash roughly with the {lemon}, {salt} and half the {olive_oil}.
+Top with the {tomato}, {parsley}, {egg} and the rest of the oil. Scoop up with {flatbread}.
+
+@tofu_scramble|Turmeric tofu scramble|American|B|1|12/12|hob|plate scramble #F3C544|spinach cherry_tomato onion
+firm_tofu! 300; spinach 80; cherry_tomato 100; onion 60; turmeric 1; garlic 4; olive_oil 12; bread 100; salt 3; black_pepper 1
+Soften the chopped {onion} in the {olive_oil} (4 min). Add the {garlic}.
+Crumble in the {firm_tofu} with the {turmeric}, {salt} and {black_pepper}. Fry until lightly golden (5 min).
+Add the {cherry_tomato} and {spinach} and cook until wilted (2 min).
+Serve with toasted {bread}.
+
+@palak_paneer|Palak paneer|Indian|L,D|2|25/30|hob+blender|karahi curry #3B7A34|paneer cream green_chilli
+spinach! 400; paneer! 200; onion 100; tomato 80; garlic 10; ginger 8; green_chilli? 8; cumin 3; garam_masala 3; cream? 30; ghee 15; salt 4; chapati 180
+Wilt the {spinach} in boiling water (1 min). Cool it under the tap and blend smooth.
+Fry the {cumin} in the {ghee} until it crackles. Add the chopped {onion} and cook until golden (8 min).
+Add the {garlic}, {ginger}, {green_chilli} and {tomato} and cook down (5 min).
+Stir in the spinach, {garam_masala} and {salt} and simmer (4 min).
+Fold in cubes of {paneer} and the {cream}. Warm through (2 min) and serve with {chapati}.
+
+@dal_tadka|Dal tadka with rice|Indian|L,D|1|15/30|hob/pressure|bowl curry #F0B429|tomato coriander chilli_flakes mustard_seeds
+red_lentils! 140; basmati_rice 130; onion 80; tomato 100; garlic 10; ginger 6; turmeric 1; cumin 3; mustard_seeds? 2; chilli_flakes? 1; ghee 15; coriander? 10; salt 4; water 700
+Rinse the {red_lentils}. Simmer with the {water} and {turmeric} until soft (18 min).
+Meanwhile cook the {basmati_rice} (12 min), then leave it covered.
+Melt the {ghee}. Sizzle the {cumin}, {mustard_seeds} and {chilli_flakes} (1 min).
+Add the {onion}, {garlic} and {ginger} and brown (6 min). Add the {tomato} and cook (3 min).
+Tip the sizzling mix into the lentils with the {salt}. Top with {coriander} and serve over {basmati_rice}.
+
+@chana_masala|Chana masala|Indian|L,D|1|15/30|hob|karahi curry #A9501F|chickpeas onion coriander lemon
+chickpeas! 480; onion 120; canned_tomato 250; garlic 10; ginger 10; green_chilli? 8; cumin 3; coriander_seed 4; garam_masala 4; turmeric 1; vegetable_oil 18; lemon 10; coriander? 10; basmati_rice 120; salt 3
+Cook the {basmati_rice} (12 min) and keep it covered.
+Brown the chopped {onion} in the {vegetable_oil} (8 min).
+Add the {garlic}, {ginger}, {green_chilli}, {cumin}, {coriander_seed} and {turmeric} and fry (1 min).
+Add the {canned_tomato} and {salt} and cook until the oil separates (7 min).
+Stir in the {chickpeas} and a cup of water. Simmer, crushing a few (10 min). Finish with {garam_masala}, {lemon} and {coriander}.
+
+@rajma|Rajma chawal|Indian|L,D|1|15/40|hob/pressure|karahi curry #8E3322|kidney_beans onion coriander
+kidney_beans! 480; basmati_rice 140; onion 120; canned_tomato 200; garlic 10; ginger 10; cumin 3; coriander_seed 3; garam_masala 4; chilli_flakes? 1; ghee 15; coriander? 8; salt 3
+Brown the finely chopped {onion} in the {ghee} with the {cumin} (9 min).
+Add the {garlic}, {ginger}, {coriander_seed} and {chilli_flakes} (1 min).
+Add the {canned_tomato} and {salt} and cook to a thick paste (8 min).
+Add the {kidney_beans} and two cups of water. Simmer until creamy (18 min).
+Cook the {basmati_rice} alongside (12 min). Stir the {garam_masala} into the beans and top with {coriander}.
+
+@aloo_gobi|Aloo gobi|Indian|L,D|1|15/30|hob|karahi hash #E2A52B|potato cauliflower peas coriander
+potato! 300; cauliflower! 350; onion 100; tomato 100; peas? 60; ginger 10; cumin 3; turmeric 2; coriander_seed 4; garam_masala 3; vegetable_oil 20; coriander? 10; chapati 180; salt 4
+Heat the {vegetable_oil} and crackle the {cumin}. Add the {onion} and soften (5 min).
+Add the {ginger}, {turmeric}, {coriander_seed}, chopped {tomato} and {salt} (3 min).
+Stir in the diced {potato} and {cauliflower} florets. Cover and cook on low with a splash of water (15 min).
+Add the {peas}, uncover and let the edges catch (4 min).
+Finish with the {garam_masala} and {coriander}. Serve with {chapati}.
+
+@butter_chicken|Home-style butter chicken|Indian|D|2|25/45|hob|karahi curry #DE6A24|chicken_thigh cream coriander
+chicken_thigh! 320; yogurt 80; canned_tomato 300; onion 80; garlic 12; ginger 12; garam_masala 5; chilli_flakes? 1; cashews 25; butter 25; cream 50; basmati_rice 130; coriander? 8; salt 4
+Mix the {chicken_thigh} with the {yogurt}, half the {garam_masala} and half the {salt}. Rest (15 min).
+Brown the {chicken_thigh} in half the {butter} (6 min). Lift it out.
+Soften the {onion}, {garlic}, {ginger}, {cashews} and {chilli_flakes} in the same pan (6 min). Add the {canned_tomato} and simmer (8 min).
+Mash or blend the sauce smooth. Return the {chicken_thigh} and simmer until cooked through (10 min).
+Stir in the {cream}, the rest of the {butter} and {garam_masala}. Serve with {basmati_rice} (12 min) and {coriander}.
+
+@keema|Keema matar|Indian|L,D|1|15/35|hob|karahi mince #8A4526|peas coriander red_onion lemon
+lamb_mince! 280; peas 100; onion 120; canned_tomato 200; garlic 10; ginger 10; green_chilli? 8; cumin 3; garam_masala 4; turmeric 1; coriander? 10; red_onion? 30; lemon? 10; chapati 180; vegetable_oil 8; salt 4
+Brown the {onion} in the {vegetable_oil} with the {cumin} (7 min).
+Add the {garlic}, {ginger}, {green_chilli} and {turmeric} (1 min). Add the {lamb_mince} and fry until no pink remains (7 min).
+Add the {canned_tomato} and {salt}. Cover and simmer (12 min).
+Stir in the {peas} and {garam_masala} (4 min).
+Top with {red_onion}, {lemon} and {coriander}. Eat with {chapati}.
+
+@lemon_rice|South Indian lemon rice|Indian|L|1|12/15|hob|plate grain #F7D63E|peanuts green_chilli curry_leaves coriander
+cooked_rice! 400; lemon! 35; peanuts 40; mustard_seeds 4; curry_leaves? 3; green_chilli? 10; ginger 6; turmeric 1; vegetable_oil 18; coriander? 8; salt 3
+Break up the {cooked_rice} with your fingers.
+Heat the {vegetable_oil} and fry the {peanuts} (2 min). Add the {mustard_seeds} and let them pop.
+Add the {curry_leaves}, {green_chilli}, {ginger} and {turmeric} (1 min).
+Add the {cooked_rice} and {salt} and toss until steaming hot throughout (4 min).
+Take off the heat, stir in the {lemon} and top with {coriander}.
+
+@fish_moilee|Kerala fish moilee|Indian|D|2|20/30|hob|karahi curry #F3C95B|white_fish tomato curry_leaves green_chilli
+white_fish! 300; coconut_milk! 250; onion 120; tomato 100; ginger 12; garlic 8; green_chilli? 12; curry_leaves? 4; turmeric 2; coconut_oil 12; lemon 10; basmati_rice 130; salt 4
+Rub the {white_fish} with half the {turmeric} and {salt}.
+Heat the {coconut_oil} and soften the sliced {onion}, {ginger}, {garlic}, {green_chilli} and {curry_leaves} (6 min).
+Add the rest of the {turmeric}, then half the {coconut_milk} and a cup of water. Simmer (5 min).
+Slide in the {white_fish} and cook gently without stirring (7 min).
+Add the {tomato} and remaining {coconut_milk} and warm (3 min). Finish with {lemon}. Serve with {basmati_rice} (12 min).
+
+@baingan_bharta|Baingan bharta|Indian|L,D|2|20/45|hob/hob+oven|karahi mash #8B4A2B|aubergine peas coriander green_chilli
+aubergine! 560; onion 120; tomato 180; garlic 12; ginger 8; green_chilli? 8; cumin 3; garam_masala 3; vegetable_oil 20; peas? 60; coriander? 10; chapati 180; salt 4
+[hob] Char the {aubergine} directly over a flame or in a dry pan, turning, until it collapses (25 min).
+[oven] Roast the {aubergine} at 220 C until it collapses (30 min).
+Cool, peel and mash the flesh.
+Brown the {onion} in the {vegetable_oil} with the {cumin} (7 min). Add the {garlic}, {ginger} and {green_chilli} (1 min).
+Add the {tomato} and {salt} and cook until jammy (7 min).
+Stir in the {aubergine}, {peas} and {garam_masala} (5 min). Serve with {coriander} and {chapati}.
+
+@cabbage_thoran|Cabbage thoran with rice|Indian|L,D|1|15/25|hob|plate shredded #D8DE8C|cabbage desiccated_coconut curry_leaves green_chilli
+cabbage! 400; desiccated_coconut 40; mustard_seeds 4; curry_leaves? 3; green_chilli? 10; shallot 40; turmeric 1; cumin 2; coconut_oil 15; red_lentils 70; basmati_rice 120; salt 4
+Simmer the {red_lentils} in plenty of water with half the {salt} until soft (15 min). Cook the {basmati_rice} (12 min).
+Shred the {cabbage} finely.
+Pop the {mustard_seeds} in the {coconut_oil}. Add the {curry_leaves}, {shallot} and {green_chilli} (2 min).
+Add the {cabbage}, {turmeric} and {salt}. Cover and steam in its own water (7 min).
+Stir in the {desiccated_coconut} and {cumin} and cook uncovered (2 min). Serve with {basmati_rice} and lentils.
+
+@veg_pulao|One-pot vegetable pulao|Indian|L,D|1|15/35|hob/ricecooker/pressure|plate grain #F3D98B|carrot peas green_beans cashews coriander
+basmati_rice! 180; carrot 80; peas 70; green_beans 70; onion 100; ginger 6; garlic 8; cumin 3; cardamom 1; cinnamon 1; cashews? 25; ghee 18; coriander? 8; yogurt? 80; salt 4; water 360
+Rinse the {basmati_rice} until the water runs clear, then soak while you chop.
+Fry the {cashews} in the {ghee} until golden, then lift out. Add the {cumin}, {cardamom}, {cinnamon} and sliced {onion} and brown (8 min).
+Add the {ginger}, {garlic}, {carrot} and {green_beans} (2 min).
+Add the drained {basmati_rice}, {peas}, {salt} and {water}. Cover and cook on low (14 min). Rest (5 min).
+Fluff and top with the {cashews} and {coriander}. Serve with {yogurt}.
+
+@khichdi|Moong dal khichdi|Indian|L,D|1|10/30|hob/pressure/ricecooker|bowl porridge #F2CE57|carrot peas coriander
+moong_dal! 100; basmati_rice! 100; carrot? 70; peas? 60; ginger 8; cumin 3; turmeric 1; ghee 18; water 800; salt 4; yogurt? 100; coriander? 6
+Rinse the {moong_dal} and {basmati_rice} together.
+Crackle the {cumin} in the {ghee}. Add the {ginger}, diced {carrot} and {turmeric} (2 min).
+Add the rice, dal, {salt} and {water}. Simmer, half covered, until soft and loose (22 min).
+Add the {peas} for the last few minutes (3 min).
+Rest (3 min), then serve with {yogurt} and {coriander}.
+
+@egg_curry|Egg curry|Indian|L,D|1|15/30|hob|karahi curry #C75A1E|egg coriander curry_leaves
+egg! 200; onion 140; canned_tomato 250; garlic 10; ginger 8; coconut_milk 120; garam_masala 4; turmeric 1; chilli_flakes? 1; curry_leaves? 3; vegetable_oil 15; coriander? 8; basmati_rice 130; salt 4
+Boil the {egg} (8 min). Cool, peel and score them. Cook the {basmati_rice} (12 min).
+Brown the {onion} in the {vegetable_oil} with the {curry_leaves} (8 min).
+Add the {garlic}, {ginger}, {turmeric} and {chilli_flakes} (1 min), then the {canned_tomato} and {salt} (7 min).
+Stir in the {coconut_milk} and {garam_masala} and simmer (4 min).
+Add the {egg} and warm through (3 min). Finish with {coriander}.
+
+@chole_tikki_bowl|Tandoori paneer bowl|Indian|L,D|2|20/30|oven/hob/airfryer|plate rice #FFF8E0|paneer red_pepper red_onion cucumber yogurt coriander
+paneer! 220; yogurt 120; garam_masala 4; paprika 4; lemon 15; red_pepper 150; red_onion 100; cucumber 100; basmati_rice 120; coriander? 10; vegetable_oil 10; salt 3
+Mix half the {yogurt} with the {garam_masala}, {paprika}, {lemon}, {vegetable_oil} and {salt}.
+Coat cubes of {paneer}, {red_pepper} and {red_onion}. Rest (10 min).
+Cook at 220 C, or in a hot pan, until charred at the edges (14 min).
+Cook the {basmati_rice} (12 min). Grate the {cucumber} into the rest of the {yogurt}.
+Build the bowls and finish with {coriander}.
+
+@masoor_coconut|Red lentil and coconut soup|Indian|L,D|1|10/25|hob|bowl soup #F09A3A|coconut_milk coriander chilli_flakes lime
+red_lentils! 160; coconut_milk 200; carrot 120; onion 100; garlic 8; ginger 12; garam_masala 4; turmeric 1; vegetable_oil 12; stock 700; lime 15; coriander? 10; chilli_flakes? 1; salt 2
+Soften the {onion}, {garlic} and {ginger} in the {vegetable_oil} (5 min).
+Stir in the {garam_masala} and {turmeric} (1 min).
+Add the {red_lentils}, grated {carrot} and {stock}. Simmer until the lentils collapse (15 min).
+Stir in the {coconut_milk}, {lime} and {salt}. Top with {coriander} and {chilli_flakes}.

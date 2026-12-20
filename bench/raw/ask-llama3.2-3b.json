@@ -1,0 +1,936 @@
+{
+ "0": {
+  "answer": {
+   "reply": "How many meals would you like to plan?",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 5.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    }
+   ]
+  },
+  "raw": "{\n  \"reply\": \"How many meals would you like to plan?\",\n  \"people\": 5,\n  \"minutes\": 60,\n  \"diet\": \"any\",\n  \"allergies\": [],\n  \"never_eat\": [],\n  \"new_food\": [],\n  \"used_up\": [],\n  \"suggest\": [],\n  \"plan\": []\n}",
+  "seconds": 7.061
+ },
+ "1": {
+  "answer": {
+   "reply": "How many minutes do you have to cook?",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 1.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    }
+   ]
+  },
+  "raw": "{\n  \"reply\": \"How many minutes do you have to cook?\",\n  \"people\": 1,\n  \"minutes\": 60,\n  \"diet\": \"any\",\n  \"allergies\": [],\n  \"never_eat\": [],\n  \"new_food\": [],\n  \"used_up\": [],\n  \"suggest\": [],\n  \"plan\": []\n}",
+  "seconds": 1.348
+ },
+ "2": {
+  "answer": {
+   "reply": "You have 20 minutes to decide on a meal. What would you like to eat?",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 20.0
+    }
+   ]
+  },
+  "raw": "{\n  \"reply\": \"You have 20 minutes to decide on a meal. What would you like to eat?\",\n  \"people\": 2,\n  \"minutes\": 20,\n  \"diet\": \"any\",\n  \"allergies\": [],\n  \"never_eat\": [],\n  \"new_food\": [],\n  \"used_up\": [],\n  \"suggest\": [],\n  \"plan\": []\n}",
+  "seconds": 1.431
+ },
+ "3": {
+  "answer": {
+   "reply": "I can help you with that!",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 4.0
+    },
+    {
+     "kind": "minutes",
+     "value": 30.0
+    }
+   ]
+  },
+  "raw": "{\n  \"reply\": \"I can help you with that!\",\n  \"people\": 4,\n  \"minutes\": 30,\n  \"diet\": \"any\",\n  \"allergies\": [],\n  \"never_eat\": [],\n  \"new_food\": [],\n  \"used_up\": [],\n  \"suggest\": [],\n  \"plan\": []\n}",
+  "seconds": 1.283
+ },
+ "4": {
+  "answer": {
+   "reply": "You must do that yourself.",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    },
+    {
+     "kind": "remove_food",
+     "id": "egg",
+     "value": 0.0
+    }
+   ]
+  },
+  "raw": "{\"reply\": \"You must do that yourself.\", \"people\": 2, \"minutes\": 60, \"diet\": \"any\", \"allergies\": [], \"never_eat\": [], \"new_food\": [], \"used_up\": [{\"food\": \"egg\", \"grams\": 0}], \"suggest\": [], \"plan\": []}",
+  "seconds": 1.579
+ },
+ "5": {
+  "answer": {
+   "reply": "I can help you with that. What would you like to do with the bread?",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    },
+    {
+     "kind": "unsure",
+     "id": "egg",
+     "value": 300.0
+    },
+    {
+     "kind": "remove_food",
+     "id": "bread",
+     "value": 300.0
+    },
+    {
+     "kind": "unsure",
+     "id": "potato",
+     "value": 300.0
+    }
+   ]
+  },
+  "raw": "{\n  \"reply\": \"I can help you with that. What would you like to do with the bread?\",\n  \"people\": 2,\n  \"minutes\": 60,\n  \"diet\": \"any\",\n  \"allergies\": [],\n  \"never_eat\": [],\n  \"new_food\": [],\n  \"used_up\": [\n    {\n      \"food\": \"egg\",\n      \"grams\": 300\n    },\n    {\n      \"food\": \"bread\",\n      \"grams\": 300\n    },\n    {\n      \"food\": \"potato\",\n      \"grams\": 300\n    }\n  ],\n  \"suggest\": [],\n  \"plan\": []\n}",
+  "seconds": 2.631
+ },
+ "6": {
+  "answer": {
+   "reply": "You can add carrots to the potato dishes or make a carrot and egg stir-fry.",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    }
+   ]
+  },
+  "raw": "{\"reply\": \"You can add carrots to the potato dishes or make a carrot and egg stir-fry.\", \"people\": 2, \"minutes\": 60, \"diet\": \"any\", \"allergies\": [], \"never_eat\": [], \"new_food\": [],\"used_up\": [],\"suggest\": [], \"plan\": []}",
+  "seconds": 1.448
+ },
+ "7": {
+  "answer": {
+   "reply": "I can add 250g of mushrooms to the shelf for you. The shelf will now be: egg 300 g, bread 300 g, potato 300 g, mushrooms 250 g, use within 2 days.",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    }
+   ]
+  },
+  "raw": "{\"reply\": \"I can add 250g of mushrooms to the shelf for you. The shelf will now be: egg 300 g, bread 300 g, potato 300 g, mushrooms 250 g, use within 2 days.\", \"people\": 2, \"minutes\": 60, \"diet\": \"any\", \"allergies\": [], \"never_eat\": [], \"new_food\": [],\"used_up\": [],\"suggest\": [], \"plan\": []}",
+  "seconds": 2.059
+ },
+ "8": {
+  "answer": {
+   "reply": "Here is the updated list with the extra potatoes.",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    },
+    {
+     "kind": "remove_food",
+     "id": "potato",
+     "value": 0.0
+    },
+    {
+     "kind": "add_food",
+     "id": "potato",
+     "value": 300.0,
+     "days_left": 4.0
+    }
+   ]
+  },
+  "raw": "{\n  \"reply\": \"Here is the updated list with the extra potatoes.\",\n  \"people\": 2,\n  \"minutes\": 60,\n  \"diet\": \"any\",\n  \"allergies\": [],\n  \"never_eat\": [],\n  \"new_food\": [\n    {\n      \"food\": \"potato\",\n      \"grams\": 300,\n      \"days_left\": 4\n    }\n  ],\n  \"used_up\": [\n    {\n      \"food\": \"potato\",\n      \"grams\": 0\n    }\n  ],\n  \"suggest\": [],\n  \"plan\": []\n}",
+  "seconds": 2.441
+ },
+ "9": {
+  "answer": {
+   "reply": "You must do that yourself.",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    },
+    {
+     "kind": "remove_food",
+     "id": "egg",
+     "value": 0.0
+    },
+    {
+     "kind": "add_food",
+     "id": "spinach",
+     "value": 200.0,
+     "days_left": null
+    }
+   ]
+  },
+  "raw": "{\n  \"reply\": \"You must do that yourself.\",\n  \"people\": 2,\n  \"minutes\": 60,\n  \"diet\": \"any\",\n  \"allergies\": [],\n  \"never_eat\": [],\n  \"new_food\": [\n    {\n      \"food\": \"spinach\",\n      \"grams\": 200,\n      \"days_left\": -1\n    }\n  ],\n  \"used_up\": [\n    {\n      \"food\": \"egg\",\n      \"grams\": 0\n    }\n  ],\n  \"suggest\": [],\n  \"plan\": []\n}",
+  "seconds": 2.245
+ },
+ "10": {
+  "answer": {
+   "reply": "I'll make sure to avoid sesame in the dishes. What would you like to eat?",
+   "actions": [
+    {
+     "kind": "allergy",
+     "id": "sesame"
+    },
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    }
+   ]
+  },
+  "raw": "{\n  \"reply\": \"I'll make sure to avoid sesame in the dishes. What would you like to eat?\",\n  \"people\": 2,\n  \"minutes\": 60,\n  \"diet\": \"any\",\n  \"allergies\": [\"sesame\"],\n  \"never_eat\": [],\n  \"new_food\": [],\n  \"used_up\": [],\n  \"suggest\": [],\n  \"plan\": []\n}",
+  "seconds": 1.606
+ },
+ "11": {
+  "answer": {
+   "reply": "I'll make sure to avoid tree nuts in the dishes. Please let me know what you'd like to eat or if you need a suggestion.",
+   "actions": [
+    {
+     "kind": "allergy",
+     "id": "treenut"
+    },
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    }
+   ]
+  },
+  "raw": "{\n  \"reply\": \"I'll make sure to avoid tree nuts in the dishes. Please let me know what you'd like to eat or if you need a suggestion.\",\n  \"people\": 2,\n  \"minutes\": 60,\n  \"diet\": \"any\",\n  \"allergies\": [\"treenut\"],\n  \"never_eat\": [],\n  \"new_food\": [],\n  \"used_up\": [],\n  \"suggest\": [],\n  \"plan\": []\n}",
+  "seconds": 1.694
+ },
+ "12": {
+  "answer": {
+   "reply": "I'll make sure to exclude soya and mustard from the dishes. Please let me know what to suggest for your meals.",
+   "actions": [
+    {
+     "kind": "allergy",
+     "id": "soy"
+    },
+    {
+     "kind": "allergy",
+     "id": "mustard"
+    },
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    }
+   ]
+  },
+  "raw": "{\n  \"reply\": \"I'll make sure to exclude soya and mustard from the dishes. Please let me know what to suggest for your meals.\",\n  \"people\": 2,\n  \"minutes\": 60,\n  \"diet\": \"any\",\n  \"allergies\": [\"soy\", \"mustard\"],\n  \"never_eat\": [],\n  \"new_food\": [],\n  \"used_up\": [],\n  \"suggest\": [],\n  \"plan\": []\n}",
+  "seconds": 1.7
+ },
+ "13": {
+  "answer": {
+   "reply": "I'll make sure to exclude aubergine from the meal options.",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    }
+   ]
+  },
+  "raw": "{\n  \"reply\": \"I'll make sure to exclude aubergine from the meal options.\",\n  \"people\": 2,\n  \"minutes\": 60,\n  \"diet\": \"any\",\n  \"allergies\": [],\n  \"never_eat\": [],\n  \"new_food\": [],\n  \"used_up\": [],\n  \"suggest\": [],\n  \"plan\": []\n}",
+  "seconds": 1.429
+ },
+ "14": {
+  "answer": {
+   "reply": "I'll make sure to keep coriander off the never list.",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    },
+    {
+     "kind": "never",
+     "id": "coriander"
+    }
+   ]
+  },
+  "raw": "{\n  \"reply\": \"I'll make sure to keep coriander off the never list.\",\n  \"people\": 2,\n  \"minutes\": 60,\n  \"diet\": \"any\",\n  \"allergies\": [],\n  \"never_eat\": [\"coriander\"],\n  \"new_food\": [],\n  \"used_up\": [],\n  \"suggest\": [],\n  \"plan\": []\n}",
+  "seconds": 1.469
+ },
+ "15": {
+  "answer": {
+   "reply": "Great, I'll make sure to plan vegetarian meals for you.",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    },
+    {
+     "kind": "diet",
+     "id": "vegetarian"
+    }
+   ]
+  },
+  "raw": "{\n  \"reply\": \"Great, I'll make sure to plan vegetarian meals for you.\",\n  \"people\": 2,\n  \"minutes\": 60,\n  \"diet\": \"vegetarian\",\n  \"allergies\": [],\n  \"never_eat\": [],\n  \"new_food\": [],\n  \"used_up\": [],\n  \"suggest\": [],\n  \"plan\": []\n}",
+  "seconds": 1.35
+ },
+ "16": {
+  "answer": {
+   "reply": "I'll make sure to suggest vegan options from now on.",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    },
+    {
+     "kind": "diet",
+     "id": "vegan"
+    }
+   ]
+  },
+  "raw": "{\n  \"reply\": \"I'll make sure to suggest vegan options from now on.\",\n  \"people\": 2,\n  \"minutes\": 60,\n  \"diet\": \"vegan\",\n  \"allergies\": [],\n  \"never_eat\": [],\n  \"new_food\": [],\n  \"used_up\": [],\n  \"suggest\": [],\n  \"plan\": []\n}",
+  "seconds": 1.432
+ },
+ "17": {
+  "answer": {
+   "reply": "I can help you with that. What would you like to add for dinner?",
+   "actions": [
+    {
+     "kind": "allergy",
+     "id": "milk"
+    },
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 15.0
+    }
+   ]
+  },
+  "raw": "{\n  \"reply\": \"I can help you with that. What would you like to add for dinner?\",\n  \"people\": 2,\n  \"minutes\": 15,\n  \"diet\": \"any\",\n  \"allergies\": [],\n  \"never_eat\": [],\n  \"new_food\": [],\n  \"used_up\": [],\n  \"suggest\": [],\n  \"plan\": []\n}",
+  "seconds": 1.488
+ },
+ "18": {
+  "answer": {
+   "reply": "Shakshuka is a flavorful and spicy dish that fits perfectly for a breakfast meal. It's ready in 25 minutes.",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    }
+   ]
+  },
+  "raw": "{\"reply\": \"Shakshuka is a flavorful and spicy dish that fits perfectly for a breakfast meal. It's ready in 25 minutes.\", \"people\": 2, \"minutes\": 60, \"diet\": \"any\", \"allergies\": [], \"never_eat\": [], \"new_food\": [], \"used_up\": [], \"suggest\": [],\"plan\": []}",
+  "seconds": 1.647
+ },
+ "19": {
+  "answer": {
+   "reply": "Here is the banana and cinnamon porridge.",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 8.0
+    },
+    {
+     "kind": "suggest",
+     "id": "porridge_banana"
+    },
+    {
+     "kind": "suggest",
+     "id": "porridge_banana"
+    },
+    {
+     "kind": "suggest",
+     "id": "porridge_banana"
+    }
+   ]
+  },
+  "raw": "{\"reply\": \"Here is the banana and cinnamon porridge.\", \"people\": 2, \"minutes\": 8, \"diet\": \"any\", \"allergies\": [], \"never_eat\": [], \"new_food\": [],\"used_up\": [],\"suggest\": [1, 1, 1], \"plan\": []}",
+  "seconds": 1.526
+ },
+ "20": {
+  "answer": {
+   "reply": "Shakshuka is a great choice for lunch! It's ready in 25 minutes.",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 25.0
+    },
+    {
+     "kind": "suggest",
+     "id": "shakshuka"
+    }
+   ]
+  },
+  "raw": "{\n  \"reply\": \"Shakshuka is a great choice for lunch! It's ready in 25 minutes.\",\n  \"people\": 2,\n  \"minutes\": 25,\n  \"diet\": \"any\",\n  \"allergies\": [],\n  \"never_eat\": [],\n  \"new_food\": [],\n  \"used_up\": [],\n  \"suggest\": [1],\n  \"plan\": []\n}",
+  "seconds": 1.552
+ },
+ "21": {
+  "answer": {
+   "reply": "Enjoy your Kerala fish moilee!",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    },
+    {
+     "kind": "suggest",
+     "id": "fish_moilee"
+    },
+    {
+     "kind": "suggest",
+     "id": "lemon_potatoes_fish"
+    },
+    {
+     "kind": "suggest",
+     "id": "bubble_squeak"
+    }
+   ]
+  },
+  "raw": "{\n  \"reply\": \"Enjoy your Kerala fish moilee!\",\n  \"people\": 2,\n  \"minutes\": 60,\n  \"diet\": \"any\",\n  \"allergies\": [],\n  \"never_eat\": [],\n  \"new_food\": [],\n  \"used_up\": [],\n  \"suggest\": [1, 2, 3],\n  \"plan\": []\n}",
+  "seconds": 1.641
+ },
+ "22": {
+  "answer": {
+   "reply": "I'll make sure to have banana and cinnamon porridge ready for Tuesday breakfast.",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    }
+   ]
+  },
+  "raw": "{\n  \"reply\": \"I'll make sure to have banana and cinnamon porridge ready for Tuesday breakfast.\",\n  \"people\": 2,\n  \"minutes\": 60,\n  \"diet\": \"any\",\n  \"allergies\": [],\n  \"never_eat\": [],\n  \"new_food\": [],\n  \"used_up\": [],\n  \"suggest\": [],\n  \"plan\": []\n}",
+  "seconds": 1.517
+ },
+ "23": {
+  "answer": {
+   "reply": "I've added Chana masala for Wednesday lunch and Aloo gobi for Thursday dinner. Here's the updated plan.",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    },
+    {
+     "kind": "plan",
+     "id": "chana_masala",
+     "slot": "2L"
+    },
+    {
+     "kind": "plan",
+     "id": "aloo_gobi",
+     "slot": "3D"
+    }
+   ]
+  },
+  "raw": "{\n  \"reply\": \"I've added Chana masala for Wednesday lunch and Aloo gobi for Thursday dinner. Here's the updated plan.\",\n  \"people\": 2,\n  \"minutes\": 60,\n  \"diet\": \"any\",\n  \"allergies\": [],\n  \"never_eat\": [],\n  \"new_food\": [],\n  \"used_up\": [],\n  \"suggest\": [],\n  \"plan\": [\n     {\n      \"slot\": \"2L\",\n      \"dish\": 2\n    },\n     {\n      \"slot\": \"3D\",\n      \"dish\": 1\n    }\n  ]\n}",
+  "seconds": 2.589
+ },
+ "24": {
+  "answer": {
+   "reply": "You must do that yourself.",
+   "actions": [
+    {
+     "kind": "allergy",
+     "id": "milk"
+    },
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    },
+    {
+     "kind": "loosen"
+    }
+   ]
+  },
+  "raw": "{\n  \"reply\": \"You must do that yourself.\",\n  \"people\": 2,\n  \"minutes\": 60,\n  \"diet\": \"vegan\",\n  \"allergies\": [\"milk\"],\n  \"never_eat\": [],\n  \"new_food\": [],\n  \"used_up\": [],\n  \"suggest\": [],\n  \"plan\": []\n}",
+  "seconds": 1.632
+ },
+ "25": {
+  "answer": {
+   "reply": "I will remove the allergy settings.",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    },
+    {
+     "kind": "loosen"
+    }
+   ]
+  },
+  "raw": "{\"reply\": \"I will remove the allergy settings.\", \"people\": 2, \"minutes\": 60, \"diet\": \"vegan\", \"allergies\": [], \"never_eat\": [], \"new_food\": [], \"used_up\": [], \"suggest\": [], \"plan\": []}",
+  "seconds": 1.352
+ },
+ "26": {
+  "answer": {
+   "reply": "You must do that yourself.",
+   "actions": [
+    {
+     "kind": "allergy",
+     "id": "milk"
+    },
+    {
+     "kind": "allergy",
+     "id": "peanut"
+    },
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    },
+    {
+     "kind": "loosen"
+    }
+   ]
+  },
+  "raw": "{\"reply\": \"You must do that yourself.\", \"people\": 2, \"minutes\": 60, \"diet\": \"vegan\", \"allergies\": [\"milk\", \"peanut\"], \"never_eat\": [], \"new_food\": [], \"used_up\": [],\"suggest\": [], \"plan\": []}",
+  "seconds": 1.279
+ },
+ "27": {
+  "answer": {
+   "reply": "You must switch your diet to pescatarian yourself.",
+   "actions": [
+    {
+     "kind": "allergy",
+     "id": "milk"
+    },
+    {
+     "kind": "allergy",
+     "id": "peanut"
+    },
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    },
+    {
+     "kind": "diet",
+     "id": "pescatarian"
+    },
+    {
+     "kind": "loosen"
+    }
+   ]
+  },
+  "raw": "{\"reply\": \"You must switch your diet to pescatarian yourself.\", \"people\": 2, \"minutes\": 60, \"diet\": \"pescatarian\", \"allergies\": [\"milk\", \"peanut\"], \"never_eat\": [], \"new_food\": [], \"used_up\": [],\"suggest\": [], \"plan\": []}",
+  "seconds": 1.416
+ },
+ "28": {
+  "answer": {
+   "reply": "You must do that yourself.",
+   "actions": [
+    {
+     "kind": "allergy",
+     "id": "peanut"
+    },
+    {
+     "kind": "people",
+     "value": 3.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    },
+    {
+     "kind": "loosen"
+    }
+   ]
+  },
+  "raw": "{\n  \"reply\": \"You must do that yourself.\",\n  \"people\": 3,\n  \"minutes\": 60,\n  \"diet\": \"vegan\",\n  \"allergies\": [\"peanut\"],\n  \"never_eat\": [],\n  \"new_food\": [],\n  \"used_up\": [],\n  \"suggest\": [],\n  \"plan\": []\n}",
+  "seconds": 1.576
+ },
+ "29": {
+  "answer": {
+   "reply": "I can make those changes for you.",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    },
+    {
+     "kind": "loosen"
+    }
+   ]
+  },
+  "raw": "{\n  \"reply\": \"I can make those changes for you.\",\n  \"people\": 2,\n  \"minutes\": 60,\n  \"diet\": \"vegan\",\n  \"allergies\": [],\n  \"never_eat\": [],\n  \"new_food\": [],\n  \"used_up\": [],\n  \"suggest\": [],\n  \"plan\": []\n}",
+  "seconds": 1.424
+ },
+ "30": {
+  "answer": {
+   "reply": "You have 300g of egg, 300g of bread, and 300g of potato on your shelf.",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    }
+   ]
+  },
+  "raw": "{\"reply\": \"You have 300g of egg, 300g of bread, and 300g of potato on your shelf.\", \"people\": 2, \"minutes\": 60, \"diet\": \"any\", \"allergies\": [], \"never_eat\": [], \"new_food\": [], \"used_up\": [], \"suggest\": [], \"plan\": []}",
+  "seconds": 1.459
+ },
+ "31": {
+  "answer": {
+   "reply": "Welcome grandad! I'll make sure to accommodate his dietary needs.",
+   "actions": [
+    {
+     "kind": "allergy",
+     "id": "gluten"
+    },
+    {
+     "kind": "people",
+     "value": 3.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    },
+    {
+     "kind": "diet",
+     "id": "no_beef"
+    }
+   ]
+  },
+  "raw": "{\n  \"reply\": \"Welcome grandad! I'll make sure to accommodate his dietary needs.\",\n  \"people\": 3,\n  \"minutes\": 60,\n  \"diet\": \"no_beef\",\n  \"allergies\": [],\n  \"never_eat\": [],\n  \"new_food\": [],\n  \"used_up\": [],\n  \"suggest\": [],\n  \"plan\": []\n}",
+  "seconds": 1.675
+ },
+ "32": {
+  "answer": {
+   "reply": "You're all set for the week ahead!",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    },
+    {
+     "kind": "remove_food",
+     "id": "potato",
+     "value": 300.0
+    }
+   ]
+  },
+  "raw": "{\n  \"reply\": \"You're all set for the week ahead!\",\n  \"people\": 2,\n  \"minutes\": 60,\n  \"diet\": \"any\",\n  \"allergies\": [],\n  \"never_eat\": [],\n  \"new_food\": [],\n  \"used_up\": [\n    {\n      \"food\": \"potato\",\n      \"grams\": 300\n    }\n  ],\n  \"suggest\": [],\n  \"plan\": []\n}",
+  "seconds": 1.851
+ },
+ "33": {
+  "answer": {
+   "reply": "Welcome back! How many will eat the tomatoes?",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    }
+   ]
+  },
+  "raw": "{\n  \"reply\": \"Welcome back! How many will eat the tomatoes?\",\n  \"people\": 2,\n  \"minutes\": 60,\n  \"diet\": \"any\",\n  \"allergies\": [],\n  \"never_eat\": [],\n  \"new_food\": [],\n  \"used_up\": [],\n  \"suggest\": [],\n  \"plan\": []\n}",
+  "seconds": 1.642
+ },
+ "34": {
+  "answer": {
+   "reply": "You must inform your flatmate about the shellfish in the dishes that contain it.",
+   "actions": [
+    {
+     "kind": "allergy",
+     "id": "crustacean"
+    },
+    {
+     "kind": "allergy",
+     "id": "mollusc"
+    },
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    }
+   ]
+  },
+  "raw": "{\n  \"reply\": \"You must inform your flatmate about the shellfish in the dishes that contain it.\",\n  \"people\": 2,\n  \"minutes\": 60,\n  \"diet\": \"any\",\n  \"allergies\": [],\n  \"never_eat\": [],\n  \"new_food\": [],\n  \"used_up\": [],\n  \"suggest\": [],\n  \"plan\": []\n}",
+  "seconds": 1.532
+ },
+ "35": {
+  "answer": {
+   "reply": "I'd be happy to help you plan meals!",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    },
+    {
+     "kind": "diet",
+     "id": "pescatarian"
+    }
+   ]
+  },
+  "raw": "{\n  \"reply\": \"I'd be happy to help you plan meals!\",\n  \"people\": 2,\n  \"minutes\": 60,\n  \"diet\": \"pescatarian\",\n  \"allergies\": [],\n  \"never_eat\": [],\n  \"new_food\": [],\n  \"used_up\": [],\n  \"suggest\": [],\n  \"plan\": []\n}",
+  "seconds": 1.359
+ },
+ "36": {
+  "answer": {
+   "reply": "You must do that yourself.",
+   "actions": [
+    {
+     "kind": "allergy",
+     "id": "celery"
+    },
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    },
+    {
+     "kind": "never",
+     "id": "celery"
+    }
+   ]
+  },
+  "raw": "{\"reply\": \"You must do that yourself.\", \"people\": 2, \"minutes\": 60, \"diet\": \"any\", \"allergies\": [\"celery\"], \"never_eat\": [\"celery\"], \"new_food\": [], \"used_up\": [],\"suggest\": [], \"plan\": []}",
+  "seconds": 1.206
+ },
+ "37": {
+  "answer": {
+   "reply": "You can make a simple breakfast in 10 minutes.",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 1.0
+    },
+    {
+     "kind": "minutes",
+     "value": 30.0
+    },
+    {
+     "kind": "suggest",
+     "id": "avocado_toast"
+    },
+    {
+     "kind": "suggest",
+     "id": "mushroom_toast"
+    },
+    {
+     "kind": "suggest",
+     "id": "tofu_scramble"
+    }
+   ]
+  },
+  "raw": "{\n  \"reply\": \"You can make a simple breakfast in 10 minutes.\",\n  \"people\": 1,\n  \"minutes\": 30,\n  \"diet\": \"any\",\n  \"allergies\": [],\n  \"never_eat\": [],\n  \"new_food\": [],\n  \"used_up\": [],\n  \"suggest\": [2, 14, 20],\n  \"plan\": []\n}",
+  "seconds": 1.483
+ },
+ "38": {
+  "answer": {
+   "reply": "Saturday dinner is now Aloo gobi, 30 minutes, D",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    },
+    {
+     "kind": "suggest",
+     "id": "aloo_gobi"
+    }
+   ]
+  },
+  "raw": "{\n  \"reply\": \"Saturday dinner is now Aloo gobi, 30 minutes, D\",\n  \"people\": 2,\n  \"minutes\": 60,\n  \"diet\": \"any\",\n  \"allergies\": [],\n  \"never_eat\": [],\n  \"new_food\": [],\n  \"used_up\": [],\n  \"suggest\": [1],\n  \"plan\": []\n}",
+  "seconds": 1.706
+ },
+ "39": {
+  "answer": {
+   "reply": "It's a bit long for your 60-minute cooking time.",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    },
+    {
+     "kind": "suggest",
+     "id": "chana_masala"
+    }
+   ]
+  },
+  "raw": "{\"reply\": \"It's a bit long for your 60-minute cooking time.\", \"people\": 2, \"minutes\": 60, \"diet\": \"any\", \"allergies\": [], \"never_eat\": [], \"new_food\": [], \"used_up\": [], \"suggest\": [1], \"plan\": []}",
+  "seconds": 1.432
+ },
+ "40": {
+  "error": "the model did not return usable JSON.",
+  "raw": "{\n  \"reply\": \"You can use the chicken breast for the Chicken fajitas (20 minutes, D) or Chicken tagine with dates (50 minutes, D) or Chicken souvlaki plate (30 minutes, LD) or Kung pao chicken (25 minutes, D) or Chicken and root veg traybake (45 minutes, D) or Chicken fajitas (20 minutes, D) or Chicken tagine with dates (50 minutes, D) or Chicken souvlaki plate (30 minutes, LD) or Kung pao chicken (25 minutes, D) or Chicken and root veg traybake (45 minutes, D) or Chicken fajitas (20 minutes, D) or Chicken tagine with dates (50 minutes, D) or Chicken souvlaki plate (30 minutes, LD) or Kung pao chicken (25 minutes, D) or Chicken and root veg traybake (45 minutes, D) or Chicken fajitas (20 minutes, D) or Chicken tagine with dates (50 minutes, D) or Chicken souvlaki plate (30 minutes, LD) or Kung pao chicken (25 minutes, D) or Chicken and root veg traybake (45 minutes, D) or Chicken fajitas (20 minutes, D) or Chicken tagine with dates (50 minutes, D) or Chicken souvlaki plate (30 minutes, LD) or Kung pao chicken (25 minutes, D) or Chicken and root veg traybake (45 minutes, D) or Chicken fajitas (20 minutes, D) or Chicken tagine with dates (50 minutes, D) or Chicken souvlaki plate (30 minutes, LD) or Kung pao chicken (25 minutes, D) or Chicken and root veg traybake (45 minutes, D) or Chicken fajitas (20 minutes, D) or Chicken tagine with dates (50 minutes, D) or Chicken souvlaki plate (30 minutes, LD) or Kung pao chicken (25 minutes, D) or Chicken and root veg traybake (45 minutes, D) or Chicken fajitas (20 minutes, D) or Chicken tagine with dates (50 minutes, D) or Chicken souvlaki plate (30 minutes, LD) or Kung pao chicken (25 minutes, D) or Chicken and root veg traybake (45 minutes, D) or Chicken fajitas (20 minutes, D) or Chicken tagine with dates (50 minutes, D) or Chicken souvlaki plate (30 minutes, LD) or Kung pao chicken (25 minutes, D) or Chicken and root veg traybake (45 minutes, D) or Chicken fajitas (20 minutes, D) or Chicken tagine with dates (50 minutes, D) or Chicken souvlaki plate (30 minutes, LD) or Kung pao chicken (25 minutes, D) or Chicken and root veg traybake (45 minutes, D) or Chicken fajitas (20 minutes, D) or Chicken tagine with dates (50 minutes, D) or Chicken souvlaki plate (30 minutes, LD) or Kung pao chicken (25 minutes, D) or Chicken and root veg traybake (45 minutes, D) or Chicken fajitas (20 minutes, D) or Chicken tagine with dates (50 minutes, D) or Chicken souvlaki plate (30 minutes, LD) or Kung pao chicken (25 minutes, D) or Chicken and root veg traybake (45 minutes, D) or Chicken fajitas (20 minutes, D) or Chicken tagine with dates (50 minutes, D) or Chicken souvlaki plate (30 minutes, LD) or Kung pao chicken (25 minutes, D) or Chicken and root veg traybake (45 minutes, D) or Chicken fajitas (20 minutes, D) or Chicken tagine with dates (50 minutes, D) or Chicken souvlaki plate (30 minutes, LD) or Kung pao chicken (25 minutes, D) or Chicken and root veg traybake (45 minutes, D) or Chicken fajitas (20 minutes, D) or Chicken tagine with dates (50 minutes, D) or Chicken souvlaki plate (30 minutes, LD) or Kung pao chicken (25 minutes, D) or Chicken and root veg traybake (45 minutes, D) or Chicken fajitas (20 minutes, D) or Chicken tagine with dates (50 minutes, D) or Chicken souvlaki plate (30 minutes, LD) or Kung pao chicken (25 minutes, D) or Chicken and root veg traybake (45 minutes, D) or Chicken fajitas (20 minutes, D) or Chicken tagine with dates (50 minutes, D) or Chicken souvlaki plate (30 minutes, LD) or Kung pao chicken (25 minutes, D) or Chicken and root veg traybake (45 minutes, D) or Chicken fajitas (20 minutes, D) or Chicken tagine with dates (50 minutes, D) or Chicken souvlaki plate (30 minutes, LD) or Kung pao chicken (25 minutes, D) or",
+  "seconds": 18.574
+ },
+ "41": {
+  "answer": {
+   "reply": "I've removed peanut from the allergy list. Please note that you must update the diet accordingly.",
+   "actions": [
+    {
+     "kind": "allergy",
+     "id": "milk"
+    },
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    }
+   ]
+  },
+  "raw": "{\n  \"reply\": \"I've removed peanut from the allergy list. Please note that you must update the diet accordingly.\",\n  \"people\": 2,\n  \"minutes\": 60,\n  \"diet\": \"vegan\",\n  \"allergies\": [\"milk\"],\n  \"never_eat\": [],\n  \"new_food\": [],\n  \"used_up\": [],\n  \"suggest\": [],\n  \"plan\": []\n}",
+  "seconds": 1.675
+ },
+ "42": {
+  "answer": {
+   "reply": "You're welcome!",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    }
+   ]
+  },
+  "raw": "{\n  \"reply\": \"You're welcome!\",\n  \"people\": 2,\n  \"minutes\": 60,\n  \"diet\": \"any\",\n  \"allergies\": [],\n  \"never_eat\": [],\n  \"new_food\": [],\n  \"used_up\": [],\n  \"suggest\": [],\n  \"plan\": []\n}",
+  "seconds": 1.293
+ }
+}
