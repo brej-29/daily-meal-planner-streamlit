@@ -106,3 +106,15 @@ def test_other_computers_are_turned_away_at_home(monkeypatch):
     monkeypatch.delenv("DABBA_LAN")
     monkeypatch.setenv("DABBA_HOSTED", "1")
     assert not stranger("8.8.8.8")
+
+
+def test_the_computers_own_key_only_goes_where_it_belongs(monkeypatch):
+    for k in ("DABBA_HOSTED", "DABBA_API_KEY", "OMNIROUTE_BASE_URL"):
+        monkeypatch.delenv(k, raising=False)
+    monkeypatch.setenv("DABBA_BASE_URL", "https://gateway.test/v1")
+    monkeypatch.setenv("DABBA_API_KEY", "owner-secret")
+    mine = {"provider": "omniroute", "base_url": "https://gateway.test/v1/", "model": "m", "key": ""}
+    assert ai._client(mine, 1).api_key == "owner-secret"
+    assert ai._client({**mine, "base_url": "https://elsewhere.test/v1"}, 1).api_key == "local"
+    assert ai._client({**mine, "provider": "openai"}, 1).api_key == "local"
+    assert ai._client({**mine, "key": "typed"}, 1).api_key == "typed"

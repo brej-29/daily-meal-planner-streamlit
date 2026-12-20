@@ -72,9 +72,17 @@ def address(cfg: dict) -> str:
     return url.rstrip("/").replace("://localhost", "://127.0.0.1")  # Windows stalls about 2 s trying IPv6 first
 
 
+def key_for(cfg: dict) -> str:
+    """The key typed in the app, or this computer's own, which only ever goes to the address it was set up for and is never shown in a browser."""
+    if cfg.get("key"):
+        return cfg["key"]
+    d = defaults()
+    return d["key"] if d["key"] and cfg.get("provider") == d["provider"] and address(cfg) == address(d) else ""
+
+
 def _client(cfg: dict, timeout: float):
     from openai import OpenAI
-    return OpenAI(base_url=address(cfg), api_key=cfg.get("key") or "local", timeout=timeout, max_retries=0)
+    return OpenAI(base_url=address(cfg), api_key=key_for(cfg) or "local", timeout=timeout, max_retries=0)
 
 
 def _plain(e: Exception) -> str:

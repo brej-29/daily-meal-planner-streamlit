@@ -54,8 +54,6 @@ def start() -> None:
         d = ai.defaults()
         if d["provider"] and not s.doc["ai"]["provider"]:
             s.doc["ai"] = {k: d[k] for k in ("provider", "base_url", "model")}
-        if d["key"] and d["provider"] == s.doc["ai"]["provider"]:
-            s.ai_key = d["key"]
         s.fetched = not hosted()
     roll_plan(s.doc)
 
@@ -104,7 +102,7 @@ def cfg() -> dict:
 
 def helper_on() -> bool:
     c = cfg()
-    return bool(c["provider"] in ai.providers() and c["model"] and (c["key"] or not ai.providers()[c["provider"]][2] or c["provider"] == "omniroute"))
+    return bool(c["provider"] in ai.providers() and c["model"] and (ai.key_for(c) or not ai.providers()[c["provider"]][2] or c["provider"] == "omniroute"))
 
 
 # ------------------------------------------------------------------ plan
@@ -338,7 +336,7 @@ def helper_dialog() -> None:
             st.rerun()
         return
     url = st.text_input("Address", d["base_url"] if d["provider"] == p and d["base_url"] else book_[p][1]) if p in ai.LOCAL else ""
-    key = st.text_input("Your API key", ss().ai_key if d["provider"] == p else "", type="password",
+    key = st.text_input("Your API key", ss().ai_key if d["provider"] == p else "", type="password", placeholder="Using the key set on this computer" if ai.key_for({"provider": p, "base_url": url}) else "",
                         help="Kept for this visit only. It is never saved to disk or to your browser.") if book_[p][2] else ""
     try_cfg = {"provider": p, "base_url": url, "key": key, "model": ""}
     if st.button("Find models"):
