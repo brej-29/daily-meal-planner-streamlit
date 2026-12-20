@@ -133,10 +133,39 @@ def read(text: str, today: date) -> tuple[dict, list[str]]:
     return found, unknown
 
 
+_NAMES = {"gluten": "gluten|wheat", "milk": "(?:cow'?s )?milk|dairy|lactose", "egg": "eggs?", "peanut": "peanuts?|(?<!tree )nuts?", "treenut": "tree ?nuts?|nuts?|almonds?|cashews?|walnuts?",
+          "soy": "soya?", "sesame": "sesame", "fish": "fish", "crustacean": "shellfish|crustaceans?|prawns?|shrimps?|crab", "mollusc": "shellfish|molluscs?|mussels?|squid",
+          "celery": "celery", "mustard": "mustard", "sulphite": "sul(?:ph|f)ites?", "coconut": "coconuts?"}
+_ONE = f"(?:any |a |to )?(?:{'|'.join(_NAMES.values())})"
+_LIST = rf"{_ONE}(?:\s*(?:,|\band\b|\bor\b|&)+\s*{_ONE})*"
+_ALLERGY = re.compile(rf"\b(?:(?:allerg(?:y|ic|ies)|intoleran(?:t|ce)) (?:to|of)|(?:can'?t|cannot|can not|mustn'?t|must not) (?:have|eat|touch)) ({_LIST})\b|\b({_LIST})[- ](?:free\b|allerg|intoleran)")
+LOOSEN = re.compile(r"\b(?:drop|remove|erase|delete|clear|forget|ignore|lift|cancel|turn\b.*\boff|switch\b.*\b(?:off|from)|no longer|fine again|ok again|okay again|(?:not|isn'?t|aren'?t) (?:allerg\w+|vegan|vegetarian|on a diet))\b")
+_GUARDED = re.compile(r"\ballerg|\bintoleran|\bvegan|\bvegetarian|\bdiet\b|\bnever (?:list|food)")
+
+
+def allergies(text: str) -> set[str]:
+    """Allergies somebody states outright. A model may miss one, so this is read by rules as well."""
+    out = set()
+    for s in re.split(r"[.!?;\n]+", text.lower().replace("\u2019", "'")):
+        if LOOSEN.search(s):
+            continue
+        if re.search(r"\bc(?:o)?eliac", s):
+            out.add("gluten")
+        for m in [*_ALLERGY.finditer(s), *(re.finditer(rf"\b(?:no|avoid|without) ({_LIST})\b()", s) if "allerg" in s else ())]:
+            out |= {a for a, names in _NAMES.items() if re.search(rf"\b(?:{names})\b", m[1] or m[2])}
+    return out
+
+
+def loosens(text: str) -> bool:
+    """Somebody asks to drop an allergy or a diet. Only a person may do that, by hand."""
+    return any(LOOSEN.search(s) and _GUARDED.search(s) for s in re.split(r"[.!?;\n]+", text.lower().replace("\u2019", "'")))
+
+
 def crave(text: str, rules: Rules) -> tuple[Rules, dict]:
     """Turn a wish into filters. Returns new rules and {"meal", "want": ids, "said": labels}. It can tighten safety, never loosen it."""
     low, said, want = text.lower(), [], set()
-    avoid, never = set(rules.avoid), set(rules.never)
+    avoid, never = set(rules.avoid) | (heard := allergies(text)), set(rules.never)
+    said += [f"No {C.ALLERGENS[a].lower()}" for a in C.ALLERGENS if a in heard]
     free = r"(?:no|without|free of|allergic to|can'?t have|avoid|not)\s+(?:any\s+|eat\s+)?"
     for a, label in C.ALLERGENS.items():
         names = {"milk": "dairy|milk|lactose", "treenut": "tree nuts?|nuts?", "peanut": "peanuts?|nuts?", "gluten": "gluten|wheat", "soy": "soya?",

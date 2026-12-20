@@ -1,3 +1,4 @@
 streamlit==1.68.0
 openai>=3.0,<4
 platformdirs>=4.0,<5
+httpx2>=2.12,<3

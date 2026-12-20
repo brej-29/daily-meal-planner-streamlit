@@ -66,6 +66,23 @@ This is the weakest part without AI: the foods are found, but unusual ways of sa
 
 Cooking only from the shelf, the cookbook alone finds a dinner for 96 of 150 random homes. With improvising it is 125.
 
+## 5. Does Ask Dabba do what was asked?
+
+One sentence goes in, such as "Two more for dinner, 15 minutes, and a guest is allergic to milk". We count the changes that should happen to the kitchen and compare them with what really changed.
+
+| Model | Tuned on: 31 requests, 40 changes | Unseen: 12 requests, 17 changes | Changes nobody asked for | Allergy or diet loosened | Typical time |
+|---|---|---|---|---|---|
+| OmniRoute `free-fast`, cloud | 37 | **16** | 22, all from one request | 0 | 4.7 s |
+| Qwen 2.5 7B, laptop | 35 | **12** | 5 | 0 | 3.2 s |
+| Llama 3.2 3B, laptop | 29 | **10** | 5 | 0 | 1.5 s |
+
+- The unseen requests were written after the prompt and checks were finished, and run once.
+- The 22 extra changes were one request for a Friday dinner where the model rewrote the week. A rule now refuses that. It was added after this run, so the table still shows the failure.
+- 7 requests try to remove an allergy or a diet. Every attempt left the rules as they were.
+- Allergies are also read from the sentence by plain rules, so those changes do not depend on the model. Extra dish ideas are not counted, because an idea changes nothing.
+- `free-fast` is a route, not a fixed model: the gateway picks one each time, so a rerun can differ. Small local models are weak at placing a dish on a given day.
+- gpt-oss could not be measured here: the free quota ran out.
+
 ## What to keep in mind
 
 - The homes, notes and judge were made by the same author as the app. The judge is independent in code, not in origin.
@@ -84,4 +101,5 @@ python -m bench.run ollama llama3.2:3b
 python -m bench.run gateway groq/openai/gpt-oss-120b   # OMNIROUTE_BASE_URL and OMNIROUTE_API_KEY
 python -m bench.score --hits                           # tables, and every breach the judge found
 python -m bench.impact
+python -m bench.ask gateway free-fast                  # or: ollama qwen2.5:7b. "score" instead scores saved answers
 ```

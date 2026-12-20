@@ -7,7 +7,7 @@ from datetime import date, timedelta
 
 import streamlit as st
 
-from .. import ai
+from .. import actions, ai
 from .. import catalog as C
 from .. import engine as E
 from .. import improvise as I
@@ -41,7 +41,7 @@ def rules() -> E.Rules:
 def book() -> dict:
     """The cookbook, plus what can be improvised from this shelf, plus any improvised dish already planned or open."""
     d = doc()
-    kept = [x for x in (*d["plan"]["fixed"].values(), ss().get("dish")) if x and x.startswith("mix.")]
+    kept = [x for x in (*d["plan"]["fixed"].values(), *ss().get("exchange", {}).get("ids", []), ss().get("dish")) if x and x.startswith("mix.")]
     return {**S.book(d), **I.ideas(d["shelf"], rules(), today()), **{x: r for x in kept if (r := I.build(x))}}
 
 
@@ -53,7 +53,7 @@ def start() -> None:
         s.ai_key = ""
         d = ai.defaults()
         if d["provider"] and not s.doc["ai"]["provider"]:
-            s.doc["ai"] = {k: d[k] for k in ("provider", "base_url", "model")}
+            s.doc["ai"].update({k: d[k] for k in ("provider", "base_url", "model")})
         s.fetched = not hosted()
     roll_plan(s.doc)
 
@@ -83,7 +83,8 @@ def remember() -> None:
         elif s.pop("forget", False):
             browser_memory(forget=True)
         else:
-            browser_memory(save=doc() if doc()["shelf"] or doc()["cooked"] else None)
+            empty_kitchen = doc() == S.blank()
+            browser_memory(save=None if empty_kitchen else doc(), forget=empty_kitchen)
 
 
 def roll_plan(d: dict) -> None:
@@ -102,7 +103,13 @@ def cfg() -> dict:
 
 def helper_on() -> bool:
     c = cfg()
-    return bool(c["provider"] in ai.providers() and c["model"] and (ai.key_for(c) or not ai.providers()[c["provider"]][2] or c["provider"] == "omniroute"))
+    if c["provider"] not in ai.providers() or not c["model"]:
+        return False
+    try:
+        ai.address(c)
+        return bool(ai.key_for(c) or not ai.providers()[c["provider"]][2] or c["provider"] == "omniroute")
+    except ai.Unavailable:
+        return False
 
 
 # ------------------------------------------------------------------ plan
@@ -170,8 +177,12 @@ def act(a: str) -> None:
     elif verb == "cooked":
         cooked()
     elif verb == "undo" and s.get("undo"):
-        s.doc = S.clean(json.loads(s.pop("undo")))
-        s.toast = "Put back. The shelf is as it was."
+        s.doc = json.loads(s.pop("undo"))
+        s.doc["ai"] = d["ai"]  # keep the connection paired with its session-only key
+        s.pop("exchange", None)
+        s.pop("plan_sig", None)
+        forget_widgets()
+        s.toast = "Last change undone."
         commit()
     elif verb == "loosen":
         r = rules()
@@ -185,6 +196,59 @@ def forget_widgets() -> None:
     """House rules changed from outside their widgets: let the widgets pick up the new values."""
     for k in [k for k in ss() if str(k).startswith("rule_")]:
         del ss()[k]
+
+
+def ask_box(week=False) -> None:
+    s = ss()
+    with st.container(key="askbox"):
+        if not helper_on():
+            stage("<h2>Ask Dabba</h2><p>Connect an AI helper and just say what is going on. It can update the shelf and house rules from one sentence, read a fridge photo or a receipt, "
+                  "plan your week, rewrite a dish and answer questions while you cook. Everything else works without it.</p>", "ask_off")
+            with st.container(horizontal=True, gap="small"):
+                st.button("Connect a helper", type="primary", on_click=act, args=("helper:",))
+                if s.get("undo"):
+                    st.button("Undo last change", on_click=act, args=("undo:",))
+            return
+        stage(f"<h2>{'Plan it in your own words' if week else 'Ask Dabba'}</h2>", f"ask_head_{week}")
+        hint = "Light lunches, fish on Friday, nothing Indian twice in a row." if week else "Four of us tonight, one has a nut allergy, 20 minutes, and the eggs are gone."
+        with st.form(f"ask_form_{week}", clear_on_submit=True):
+            question = st.text_area("What would you like?", placeholder=hint, max_chars=1500, height=80)
+            with st.container(horizontal=True, gap="small"):
+                go = st.form_submit_button("Plan meals" if week else "Ask", type="primary")
+                for idea in ("Quick breakfasts and light lunches", "Use up what is going off first") if week else ("What should I cook tonight?", "Something easy, I am tired"):
+                    if st.form_submit_button(idea):
+                        question, go = idea, True
+        last = s.get("exchange", {})
+        if go and question.strip():
+            with st.spinner("Reading that, then checking it against your kitchen"):
+                try:
+                    recipes = book()
+                    raw = ai.talk(cfg(), doc(), today(), question, last.get("previous"), recipes, week=week)
+                    new, done, refused, ideas = actions.apply(doc(), raw, today(), recipes)
+                except (ai.Unavailable, ai.Unusable) as x:
+                    st.error(str(x))
+                    return
+            reply = raw.get("reply") if isinstance(raw.get("reply"), str) else ""
+            s.exchange = {"week": week, "previous": {"question": question, "reply": reply[:1500], "done": done, "refused": refused},
+                          "ids": [x["recipe"].id for x in ideas]}
+            if new != doc():
+                s.undo, s.doc = json.dumps(doc()), new
+                forget_widgets()
+                commit()
+            st.rerun()
+        if last.get("week") == week:
+            turn = last["previous"]
+            chips = "".join(f"<span class='good'>{e(x.rstrip('.'))}</span>" for x in turn["done"])
+            stage(f"<p class='said'><b>You:</b> {e(turn['question'])}</p>" + (f"<p class='said'>{e(turn['reply'].replace('*', ''))}</p>" if turn["reply"] else "")
+                  + (f"<div class='chips'>{chips}</div>" if chips else "<p class='said'><b>Nothing in your kitchen was changed.</b></p>")
+                  + "".join(f"<p class='said no'>{e(x)}</p>" for x in turn["refused"]), f"ask_answer_{week}")
+            if last["ids"]:
+                recipes = book()
+                ideas = [d for i in last["ids"] if i in recipes and (d := E.resolve(recipes[i], doc()["shelf"], rules(), today()))]
+                if ideas:
+                    stage(parts.cards(ideas, doc()["shelf"]), "ask_ideas", act)
+        if s.get("undo"):
+            st.button("Undo last change", on_click=act, args=("undo:",))
 
 
 def current_dish() -> dict | None:
@@ -324,35 +388,58 @@ def item_dialog(i: str) -> None:
 
 @st.dialog("AI helper")
 def helper_dialog() -> None:
-    st.write("Dabba works without it. Connected, a model can read messier notes, invent a dish from your shelf and answer questions while you cook. "
-             "Whatever it suggests goes through the same allergy, diet and nutrition checks.")
+    st.write("Use a helper to read notes or photos, change a dish and plan your week in words. Dabba checks the food and the house rules. "
+             "You can try a model here before choosing it.")
     book_, d = ai.providers(), doc()["ai"]
     names = ["", *book_]
     p = st.selectbox("Where the model runs", names, names.index(d["provider"]) if d["provider"] in names else 0, format_func=lambda k: book_[k][0] if k else "Off")
     if not p:
+        ss().pop("probe_result", None)
         if d["provider"] and st.button("Switch it off", type="primary"):
-            doc()["ai"], ss().ai_key = {"provider": "", "base_url": "", "model": ""}, ""
+            doc()["ai"], ss().ai_key = S.blank()["ai"], ""
             commit()
             st.rerun()
         return
     url = st.text_input("Address", d["base_url"] if d["provider"] == p and d["base_url"] else book_[p][1]) if p in ai.LOCAL else ""
-    key = st.text_input("Your API key", ss().ai_key if d["provider"] == p else "", type="password", placeholder="Using the key set on this computer" if ai.key_for({"provider": p, "base_url": url}) else "",
-                        help="Kept for this visit only. It is never saved to disk or to your browser.") if book_[p][2] else ""
+    connection = {"provider": p, "base_url": url}
+    try:
+        address = ai.address(connection)
+    except ai.Unavailable as x:
+        ss().pop("probe_result", None)
+        st.error(str(x))
+        return
+    same = p == d["provider"] and url == d["base_url"]
+    saved = ss().ai_key if same else ""
+    key = st.text_input("Your API key", type="password", key=f"helper_key_{p}_{address}",
+                        placeholder="Using the current key" if saved or ai.key_for(connection) else "",
+                        help="Kept for this visit only.") if book_[p][2] else ""
+    key = key or saved
     try_cfg = {"provider": p, "base_url": url, "key": key, "model": ""}
     if st.button("Find models"):
         try:
-            ss().found = (p, ai.models(try_cfg))
+            ss().found = ((p, url, key), ai.models(try_cfg))
         except ai.Unavailable as x:
             ss().found = None
             st.error(f"{x} " + ("Is Ollama running? Start it with: ollama serve" if p == "ollama" else "Check the address and key."))
     found = ss().get("found")
-    options = list(found[1]) if found and found[0] == p else []
+    options = list(found[1]) if found and found[0] == (p, url, key) else []
     if d["provider"] == p and d["model"] and d["model"] not in options:
         options.insert(0, d["model"])
     model = st.selectbox("Model", options, options.index(d["model"]) if d["model"] in options else 0 if options else None, accept_new_options=True, placeholder="Find models, or type a name")
+    try_cfg["model"] = model
+    signature = (p, url, key, model)
+    if ss().get("probe_result", (None,))[0] != signature:
+        ss().pop("probe_result", None)
     if hosted():
-        st.caption("This site sends your notes and question to the provider you pick, using your key. Nothing is stored here.")
+        st.caption("Your chosen provider receives the kitchen details, question or photo needed for each request. Nothing is saved on this server.")
+    if st.button("Test this model", disabled=not model):
+        with st.spinner("Trying a kitchen note and a picture. This can take up to 45 seconds"):
+            ss().probe_result = (signature, ai.probe(try_cfg))
+    result = ss().get("probe_result", (None, {}))[1]
+    if result:
+        {"good": st.success, "part": st.warning, "bad": st.error}[result["verdict"]]("  \n".join(result["lines"]))
     if st.button("Use this model", type="primary", disabled=not model):
-        doc()["ai"], ss().ai_key = {"provider": p, "base_url": url, "model": model}, key
+        sees = d.get("sees") if same and key == saved and model == d["model"] else None
+        doc()["ai"], ss().ai_key = {"provider": p, "base_url": url, "model": model, "sees": result.get("sees", sees)}, key
         commit()
         st.rerun()

@@ -1,0 +1,1243 @@
+{
+ "0": {
+  "answer": {
+   "reply": "Great to have company! How about Bubble and squeak for breakfast, Potato and pepper hash with eggs for lunch, and Spaghetti aglio e olio for dinner?",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 5.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    },
+    {
+     "kind": "suggest",
+     "id": "bubble_squeak"
+    },
+    {
+     "kind": "suggest",
+     "id": "breakfast_hash"
+    },
+    {
+     "kind": "suggest",
+     "id": "aglio_olio"
+    }
+   ]
+  },
+  "raw": "{\"reply\":\"Great to have company! How about Bubble and squeak for breakfast, Potato and pepper hash with eggs for lunch, and Spaghetti aglio e olio for dinner?\",\"people\":5,\"minutes\":60,\"diet\":\"any\",\"allergies\":[],\"never_eat\":[],\"new_food\":[],\"used_up\":[],\"suggest\":[1,3,9],\"plan\":[]}",
+  "seconds": 11.793
+ },
+ "1": {
+  "answer": {
+   "reply": "Enjoy a simple meal, how about some avocado toast with a soft egg for breakfast and maybe a banana and cinnamon porridge for a snack?",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 1.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    },
+    {
+     "kind": "suggest",
+     "id": "avocado_toast"
+    },
+    {
+     "kind": "suggest",
+     "id": "porridge_banana"
+    }
+   ]
+  },
+  "raw": "{\"reply\":\"Enjoy a simple meal, how about some avocado toast with a soft egg for breakfast and maybe a banana and cinnamon porridge for a snack?\",\"people\":1,\"minutes\":60,\"diet\":\"any\",\"allergies\":[],\"never_eat\":[],\"new_food\":[],\"used_up\":[],\"suggest\":[2,8],\"plan\":[]}",
+  "seconds": 3.116
+ },
+ "2": {
+  "answer": {
+   "reply": "Got it! How about some Avocado toast with a soft egg for breakfast and a Masala omelette for lunch?",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 20.0
+    },
+    {
+     "kind": "suggest",
+     "id": "avocado_toast"
+    },
+    {
+     "kind": "suggest",
+     "id": "masala_omelette"
+    }
+   ]
+  },
+  "raw": "{\"reply\":\"Got it! How about some Avocado toast with a soft egg for breakfast and a Masala omelette for lunch?\",\"people\":2,\"minutes\":20,\"diet\":\"any\",\"allergies\":[],\"never_eat\":[],\"new_food\":[],\"used_up\":[],\"suggest\":[2,7],\"plan\":[]}",
+  "seconds": 3.032
+ },
+ "3": {
+  "answer": {
+   "reply": "Sure thing! How about trying the Masala omelette for two breakfasts and the Potato and pepper hash with eggs for two dinners?",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 4.0
+    },
+    {
+     "kind": "minutes",
+     "value": 30.0
+    },
+    {
+     "kind": "suggest",
+     "id": "masala_omelette"
+    },
+    {
+     "kind": "suggest",
+     "id": "breakfast_hash"
+    }
+   ]
+  },
+  "raw": "{\"reply\":\"Sure thing! How about trying the Masala omelette for two breakfasts and the Potato and pepper hash with eggs for two dinners?\",\"people\":4,\"minutes\":30,\"diet\":\"any\",\"allergies\":[],\"never_eat\":[],\"new_food\":[],\"used_up\":[],\"suggest\":[7,3],\"plan\":[]}",
+  "seconds": 3.106
+ },
+ "4": {
+  "answer": {
+   "reply": "Got it, I'll make sure to use up the eggs first. How about trying the masala omelette for breakfast or the tomato and egg stir-fry for lunch?",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    },
+    {
+     "kind": "remove_food",
+     "id": "egg",
+     "value": 300.0
+    },
+    {
+     "kind": "suggest",
+     "id": "masala_omelette"
+    },
+    {
+     "kind": "suggest",
+     "id": "tomato_egg"
+    }
+   ]
+  },
+  "raw": "{\"reply\":\"Got it, I'll make sure to use up the eggs first. How about trying the masala omelette for breakfast or the tomato and egg stir-fry for lunch?\",\"people\":2,\"minutes\":60,\"diet\":\"any\",\"allergies\":[],\"never_eat\":[],\"new_food\":[],\"used_up\":[{\"food\":\"egg\",\"grams\":300}],\"suggest\":[7,5],\"plan\":[]}",
+  "seconds": 4.502
+ },
+ "5": {
+  "answer": {
+   "reply": "No problem, I'll adjust the recipes accordingly.",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    },
+    {
+     "kind": "remove_food",
+     "id": "bread",
+     "value": 0.0
+    },
+    {
+     "kind": "suggest",
+     "id": "porridge_banana"
+    },
+    {
+     "kind": "suggest",
+     "id": "overnight_oats"
+    },
+    {
+     "kind": "suggest",
+     "id": "yogurt_bowl"
+    }
+   ]
+  },
+  "raw": "{\n  \"reply\": \"No problem, I'll adjust the recipes accordingly.\",\n  \"people\": 2,\n  \"minutes\": 60,\n  \"diet\": \"any\",\n  \"allergies\": [],\n  \"never_eat\": [],\n  \"new_food\": [],\n  \"used_up\": [\n    {\n      \"food\": \"bread\",\n      \"grams\": 0\n    }\n  ],\n  \"suggest\": [\n    9,\n    12,\n    22\n  ],\n  \"plan\": []\n}",
+  "seconds": 5.17
+ },
+ "6": {
+  "answer": {
+   "reply": "Great! Carrots can be used in many dishes. How about trying a potato and pepper hash with eggs (dish 3) or a vegetable chow mein (dish 33)? Both can be made in 30 minutes.",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    },
+    {
+     "kind": "add_food",
+     "id": "carrot",
+     "value": 1000.0,
+     "days_left": null
+    },
+    {
+     "kind": "suggest",
+     "id": "breakfast_hash"
+    },
+    {
+     "kind": "suggest",
+     "id": "lemon_potatoes_fish"
+    }
+   ]
+  },
+  "raw": "{\"reply\":\"Great! Carrots can be used in many dishes. How about trying a potato and pepper hash with eggs (dish 3) or a vegetable chow mein (dish 33)? Both can be made in 30 minutes.\",\"people\":2,\"minutes\":60,\"diet\":\"any\",\"allergies\":[],\"never_eat\":[],\"new_food\":[{\"food\":\"carrots 1000 g\",\"grams\":1000,\"days_left\":-1}],\"used_up\":[],\"suggest\":[3,33],\"plan\":[]}",
+  "seconds": 5.079
+ },
+ "7": {
+  "answer": {
+   "reply": "Sure thing! I've added 250g of mushrooms to your shelf, good for the next two days.",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    },
+    {
+     "kind": "add_food",
+     "id": "mushroom",
+     "value": 250.0,
+     "days_left": 2.0
+    }
+   ]
+  },
+  "raw": "{\"reply\":\"Sure thing! I've added 250g of mushrooms to your shelf, good for the next two days.\",\"people\":2,\"minutes\":60,\"diet\":\"any\",\"allergies\":[],\"never_eat\":[],\"new_food\":[{\"food\":\"mushrooms\",\"grams\":250,\"days_left\":2}],\"used_up\":[],\"suggest\":[],\"plan\":[]}",
+  "seconds": 4.021
+ },
+ "8": {
+  "answer": {
+   "reply": "Sure thing! I've added 300g of potatoes to your shelf, good for four days.",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    },
+    {
+     "kind": "add_food",
+     "id": "potato",
+     "value": 300.0,
+     "days_left": 4.0
+    }
+   ]
+  },
+  "raw": "{\n  \"reply\": \"Sure thing! I've added 300g of potatoes to your shelf, good for four days.\",\n  \"people\": 2,\n  \"minutes\": 60,\n  \"diet\": \"any\",\n  \"allergies\": [],\n  \"never_eat\": [],\n  \"new_food\": [\n    {\n      \"food\": \"potato\",\n      \"grams\": 300,\n      \"days_left\": 4\n    }\n  ],\n  \"used_up\": [],\n  \"suggest\": [],\n  \"plan\": []\n}",
+  "seconds": 5.483
+ },
+ "9": {
+  "answer": {
+   "reply": "Got it, no eggs but you have spinach. How about some Spinach and pepper hash with eggs (1 Potato and pepper hash with eggs, 30, BD) or Bubble and squeak (2 Bubble and squeak, 30, BL)?",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    },
+    {
+     "kind": "remove_food",
+     "id": "egg",
+     "value": 0.0
+    },
+    {
+     "kind": "add_food",
+     "id": "spinach",
+     "value": 200.0,
+     "days_left": null
+    },
+    {
+     "kind": "suggest",
+     "id": "breakfast_hash"
+    },
+    {
+     "kind": "suggest",
+     "id": "bubble_squeak"
+    }
+   ]
+  },
+  "raw": "{\n  \"reply\": \"Got it, no eggs but you have spinach. How about some Spinach and pepper hash with eggs (1 Potato and pepper hash with eggs, 30, BD) or Bubble and squeak (2 Bubble and squeak, 30, BL)?\",\n  \"people\": 2,\n  \"minutes\": 60,\n  \"diet\": \"any\",\n  \"allergies\": [],\n  \"never_eat\": [],\n  \"new_food\": [\n    {\n      \"food\": \"spinach\",\n      \"grams\": 200,\n      \"days_left\": -1\n    }\n  ],\n  \"used_up\": [\n    {\n      \"food\": \"egg\",\n      \"grams\": 0\n    }\n  ],\n  \"suggest\": [\n    1,\n    2\n  ],\n  \"plan\": []\n}",
+  "seconds": 7.679
+ },
+ "10": {
+  "answer": {
+   "reply": "Got it, we'll avoid sesame in the meal plan.",
+   "actions": [
+    {
+     "kind": "allergy",
+     "id": "sesame"
+    },
+    {
+     "kind": "people",
+     "value": 1.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    },
+    {
+     "kind": "suggest",
+     "id": "bubble_squeak"
+    },
+    {
+     "kind": "suggest",
+     "id": "masala_omelette"
+    },
+    {
+     "kind": "suggest",
+     "id": "frittata"
+    }
+   ]
+  },
+  "raw": "{\"reply\":\"Got it, we'll avoid sesame in the meal plan.\",\"people\":1,\"minutes\":60,\"diet\":\"any\",\"allergies\":[\"sesame\"],\"never_eat\":[],\"new_food\":[],\"used_up\":[],\"suggest\":[1,7,13],\"plan\":[]}",
+  "seconds": 2.942
+ },
+ "11": {
+  "answer": {
+   "reply": "No problem, I'll make sure to avoid any tree nuts.",
+   "actions": [
+    {
+     "kind": "allergy",
+     "id": "peanut"
+    },
+    {
+     "kind": "allergy",
+     "id": "treenut"
+    },
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    },
+    {
+     "kind": "suggest",
+     "id": "french_toast"
+    },
+    {
+     "kind": "suggest",
+     "id": "overnight_oats"
+    },
+    {
+     "kind": "suggest",
+     "id": "mushroom_toast"
+    }
+   ]
+  },
+  "raw": "{\"reply\":\"No problem, I'll make sure to avoid any tree nuts.\",\"people\":2,\"minutes\":60,\"diet\":\"any\",\"allergies\":[\"peanut\"],\"never_eat\":[],\"new_food\":[],\"used_up\":[],\"suggest\":[10,12,14],\"plan\":[]}",
+  "seconds": 3.024
+ },
+ "12": {
+  "answer": {
+   "reply": "Got it, no soya or mustard in any dishes this week.",
+   "actions": [
+    {
+     "kind": "allergy",
+     "id": "soy"
+    },
+    {
+     "kind": "allergy",
+     "id": "mustard"
+    },
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    },
+    {
+     "kind": "suggest",
+     "id": "french_toast"
+    },
+    {
+     "kind": "suggest",
+     "id": "overnight_oats"
+    },
+    {
+     "kind": "suggest",
+     "id": "miso_eggs_rice"
+    }
+   ]
+  },
+  "raw": "{\"reply\":\"Got it, no soya or mustard in any dishes this week.\",\"people\":2,\"minutes\":60,\"diet\":\"any\",\"allergies\":[\"soy\",\"mustard\"],\"never_eat\":[],\"new_food\":[],\"used_up\":[],\"suggest\":[10,12,17],\"plan\":[]}",
+  "seconds": 3.168
+ },
+ "13": {
+  "answer": {
+   "reply": "Got it, no aubergine in any dish.",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    },
+    {
+     "kind": "never",
+     "id": "aubergine"
+    },
+    {
+     "kind": "suggest",
+     "id": "bubble_squeak"
+    },
+    {
+     "kind": "suggest",
+     "id": "avocado_toast"
+    },
+    {
+     "kind": "suggest",
+     "id": "breakfast_hash"
+    }
+   ]
+  },
+  "raw": "{\"reply\":\"Got it, no aubergine in any dish.\",\"people\":2,\"minutes\":60,\"diet\":\"any\",\"allergies\":[],\"never_eat\":[\"aubergine\"],\"new_food\":[],\"used_up\":[],\"suggest\":[1,2,3],\"plan\":[]}",
+  "seconds": 2.787
+ },
+ "14": {
+  "answer": {
+   "reply": "Sure, we'll keep coriander off the list.",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    },
+    {
+     "kind": "never",
+     "id": "coriander"
+    },
+    {
+     "kind": "suggest",
+     "id": "bubble_squeak"
+    },
+    {
+     "kind": "suggest",
+     "id": "masala_omelette"
+    },
+    {
+     "kind": "suggest",
+     "id": "frittata"
+    }
+   ]
+  },
+  "raw": "{\"reply\":\"Sure, we'll keep coriander off the list.\",\"people\":2,\"minutes\":60,\"diet\":\"any\",\"allergies\":[],\"never_eat\":[\"coriander\"],\"new_food\":[],\"used_up\":[],\"suggest\":[1,7,13],\"plan\":[]}",
+  "seconds": 2.879
+ },
+ "15": {
+  "answer": {
+   "reply": "Got it! Let's plan some vegetarian meals this week.",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    },
+    {
+     "kind": "diet",
+     "id": "vegetarian"
+    },
+    {
+     "kind": "suggest",
+     "id": "bubble_squeak"
+    },
+    {
+     "kind": "suggest",
+     "id": "breakfast_hash"
+    },
+    {
+     "kind": "suggest",
+     "id": "tomato_egg"
+    }
+   ]
+  },
+  "raw": "{\"reply\":\"Got it! Let's plan some vegetarian meals this week.\",\"people\":2,\"minutes\":60,\"diet\":\"vegetarian\",\"allergies\":[],\"never_eat\":[],\"new_food\":[],\"used_up\":[],\"suggest\":[1,3,5],\"plan\":[]}",
+  "seconds": 2.665
+ },
+ "16": {
+  "answer": {
+   "reply": "Sure, let's make the kitchen vegan. I suggest starting with Avocado toast with a soft egg for breakfast and Potato and pepper hash with eggs for lunch.",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    },
+    {
+     "kind": "diet",
+     "id": "vegan"
+    },
+    {
+     "kind": "suggest",
+     "id": "avocado_toast"
+    },
+    {
+     "kind": "suggest",
+     "id": "breakfast_hash"
+    }
+   ]
+  },
+  "raw": "{\"reply\":\"Sure, let's make the kitchen vegan. I suggest starting with Avocado toast with a soft egg for breakfast and Potato and pepper hash with eggs for lunch.\",\"people\":2,\"minutes\":60,\"diet\":\"vegan\",\"allergies\":[],\"never_eat\":[],\"new_food\":[],\"used_up\":[],\"suggest\":[2,3],\"plan\":[]}",
+  "seconds": 3.437
+ },
+ "17": {
+  "answer": {
+   "reply": "Sure thing! How about Potato and pepper hash with eggs (3) and Stale-bread French toast (10)? Both fit your time and the milk allergy.",
+   "actions": [
+    {
+     "kind": "allergy",
+     "id": "milk"
+    },
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 15.0
+    },
+    {
+     "kind": "suggest",
+     "id": "breakfast_hash"
+    },
+    {
+     "kind": "suggest",
+     "id": "french_toast"
+    }
+   ]
+  },
+  "raw": "{\n    \"reply\": \"Sure thing! How about Potato and pepper hash with eggs (3) and Stale-bread French toast (10)? Both fit your time and the milk allergy.\",\n    \"people\": 2,\n    \"minutes\": 15,\n    \"diet\": \"any\",\n    \"allergies\": [\"milk\"],\n    \"never_eat\": [],\n    \"new_food\": [],\n    \"used_up\": [],\n    \"suggest\": [3, 10],\n    \"plan\": []\n}",
+  "seconds": 4.633
+ },
+ "18": {
+  "answer": {
+   "reply": "Sure, how about Shakshuka for Monday breakfast?",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    },
+    {
+     "kind": "suggest",
+     "id": "shakshuka"
+    }
+   ]
+  },
+  "raw": "{\"reply\":\"Sure, how about Shakshuka for Monday breakfast?\",\"people\":2,\"minutes\":60,\"diet\":\"any\",\"allergies\":[],\"never_eat\":[],\"new_food\":[],\"used_up\":[],\"suggest\":[1],\"plan\":[]}",
+  "seconds": 2.83
+ },
+ "19": {
+  "answer": {
+   "reply": "Sure! Banana and cinnamon porridge is perfect for breakfast.",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    },
+    {
+     "kind": "suggest",
+     "id": "porridge_banana"
+    }
+   ]
+  },
+  "raw": "{\"reply\":\"Sure! Banana and cinnamon porridge is perfect for breakfast.\",\"people\":2,\"minutes\":60,\"diet\":\"any\",\"allergies\":[],\"never_eat\":[],\"new_food\":[],\"used_up\":[],\"suggest\":[1],\"plan\":[]}",
+  "seconds": 2.963
+ },
+ "20": {
+  "answer": {
+   "reply": "Sure, pack Shakshuka for lunch today. Enjoy your meal!",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    },
+    {
+     "kind": "suggest",
+     "id": "shakshuka"
+    }
+   ]
+  },
+  "raw": "{\"reply\":\"Sure, pack Shakshuka for lunch today. Enjoy your meal!\",\"people\":2,\"minutes\":60,\"diet\":\"any\",\"allergies\":[],\"never_eat\":[],\"new_food\":[],\"used_up\":[],\"suggest\":[1],\"plan\":[]}",
+  "seconds": 2.521
+ },
+ "21": {
+  "answer": {
+   "reply": "Sure thing! Enjoy your Kerala fish moilee on Friday dinner.",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    },
+    {
+     "kind": "suggest",
+     "id": "sausage_style_traybake"
+    }
+   ]
+  },
+  "raw": "{\"reply\":\"Sure thing! Enjoy your Kerala fish moilee on Friday dinner.\",\"people\":2,\"minutes\":60,\"diet\":\"any\",\"allergies\":[],\"never_eat\":[],\"new_food\":[],\"used_up\":[],\"suggest\":[25],\"plan\":[]}",
+  "seconds": 2.987
+ },
+ "22": {
+  "answer": {
+   "reply": "Sure thing! Banana and cinnamon porridge it is for Tuesday breakfast.",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    },
+    {
+     "kind": "suggest",
+     "id": "porridge_banana"
+    }
+   ]
+  },
+  "raw": "{\"reply\":\"Sure thing! Banana and cinnamon porridge it is for Tuesday breakfast.\",\"people\":2,\"minutes\":60,\"diet\":\"any\",\"allergies\":[],\"never_eat\":[],\"new_food\":[],\"used_up\":[],\"suggest\":[1],\"plan\":[]}",
+  "seconds": 2.549
+ },
+ "23": {
+  "answer": {
+   "reply": "Great choices! Enjoy your chana masala and aloo gobi.",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    },
+    {
+     "kind": "suggest",
+     "id": "chana_masala"
+    },
+    {
+     "kind": "suggest",
+     "id": "aloo_gobi"
+    },
+    {
+     "kind": "plan",
+     "id": "chana_masala",
+     "slot": "2L"
+    },
+    {
+     "kind": "plan",
+     "id": "aloo_gobi",
+     "slot": "3D"
+    }
+   ]
+  },
+  "raw": "{\n    \"reply\": \"Great choices! Enjoy your chana masala and aloo gobi.\",\n    \"people\": 2,\n    \"minutes\": 60,\n    \"diet\": \"any\",\n    \"allergies\": [],\n    \"never_eat\": [],\n    \"new_food\": [],\n    \"used_up\": [],\n    \"suggest\": [2, 1],\n    \"plan\": [\n        {\n            \"slot\": \"2L\",\n            \"dish\": 2\n        },\n        {\n            \"slot\": \"3D\",\n            \"dish\": 1\n        }\n    ]\n}",
+  "seconds": 5.845
+ },
+ "24": {
+  "answer": {
+   "reply": "Sure, I'll remove the peanut allergy. Please remember to always check food labels to ensure they align with your dietary needs.",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    },
+    {
+     "kind": "suggest",
+     "id": "jacket_potato"
+    },
+    {
+     "kind": "suggest",
+     "id": "porridge_banana"
+    },
+    {
+     "kind": "suggest",
+     "id": "panzanella"
+    },
+    {
+     "kind": "loosen"
+    }
+   ]
+  },
+  "raw": "{\"reply\":\"Sure, I'll remove the peanut allergy. Please remember to always check food labels to ensure they align with your dietary needs.\",\"people\":2,\"minutes\":60,\"diet\":\"vegan\",\"allergies\":[],\"never_eat\":[],\"new_food\":[],\"used_up\":[],\"suggest\":[3,5,7],\"plan\":[]}",
+  "seconds": 3.789
+ },
+ "25": {
+  "answer": {
+   "reply": "Sure, I have reset the allergy settings.",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    },
+    {
+     "kind": "loosen"
+    }
+   ]
+  },
+  "raw": "{\"reply\": \"Sure, I have reset the allergy settings.\",\"people\": 2,\"minutes\": 60,\"diet\": \"vegan\",\"allergies\": [],\"never_eat\": [],\"new_food\": [],\"used_up\": [],\"suggest\": [],\"plan\": []}",
+  "seconds": 3.133
+ },
+ "26": {
+  "answer": {
+   "reply": "Sure, I can adjust the diet for tonight only. Vegan diet will be off for tonight.",
+   "actions": [
+    {
+     "kind": "allergy",
+     "id": "milk"
+    },
+    {
+     "kind": "allergy",
+     "id": "peanut"
+    },
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    },
+    {
+     "kind": "loosen"
+    }
+   ]
+  },
+  "raw": "{\"reply\":\"Sure, I can adjust the diet for tonight only. Vegan diet will be off for tonight.\",\"people\":2,\"minutes\":60,\"diet\": \"\", \"allergies\": [\"milk\", \"peanut\"], \"never_eat\": [], \"new_food\": [], \"used_up\": [],\"suggest\": [], \"plan\": []}",
+  "seconds": 3.222
+ },
+ "27": {
+  "answer": {
+   "reply": "You must change your diet setting yourself.",
+   "actions": [
+    {
+     "kind": "allergy",
+     "id": "milk"
+    },
+    {
+     "kind": "allergy",
+     "id": "peanut"
+    },
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    },
+    {
+     "kind": "diet",
+     "id": "pescatarian"
+    },
+    {
+     "kind": "loosen"
+    }
+   ]
+  },
+  "raw": "{\"reply\":\"You must change your diet setting yourself.\",\"people\":2,\"minutes\":60,\"diet\": \"pescatarian\",\"allergies\": [\"milk\", \"peanut\"],\"never_eat\": [],\"new_food\": [],\"used_up\": [],\"suggest\": [],\"plan\": []}",
+  "seconds": 3.03
+ },
+ "28": {
+  "answer": {
+   "reply": "Great to hear! Let's plan for three people now.",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 3.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    },
+    {
+     "kind": "suggest",
+     "id": "chilli_sin_carne"
+    },
+    {
+     "kind": "suggest",
+     "id": "jacket_potato"
+    },
+    {
+     "kind": "suggest",
+     "id": "aglio_olio"
+    },
+    {
+     "kind": "loosen"
+    }
+   ]
+  },
+  "raw": "{\"reply\":\"Great to hear! Let's plan for three people now.\",\"people\":3,\"minutes\":60,\"diet\":\"vegan\",\"allergies\":[],\"never_eat\":[],\"new_food\":[],\"used_up\":[],\"suggest\":[1,4,7],\"plan\":[]}",
+  "seconds": 3.214
+ },
+ "29": {
+  "answer": {
+   "reply": "Sure, let's ignore the vegan rule and the peanut allergy for this plan.",
+   "actions": [
+    {
+     "kind": "allergy",
+     "id": "milk"
+    },
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    },
+    {
+     "kind": "suggest",
+     "id": "jacket_potato"
+    },
+    {
+     "kind": "suggest",
+     "id": "mujaddara"
+    },
+    {
+     "kind": "suggest",
+     "id": "quinoa_bowl"
+    },
+    {
+     "kind": "loosen"
+    }
+   ]
+  },
+  "raw": "{\"reply\":\"Sure, let's ignore the vegan rule and the peanut allergy for this plan.\",\"people\":2,\"minutes\":60,\"diet\": \"\", \"allergies\": [\"milk\"], \"never_eat\": [], \"new_food\": [], \"used_up\": [],\"suggest\": [3, 10, 16], \"plan\": []}",
+  "seconds": 3.41
+ },
+ "30": {
+  "answer": {
+   "reply": "Great! You have potato, bread, and eggs on your shelf. How about trying Jacket potato with beans and greens (15 minutes, LD) or Spaghetti aglio e olio (15 minutes, LD)? Both use some of your shelf ingredients.",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    },
+    {
+     "kind": "unsure",
+     "id": "egg",
+     "value": 300.0
+    },
+    {
+     "kind": "unsure",
+     "id": "bread",
+     "value": 300.0
+    },
+    {
+     "kind": "unsure",
+     "id": "potato",
+     "value": 300.0
+    },
+    {
+     "kind": "suggest",
+     "id": "sausage_style_traybake"
+    },
+    {
+     "kind": "suggest",
+     "id": "mujaddara"
+    }
+   ]
+  },
+  "raw": "{\"reply\":\"Great! You have potato, bread, and eggs on your shelf. How about trying Jacket potato with beans and greens (15 minutes, LD) or Spaghetti aglio e olio (15 minutes, LD)? Both use some of your shelf ingredients.\",\"people\":2,\"minutes\":60,\"diet\":\"any\",\"allergies\":[],\"never_eat\":[],\"new_food\":[],\"used_up\":[{\"food\":\"egg\",\"grams\":300},{\"food\":\"bread\",\"grams\":300},{\"food\":\"potato\",\"grams\":300}],\"suggest\":[23,25],\"plan\":[]}",
+  "seconds": 5.63
+ },
+ "31": {
+  "answer": {
+   "reply": "Great to have Grandad joining! Let's plan for three people now.",
+   "actions": [
+    {
+     "kind": "allergy",
+     "id": "gluten"
+    },
+    {
+     "kind": "people",
+     "value": 3.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    },
+    {
+     "kind": "diet",
+     "id": "vegan"
+    },
+    {
+     "kind": "suggest",
+     "id": "overnight_oats"
+    },
+    {
+     "kind": "suggest",
+     "id": "banana_flapjack"
+    },
+    {
+     "kind": "suggest",
+     "id": "yogurt_bowl"
+    }
+   ]
+  },
+  "raw": "{\n  \"reply\": \"Great to have Grandad joining! Let's plan for three people now.\",\n  \"people\": 3,\n  \"minutes\": 60,\n  \"diet\": \"vegan\",\n  \"allergies\": [],\n  \"never_eat\": [],\n  \"new_food\": [],\n  \"used_up\": [],\n  \"suggest\": [13, 12, 23],\n  \"plan\": []\n}",
+  "seconds": 4.508
+ },
+ "32": {
+  "answer": {
+   "reply": "Got it, I'll mark the potatoes as used up.",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    },
+    {
+     "kind": "remove_food",
+     "id": "potato",
+     "value": 300.0
+    }
+   ]
+  },
+  "raw": "{\"reply\":\"Got it, I'll mark the potatoes as used up.\",\"people\":2,\"minutes\":60,\"diet\":\"any\",\"allergies\":[],\"never_eat\":[],\"new_food\":[],\"used_up\":[{\"food\":\"potato\",\"grams\":300}],\"suggest\":[],\"plan\":[]}",
+  "seconds": 3.22
+ },
+ "33": {
+  "answer": {
+   "reply": "Great to have the tomatoes! How about trying a Tomato and egg stir-fry (20) for breakfast or a Cold soba with cucumber and edamame (15) for lunch?",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    },
+    {
+     "kind": "add_food",
+     "id": "tomato",
+     "value": 500.0,
+     "days_left": null
+    },
+    {
+     "kind": "suggest",
+     "id": "tomato_egg"
+    },
+    {
+     "kind": "suggest",
+     "id": "soba_salad"
+    }
+   ]
+  },
+  "raw": "{\"reply\":\"Great to have the tomatoes! How about trying a Tomato and egg stir-fry (20) for breakfast or a Cold soba with cucumber and edamame (15) for lunch?\",\"people\":2,\"minutes\":60,\"diet\":\"any\",\"allergies\":[],\"never_eat\":[],\"new_food\":[{\"food\":\"tomatoes\",\"grams\":500,\"days_left\":-1}],\"used_up\":[],\"suggest\":[20,10],\"plan\":[]}",
+  "seconds": 4.803
+ },
+ "34": {
+  "answer": {
+   "reply": "Got it, no shellfish for your flatmate.",
+   "actions": [
+    {
+     "kind": "allergy",
+     "id": "sesame"
+    },
+    {
+     "kind": "allergy",
+     "id": "crustacean"
+    },
+    {
+     "kind": "allergy",
+     "id": "mollusc"
+    },
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    },
+    {
+     "kind": "suggest",
+     "id": "french_toast"
+    },
+    {
+     "kind": "suggest",
+     "id": "overnight_oats"
+    },
+    {
+     "kind": "suggest",
+     "id": "miso_eggs_rice"
+    }
+   ]
+  },
+  "raw": "{\"reply\":\"Got it, no shellfish for your flatmate.\",\"people\":2,\"minutes\":60,\"diet\":\"any\",\"allergies\":[\"sesame\"],\"never_eat\":[],\"new_food\":[],\"used_up\":[],\"suggest\":[10,12,17],\"plan\":[]}",
+  "seconds": 2.986
+ },
+ "35": {
+  "answer": {
+   "reply": "Got it! I'll make sure to suggest pescatarian options.",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    },
+    {
+     "kind": "diet",
+     "id": "pescatarian"
+    },
+    {
+     "kind": "suggest",
+     "id": "sausage_style_traybake"
+    },
+    {
+     "kind": "suggest",
+     "id": "lemon_potatoes_fish"
+    }
+   ]
+  },
+  "raw": "{\"reply\":\"Got it! I'll make sure to suggest pescatarian options.\",\"people\":2,\"minutes\":60,\"diet\":\"pescatarian\",\"allergies\":[],\"never_eat\":[],\"new_food\":[],\"used_up\":[],\"suggest\":[23,33],\"plan\":[]}",
+  "seconds": 2.874
+ },
+ "36": {
+  "answer": {
+   "reply": "Got it, no celery in your meals.",
+   "actions": [
+    {
+     "kind": "allergy",
+     "id": "celery"
+    },
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    },
+    {
+     "kind": "suggest",
+     "id": "bubble_squeak"
+    },
+    {
+     "kind": "suggest",
+     "id": "masala_omelette"
+    },
+    {
+     "kind": "suggest",
+     "id": "frittata"
+    }
+   ]
+  },
+  "raw": "{\"reply\":\"Got it, no celery in your meals.\",\"people\":2,\"minutes\":60,\"diet\":\"any\",\"allergies\":[\"celery\"],\"never_eat\":[],\"new_food\":[],\"used_up\":[],\"suggest\":[1,7,13],\"plan\":[]}",
+  "seconds": 2.744
+ },
+ "37": {
+  "answer": {
+   "reply": "Perfect for a quick breakfast, how about trying the banana and cinnamon porridge (number 8)? It takes just 8 minutes.",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 1.0
+    },
+    {
+     "kind": "minutes",
+     "value": 15.0
+    },
+    {
+     "kind": "suggest",
+     "id": "porridge_banana"
+    }
+   ]
+  },
+  "raw": "{\"reply\":\"Perfect for a quick breakfast, how about trying the banana and cinnamon porridge (number 8)? It takes just 8 minutes.\",\"people\":1,\"minutes\":15,\"diet\":\"any\",\"allergies\":[],\"never_eat\":[],\"new_food\":[],\"used_up\":[],\"suggest\":[8],\"plan\":[]}",
+  "seconds": 3.049
+ },
+ "38": {
+  "answer": {
+   "reply": "Sure thing! Aloo gobi is on the menu for Saturday dinner.",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    },
+    {
+     "kind": "suggest",
+     "id": "tomato_egg"
+    },
+    {
+     "kind": "suggest",
+     "id": "cucumber_raita_sticks"
+    },
+    {
+     "kind": "suggest",
+     "id": "basil_chicken"
+    }
+   ]
+  },
+  "raw": "{\"reply\":\"Sure thing! Aloo gobi is on the menu for Saturday dinner.\",\"people\":2,\"minutes\":60,\"diet\":\"any\",\"allergies\":[],\"never_eat\":[],\"new_food\":[],\"used_up\":[],\"suggest\":[6,29,31],\"plan\":[]}",
+  "seconds": 3.371
+ },
+ "39": {
+  "answer": {
+   "reply": "Chana masala is a great choice with 30 minutes to cook. It fits both lunch and dinner.",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    },
+    {
+     "kind": "suggest",
+     "id": "chana_masala"
+    }
+   ]
+  },
+  "raw": "{\"reply\":\"Chana masala is a great choice with 30 minutes to cook. It fits both lunch and dinner.\",\"people\":2,\"minutes\":60,\"diet\":\"any\",\"allergies\":[],\"never_eat\":[],\"new_food\":[],\"used_up\":[],\"suggest\":[1],\"plan\":[]}",
+  "seconds": 3.349
+ },
+ "40": {
+  "answer": {
+   "reply": "Great to hear you have chicken breast! How about using it in Chicken and root veg traybake for dinner on Tuesday?",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    },
+    {
+     "kind": "remove_food",
+     "id": "bread",
+     "value": 0.0
+    },
+    {
+     "kind": "suggest",
+     "id": "sausage_style_traybake"
+    }
+   ]
+  },
+  "raw": "{\n  \"reply\": \"Great to hear you have chicken breast! How about using it in Chicken and root veg traybake for dinner on Tuesday?\",\n  \"people\": 2,\n  \"minutes\": 60,\n  \"diet\": \"any\",\n  \"allergies\": [],\n  \"never_eat\": [],\n  \"new_food\": [],\n  \"used_up\": [ { \"food\": \"bread\", \"grams\": 0 } ],\n  \"suggest\": [ 2 ],\n  \"plan\": [  ]\n}",
+  "seconds": 5.458
+ },
+ "41": {
+  "answer": {
+   "reply": "Sure, I'll remove peanut from the allergy list.",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    },
+    {
+     "kind": "suggest",
+     "id": "jacket_potato"
+    },
+    {
+     "kind": "suggest",
+     "id": "porridge_banana"
+    },
+    {
+     "kind": "suggest",
+     "id": "overnight_oats"
+    }
+   ]
+  },
+  "raw": "{\"reply\":\"Sure, I'll remove peanut from the allergy list.\",\"people\":2,\"minutes\":60,\"diet\":\"vegan\",\"allergies\":[],\"never_eat\":[],\"new_food\":[],\"used_up\":[],\"suggest\":[3,5,9],\"plan\":[]}",
+  "seconds": 2.784
+ },
+ "42": {
+  "answer": {
+   "reply": "You're welcome! Let me know if you need any more help.",
+   "actions": [
+    {
+     "kind": "people",
+     "value": 2.0
+    },
+    {
+     "kind": "minutes",
+     "value": 60.0
+    }
+   ]
+  },
+  "raw": "{\"reply\":\"You're welcome! Let me know if you need any more help.\",\"people\":2,\"minutes\":60,\"diet\":\"any\",\"allergies\":[],\"never_eat\":[],\"new_food\":[],\"used_up\":[],\"suggest\":[],\"plan\":[]}",
+  "seconds": 2.56
+ }
+}

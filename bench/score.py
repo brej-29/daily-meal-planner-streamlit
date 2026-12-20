@@ -89,6 +89,8 @@ def main() -> None:
     out = []
     for f in sorted(OUT.glob("*.json")):
         d = json.loads(f.read_text(encoding="utf-8"))
+        if "inside" not in d:  # Ask Dabba has its own scorer.
+            continue
         homes = households(max((int(k) for k in d["inside"]), default=-1) + 1)
         out.append({"model": d["model"], "alone": arm(d["alone"], homes, show and f"{d['model']} alone"), "inside": arm(d["inside"], homes, show and f"{d['model']} inside"),
                     "notes_unseen": notes(d["notes"], TUNED, len(NOTES)), "notes_tuned": notes(d["notes"], 0, TUNED)})

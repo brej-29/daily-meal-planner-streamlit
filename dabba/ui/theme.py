@@ -148,6 +148,10 @@ header[data-testid="stHeader"],[data-testid="stToolbar"],[data-testid="stDecorat
 .note.calm{background:rgba(255,251,245,.75);box-shadow:none}
 .note b{font-weight:800}
 
+.st-key-askbox{background:var(--rice);border-radius:7px;padding:1.5rem 1.6rem 1.7rem;box-shadow:8px 11px 0 var(--shade);margin:1rem 0 1.6rem}
+.st-key-askbox h2{margin:0}
+.stage .said{font-weight:600;margin:.8rem 0 0!important;max-width:62rem;white-space:pre-line}.stage .said.no{color:var(--chilli)}
+
 /* a dish, up close */
 .dish{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.02fr);gap:3rem;align-items:start}
 .dish .big{position:sticky;top:1rem;margin-left:-3.4rem}

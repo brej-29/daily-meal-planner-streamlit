@@ -1,11 +1,14 @@
 """One dish, up close: what goes in, what was swapped and why, and how to cook it."""
 from __future__ import annotations
 
+from dataclasses import replace
+
 import streamlit as st
 
 from .. import ai
 from .. import catalog as C
 from .. import engine as E
+from .. import store as S
 from ..ui import parts
 from ..ui.stage import e, stage
 from . import common as X
@@ -38,6 +41,9 @@ def render() -> None:
         stage(f"{top}<div class='note'><b>Stopped.</b> This dish does not match your house rules: {e('; '.join(bad))}</div>", "dish_stop", X.act)
         return
 
+    if s.get("variation", (None,))[0] == r.id and st.button("Back to the original dish"):
+        _, s.dish, s.slot = s.pop("variation")
+        st.rerun()
     allergens = sorted({C.ALLERGENS[a] for l in d["lines"] if l["state"] != "skip" for a in C.get(l["id"]).allergens})
     chips = [f"<span>{r.total} min" + (f", {r.hands_on} of them busy" if r.hands_on < r.total else "") + "</span>", f"<span>{e(r.cuisine)}</span>", f"<span>{C.LEVELS[r.level]}</span>",
              f"<span>{e(parts.join([C.TOOLS[t] for t in C.TOOLS if t in d['tools']])) or 'No tools'}</span>"]
@@ -72,6 +78,7 @@ def render() -> None:
     if X.helper_on():
         _, right = st.columns([1, 1.02], gap="large")
         with right:
+            change(d, rules)
             q = st.text_input("Stuck? Ask about this dish", placeholder="Can I use the oven instead?", max_chars=300, key=f"ask_{r.id}")
             if q and s.get("asked", (None, None, None))[:2] != (r.id, q):
                 try:
@@ -82,3 +89,36 @@ def render() -> None:
                 st.write(s.asked[2])
             if q:
                 st.caption("The helper can be wrong. Allergy checks cover the recipe above, not this answer.")
+
+
+def change(d, rules):
+    r, s = d["recipe"], X.ss()
+    with st.expander("Change this dish"):
+        wish = st.text_input("What would you change?", max_chars=300, key=f"change_{r.id}")
+        go = st.button("Make this change", disabled=not wish.strip())
+        with st.container(horizontal=True, gap="small"):
+            for idea in ("Spicier", "Milder for kids", "More protein", "Quicker"):
+                if st.button(idea):
+                    wish, go = idea, True
+        if go:
+            meal = s.slot[1] if s.slot else r.meals[0]
+            try:
+                with st.spinner("Changing the recipe and checking it"):
+                    made, info = ai.invent(X.cfg(), X.doc()["shelf"], rules, X.today(), wish, meal, original=d)
+            except (ai.Unusable, ai.Unavailable) as x:
+                st.error(str(x))
+                return
+            if made.name == r.name:
+                made = replace(made, name=f"{made.name}, {ai._tidy(wish, 30).lower()}")
+            own = X.doc()["book"]
+            used = {b["id"] for b in own}
+            if made.id in used:
+                suffix = next(n for n in range(2, len(used) + 3) if f"{made.id}_{n}" not in used)
+                made = replace(made, id=f"{made.id}_{suffix}")
+            if len(own) >= 40:
+                own.pop(next(n for n, b in enumerate(own) if b["id"] != r.id))
+            own.append(S.to_json(made))
+            s.setdefault("claims", {})[made.id] = info
+            s.variation, s.dish, s.slot = (made.id, r.id, s.slot), made.id, None
+            X.commit()
+            st.rerun()

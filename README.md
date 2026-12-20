@@ -42,7 +42,7 @@ flowchart LR
   B --> C{"🛡️ Who is eating?<br/>allergies, diet, tools, time"}
   C --> D["📖 95 dishes<br/>with swaps"]
   C --> E["🥘 13 improvising<br/>formulas"]
-  C -. "optional" .-> F["🤖 AI invents one"]
+  C -. "optional" .-> F["🤖 AI reads, suggests,<br/>invents, rewrites"]
   F --> G{"Passes every check?"}
   G -- "no" --> X["🚫 Rejected"]
   D --> H["⏳ Most urgent food first"]
@@ -75,14 +75,29 @@ You can filter by allergy (14 of them), diet (Jain, vegan, eggless and more), fo
 
 ## 🤖 Where AI comes in, and where it does not
 
+Connect any model and one sentence runs the kitchen: *"4 of us tonight, one has a nut allergy, 20 minutes, and the eggs are gone."*
+
+<div align="center">
+<img src="docs/media/ask.gif" alt="Testing a model, then one sentence sets the table for four, adds a nut allergy, sets 20 minutes, removes the eggs and suggests three dishes" width="840">
+<br><sub>A real model, Qwen 2.5 7B, on a laptop. Waiting is sped up. The green labels are written by code from what really changed, not by the model.</sub>
+</div>
+
 | Job | Without AI | With a model connected |
 |---|---|---|
+| 💬 Ask Dabba | Buttons and filters | Say what is going on. It updates the shelf, house rules and plan, suggests dishes, and one press undoes it all |
+| 📷 Photo of a fridge or receipt | Not available | Lists the food it sees. You untick what is wrong before anything is added |
+| 🗓️ Planning the week | Rules | "Light lunches, fish on Friday" picks dishes, the rules check them and fill the rest |
+| 🪄 Changing a dish | Swaps | Spicier, milder for kids, quicker, or your own words, as a new dish |
 | Reading your notes | Built-in reader | Copes better with slang and odd phrasing |
-| Choosing dishes, planning, swaps, shopping | Rules | Rules |
+| Swaps, amounts, shopping list | Rules | Rules |
 | **Allergies, diets and tools** | **Rules** | **Rules. A model is never asked whether something is safe** |
 | Calories | Added up from USDA data | The same. A model's own number is shown only to compare |
 | Inventing a dish | 13 formulas | Writes a new one, which is rejected unless it passes every check |
 | Questions while cooking | Not available | Answers about the dish you have open |
+
+**A model can add an allergy, never remove one.** Allergies you state are also read by plain rules, so they count even if the model misses them.
+
+**Test before you trust.** *Test this model* gives it a real kitchen note and a picture, then says in plain words whether it works, how long it took, which model answered behind your gateway, and whether it can read photos.
 
 ## 🧪 Does it work?
 
@@ -96,6 +111,7 @@ You can filter by allergy (14 of them), diet (Jain, vegan, eggless and more), fo
 
 A dinner is clean if a separate checker finds no allergen, nothing against the diet, no food or tool the home lacks and no absurd amounts. Every dinner Dabba lost in this table was one it refused to give, not an unsafe one.
 
+- **Ask Dabba:** on 12 requests written after the code was finished (17 changes asked for), a fast cloud route got 16 right, Qwen 2.5 7B 12 and Llama 3.2 3B 10. No model managed to loosen an allergy or a diet.
 - **Where it helps most:** small models that run offline. The largest model was already careful: on its own it matched Dabba without AI, 27 of 30.
 - **Waste:** in a simulation of 100 homes, planning by date threw away 22% less food than picking any dish they could make.
 - **Coverage:** 125 of 150 random homes get a dinner without shopping. The cookbook alone manages 96.
@@ -120,10 +136,12 @@ That is all. It works offline from here, and your kitchen is kept in one file on
 
 | Choice | Needs |
 |---|---|
-| Ollama | `ollama pull llama3.2:3b`, about 2 GB. Free and offline |
+| Ollama | `ollama pull qwen2.5:7b` (about 5 GB) does best here, `llama3.2:3b` (about 2 GB) is lighter. Free and offline |
 | LM Studio | Its local server switched on |
 | OmniRoute or any OpenAI-compatible gateway | The address, and a key if it has one. Or set `DABBA_BASE_URL`, `DABBA_API_KEY` and `DABBA_MODEL` |
 | OpenAI, Gemini, Groq, OpenRouter | Your own key |
+
+Slow answers usually mean a slow model, not a wrong setting. Press *Test this model* and try another if it takes more than 15 seconds.
 
 ## 🌐 Put it online (Streamlit Community Cloud)
 
@@ -146,7 +164,8 @@ app.py               page setup and routing
 dabba/engine.py      what can be cooked, swapped, skipped and bought. No model anywhere in it
 dabba/improvise.py   cook's formulas filled from the shelf
 dabba/pantry.py      reads plain-language notes and wishes
-dabba/ai.py          optional helper, and the gate every invented dish must pass
+dabba/ai.py          optional helper, the model test, and the gate every invented dish must pass
+dabba/actions.py     checks every change a model proposes before it touches your kitchen
 dabba/catalog.py     loads the foods and recipes in dabba/data
 dabba/store.py       one small file per kitchen, cleaned on every load
 dabba/ui/            the look, and plate.js, which paints the food

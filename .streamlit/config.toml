@@ -1,7 +1,7 @@
 [server]
 # No address here: app.py turns other computers away, unless DABBA_LAN=1 or the app is hosted
 enableStaticServing = true
-maxUploadSize = 2
+maxUploadSize = 12
 
 [browser]
 gatherUsageStats = false

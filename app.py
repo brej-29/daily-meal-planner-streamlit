@@ -4,11 +4,23 @@ Run with:  streamlit run app.py
 """
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
 import streamlit as st
 
-from dabba.config import ROOT, stranger
-from dabba.ui import theme
-from dabba.views import common, cookbook, dish, kitchen, tiffin, why
+# Streamlit Cloud pulls new files into a running server, which keeps the old modules in memory. Drop them after an update.
+version = max(f.stat().st_mtime_ns for f in (Path(__file__).parent / "dabba").rglob("*.*") if f.suffix != ".pyc")
+if getattr(sys.modules.get("dabba"), "version", version) != version:
+    for name in [m for m in sys.modules if m.split(".")[0] == "dabba"]:
+        sys.modules.pop(name, None)
+import dabba  # noqa: E402
+
+dabba.version = version
+
+from dabba.config import ROOT, stranger  # noqa: E402
+from dabba.ui import theme  # noqa: E402
+from dabba.views import common, cookbook, dish, kitchen, tiffin, why  # noqa: E402
 
 st.set_page_config(page_title="Dabba: dinner from what you have", page_icon=str(ROOT / "static" / "icon.png"), layout="wide", initial_sidebar_state="collapsed")
 theme.inject()

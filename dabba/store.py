@@ -23,7 +23,7 @@ def pack_rules(r: Rules) -> dict:
 
 
 def blank() -> dict:
-    return {"v": VERSION, "shelf": {}, "rules": pack_rules(Rules()), "cooked": [], "book": [], "ai": {"provider": "", "base_url": "", "model": ""},
+    return {"v": VERSION, "shelf": {}, "rules": pack_rules(Rules()), "cooked": [], "book": [], "ai": {"provider": "", "base_url": "", "model": "", "sees": None},
             "plan": {"days": 3, "meals": ["B", "L", "D"], "start": None, "fixed": {}, "seed": 0, "ban": [], "done": []}}
 
 
@@ -86,6 +86,7 @@ def clean(doc) -> dict:
     out["book"] = [b for b in _list(doc.get("book"))[-40:] if from_json(b)]
     a = _dict(doc.get("ai"))
     out["ai"] = {k: str(a.get(k) or "")[:200] for k in ("provider", "base_url", "model")}
+    out["ai"]["sees"] = a.get("sees") if type(a.get("sees")) is bool else None
     return out
 
 

@@ -46,6 +46,8 @@ def render() -> None:
     perish = {i for i in risk if i not in plan["spoils"]}
     title = "Pack the tiffin." if not slots else f"{len(slots)} meals, {bought} thing{'s' if bought != 1 else ''} to buy." if bought else f"{len(slots)} meals, nothing to buy."
     stage(f"<h1>{title}</h1>", "tiffin_head")
+    if X.helper_on():
+        X.ask_box(week=True)
     with st.container(horizontal=True, gap="medium", vertical_alignment="bottom"):
         st.segmented_control("Days", list(range(1, 8)), default=p["days"], key="plan_days", required=True, on_change=put("days", "plan_days"))
         st.pills("Meals", list(C.MEALS), selection_mode="multi", default=p["meals"], format_func=C.MEALS.get, key="plan_meals", on_change=put("meals", "plan_meals"))

@@ -27,6 +27,8 @@ def put_away(text: str) -> None:
     if X.helper_on():
         try:
             found, unknown = ai.read_shelf(X.cfg(), text, X.today())
+            if not found:
+                note = " The helper recognised no foods, so the built-in reader tried the note."
         except (ai.Unavailable, ai.Unusable) as x:
             note = f" The helper could not read it ({x}), so the built-in reader did."
     if not found:
@@ -52,6 +54,40 @@ def note_form(label: str, button: str, height: int = 130) -> None:
         with st.spinner("Putting things away"):
             put_away(text)
         st.rerun()
+    if X.helper_on():
+        photo_form()
+
+
+def photo_form() -> None:
+    if X.cfg().get("sees") is False:
+        st.caption("This model could not read the test picture. Add food with a note instead.")
+        return
+    photo = st.file_uploader("Photo of a fridge, cupboard or receipt", type=["jpg", "jpeg", "png", "webp"])
+    s = X.ss()
+    if not photo or s.get("photo_id") != photo.file_id:
+        s.pop("photo_food", None)
+    if not photo:
+        return
+    if st.button("Read this photo"):
+        try:
+            with st.spinner("Reading the photo"):
+                found, _ = ai.read_shelf(X.cfg(), "", X.today(), photo=photo.getvalue())
+            s.photo_id, s.photo_food = photo.file_id, found
+        except (ai.Unavailable, ai.Unusable) as x:
+            s.pop("photo_food", None)
+            st.error(str(x))
+    if "photo_food" in s:
+        if not s.photo_food:
+            st.caption("No foods recognised. Try a closer photo or a note.")
+            return
+        st.caption("Untick anything that should stay off the shelf.")
+        picked = {i: v for i, v in s.photo_food.items() if st.checkbox(f"{C.get(i).name}, {C.amount(i, v['g'])}",
+                  value=True, key=f"seen_{photo.file_id}_{i}")}
+        if st.button("Put selected food on the shelf", disabled=not picked):
+            X.doc()["shelf"].update(picked)
+            s.pop("photo_food")
+            X.commit()
+            st.rerun()
 
 
 def welcome() -> None:
@@ -62,6 +98,7 @@ def welcome() -> None:
         X.house_rules(("who", "tools"))
     with b:
         stage(f"<div class='feature drop'>{parts.plate(C.recipes()['shakshuka'])}</div>", "welcome_plate")
+    X.ask_box()
     stage("<div class='facts'><div><b>60%</b><span>of the food thrown away in the world is thrown away at home (UNEP, 2024)</span></div>"
           f"<div><b>{len(C.recipes())}</b><span>dishes, each with swaps worked out for {len(C.ALLERGENS)} allergens</span></div>"
           "<div><b>0</b><span>accounts, trackers or keys needed. It runs without the internet</span></div></div>", "facts")
@@ -95,14 +132,14 @@ def home(shelf: dict) -> None:
         lead = f"The {e(parts.join([C.get(i).name for i in others]))} {'come' if len(others) > 1 or many(others[0]) else 'comes'} next." if others else "Cook whatever you feel like."
         stage(f"<h1>{e(headline(due))}</h1><p class='lead'>{lead}</p><div class='acts'>"
               + (f"<button class='btn red' data-act='dish:{e(top[0]['recipe'].id)}' data-top>Cook this now</button>" if top else "")
-              + "<button class='btn ghost' data-act='go:tiffin' data-top>Pack a tiffin for the week</button>"
-              + ("<button class='btn ghost small' data-act='undo:'>Undo: I did not cook that</button>" if X.ss().get("undo") else "") + "</div>", "hero", X.act)
+              + "<button class='btn ghost' data-act='go:tiffin' data-top>Pack a tiffin for the week</button></div>", "hero", X.act)
     with b:
         if top:
             d = top[0]
             stage(f"<div class='feature'><button data-act='dish:{e(d['recipe'].id)}' data-top class='drop' aria-label='Open {e(d['recipe'].name)}'>{parts.plate(d['recipe'], d)}</button>"
                   f"<div class='label'><b>{e(d['recipe'].name)}</b><span>{parts.reason(d, shelf)}</span></div></div>", "hero_plate", X.act)
 
+    X.ask_box()
     shelf_row(shelf, on)
     with st.expander("Add food to the shelf", expanded=len(shelf) < 4):
         note_form("What else is there?", "Put it on the shelf", 90)
