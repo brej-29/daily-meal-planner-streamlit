@@ -67,12 +67,16 @@ def welcome() -> None:
           "<div><b>0</b><span>accounts, trackers or keys needed. It runs without the internet</span></div></div>", "facts")
 
 
+def many(i: str) -> bool:
+    name = C.get(i).name
+    return name.endswith("s") and not name.endswith("ss")
+
+
 def headline(due: list[tuple[int, str]]) -> str:
     if not due:
         return "Nothing is in a hurry."
     n, i = due[0]
-    name = C.get(i).name
-    verb = "are" if name.endswith("s") and not name.endswith("ss") else "is"
+    name, verb = C.get(i).name, "are" if many(i) else "is"
     return f"The {name} {verb} on {'their' if verb == 'are' else 'its'} last day." if n <= 1 else f"Use the {name} within {n} days."
 
 
@@ -87,8 +91,8 @@ def home(shelf: dict) -> None:
         top = [d for d in top if urgent in d["uses"]]
     a, b = st.columns([1.02, 1], gap="large")
     with a:
-        others = [C.get(i).name for _, i in due[1:4]]
-        lead = f"The {e(parts.join(others))} come next." if others else "Cook whatever you feel like."
+        others = [i for _, i in due[1:4]]
+        lead = f"The {e(parts.join([C.get(i).name for i in others]))} {'come' if len(others) > 1 or many(others[0]) else 'comes'} next." if others else "Cook whatever you feel like."
         stage(f"<h1>{e(headline(due))}</h1><p class='lead'>{lead}</p><div class='acts'>"
               + (f"<button class='btn red' data-act='dish:{e(top[0]['recipe'].id)}' data-top>Cook this now</button>" if top else "")
               + "<button class='btn ghost' data-act='go:tiffin' data-top>Pack a tiffin for the week</button>"

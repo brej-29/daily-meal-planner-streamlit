@@ -1,21 +1,28 @@
 <div align="center">
 
-# dabba
+# 🍱 dabba
 
-**Dinner from what you already have.**
+### Dinner from what you already have.
 
 Tell it what is in the kitchen. It finds dinner in it, starting with whatever is about to turn,
 and never with something someone at the table cannot eat.
 
-`Python` · `Streamlit 1.68` · `no API key needed` · `optional AI: Ollama, LM Studio, OmniRoute or your own cloud key`
+[![Open the live app](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://brejesh-daily-meal-planner.streamlit.app/)
 
-<img src="docs/kitchen.png" alt="The kitchen page: a headline about cooked rice on its last day, next to a painted bowl" width="900">
+![Python](https://img.shields.io/badge/Python-3.12+-D92B1A?logo=python&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-1.68-D92B1A?logo=streamlit&logoColor=white)
+![No key needed](https://img.shields.io/badge/API%20key-not%20needed-006B47)
+![Offline](https://img.shields.io/badge/works-offline-006B47)
+![Optional AI](https://img.shields.io/badge/optional%20AI-Ollama%20%7C%20LM%20Studio%20%7C%20OmniRoute%20%7C%20cloud-FFB21A)
+[![MIT](https://img.shields.io/badge/licence-MIT-FFB21A)](LICENSE)
+
+<img src="docs/media/cook.gif" alt="Typing what is in the kitchen, seeing it on a shelf with dates, then cooking fried rice from it" width="840">
+
+<sub>No AI in this recording. Every plate is painted by code from the real ingredient list.</sub>
 
 </div>
 
----
-
-## The problem
+## 🤔 The problem
 
 | What the evidence says | Source |
 |---|---|
@@ -27,15 +34,38 @@ and never with something someone at the table cannot eat.
 
 Recipe sites start from a dish and send you shopping. Dabba starts from the shelf.
 
-## What it does
+## 🧠 How it works
+
+```mermaid
+flowchart LR
+  A["💬 What you have,<br/>in your own words"] --> B["🧺 Shelf with dates"]
+  B --> C{"🛡️ Who is eating?<br/>allergies, diet, tools, time"}
+  C --> D["📖 95 dishes<br/>with swaps"]
+  C --> E["🥘 13 improvising<br/>formulas"]
+  C -. "optional" .-> F["🤖 AI invents one"]
+  F --> G{"Passes every check?"}
+  G -- "no" --> X["🚫 Rejected"]
+  D --> H["⏳ Most urgent food first"]
+  E --> H
+  G -- "yes" --> I
+  H --> I["🍛 Dinner"]
+  I --> B
+```
+
+## ✨ What it does
 
 | Page | What you get |
 |---|---|
-| **Kitchen** | Type "half a cabbage, 3 eggs, spinach that's going off". It becomes a shelf with dates, and the best thing to cook right now |
-| **Any dish** | Swaps worked out and explained, what was left out and why, amounts for your table, tappable step timers, food-safety notes |
-| **Tiffin** | One to seven days packed at once: each day a stack of tins, with the shortest shopping list that fills them |
-| **Cookbook** | 95 dishes from 16 cuisines, sorted by how close they are to your table, and the reason each other one is left out |
-| **Why** | The evidence, the benchmark and the limits, inside the app |
+| 🧺 **Kitchen** | Type "half a cabbage, 3 eggs, spinach that's going off". It becomes a shelf with dates, and the best thing to cook right now |
+| 🍛 **Any dish** | Swaps worked out and explained, what was left out and why, amounts for your table, tappable step timers, food-safety notes |
+| 🍱 **Tiffin** | One to seven days packed at once: each day a stack of tins, with the shortest shopping list that fills them |
+| 📖 **Cookbook** | 95 dishes from 16 cuisines, sorted by how close they are to your table, and the reason each other one is left out |
+| 🧪 **Why** | The evidence, the benchmark and the limits, inside the app |
+
+<div align="center">
+<img src="docs/media/tiffin.gif" alt="Packing three days of meals, swapping two of them, and the shopping list updating" width="840">
+<br><sub>Pack a few days at once. Swap a tin and the rest of the plan and the shopping list follow.</sub>
+</div>
 
 You can filter by allergy (14 of them), diet (Jain, vegan, eggless and more), foods somebody hates, tools, time, difficulty, cuisine, number of people, calories, and how much shopping you are willing to do: none, a few bits, or any.
 
@@ -43,7 +73,7 @@ You can filter by allergy (14 of them), diet (Jain, vegan, eggless and more), fo
 
 **Every picture is painted by code from the real ingredient list**, so swapping spinach for kale changes the plate. There are no image files and nothing to download.
 
-## Where AI comes in, and where it does not
+## 🤖 Where AI comes in, and where it does not
 
 | Job | Without AI | With a model connected |
 |---|---|---|
@@ -54,7 +84,7 @@ You can filter by allergy (14 of them), diet (Jain, vegan, eggless and more), fo
 | Inventing a dish | 13 formulas | Writes a new one, which is rejected unless it passes every check |
 | Questions while cooking | Not available | Answers about the dish you have open |
 
-## Does it work?
+## 🧪 Does it work?
 
 | Clean dinners, out of 30 homes | On its own | In Dabba |
 |---|---|---|
@@ -73,7 +103,7 @@ A dinner is clean if a separate checker finds no allergen, nothing against the d
 
 The homes are invented, the sample is small, and the recipes were checked by rules rather than cooked in a test kitchen. More in [docs/BENCHMARK.md](docs/BENCHMARK.md).
 
-## Run it
+## 🚀 Run it
 
 Needs Python 3.12 or newer and [uv](https://docs.astral.sh/uv/).
 
@@ -95,7 +125,7 @@ That is all. It works offline from here, and your kitchen is kept in one file on
 | OmniRoute or any OpenAI-compatible gateway | The address, and a key if it has one. Or set `DABBA_BASE_URL`, `DABBA_API_KEY` and `DABBA_MODEL` |
 | OpenAI, Gemini, Groq, OpenRouter | Your own key |
 
-## Put it online (Streamlit Community Cloud)
+## 🌐 Put it online (Streamlit Community Cloud)
 
 1. Go to [share.streamlit.io](https://share.streamlit.io), choose this repository, set the main file to `app.py` and, under advanced settings, Python 3.12 or newer.
 2. Deploy. **Add no secrets**: it needs none.
@@ -109,7 +139,7 @@ It notices that it is hosted and changes how it behaves:
 
 To try that mode at home: set `DABBA_HOSTED=1`.
 
-## How it is built
+## 🗂️ How it is built
 
 ```
 app.py               page setup and routing
@@ -128,12 +158,12 @@ uv pip install pytest && uv run --no-project pytest      # the test suite
 uv run --no-project python -m bench.score                # score the saved answers again
 ```
 
-## Limits
+## ⚠️ Limits
 
 - It cannot read a label. With an allergy, check every packet. Do not rely on any app for a severe one.
 - It knows about 170 foods. Others are reported as unknown, never guessed.
 - Use-by dates are estimates until you set them.
 
-## Credits
+## 🙏 Credits
 
 Nutrition: [USDA FoodData Central](https://fdc.nal.usda.gov/), SR Legacy, public domain. Fonts: Shrikhand and Anek Latin, SIL Open Font License. Code: [MIT](LICENSE).

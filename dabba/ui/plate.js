@@ -153,10 +153,11 @@ function painter(g, seed) {
 }
 const plateSeed = (t) => { let h = 2166136261; for (let i = 0; i < t.length; i++) h = Math.imul(h ^ t.charCodeAt(i), 16777619); return h >>> 0; };
 const plateCache = (window.__dabbaPlates ??= new Map());
-function paintPlate(cv) {
+function paintPlate(cv, onlyKnown) {
   const spec = cv.dataset.plate, px = Math.min(1100, Math.round((cv.clientWidth || 300) * Math.min(2, window.devicePixelRatio || 1))), key = spec + "@" + px;
   if (!px || cv.dataset.done === key) return;
   let art = plateCache.get(key);
+  if (!art && onlyKnown) return;
   if (!art) { art = document.createElement("canvas"); art.width = art.height = px; const g = art.getContext("2d"); g.scale(px / 1000, px / 1000); painter(g, plateSeed(spec))(spec); if (plateCache.size > 160) plateCache.clear(); plateCache.set(key, art); }
   cv.width = cv.height = px; cv.getContext("2d").drawImage(art, 0, 0); cv.dataset.done = key;
 }

@@ -54,7 +54,7 @@ export default function ({ data, parentElement, setTriggerValue }) {
   root.__send = setTriggerValue;
   if (root.__html !== data.html) { root.innerHTML = data.html; root.__html = data.html; }
   else root.querySelectorAll(".pressed").forEach((x) => x.classList.remove("pressed"));
-  root.querySelectorAll("canvas[data-plate]").forEach((c) => { seen.observe(c); resized.observe(c); });
+  root.querySelectorAll("canvas[data-plate]").forEach((c) => { paintPlate(c, true); /* known plates at once, so an update never blinks */ seen.observe(c); resized.observe(c); });
   if (Object.keys(clocks).length) tick();
 }
 """
