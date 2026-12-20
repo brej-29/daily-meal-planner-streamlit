@@ -1,0 +1,435 @@
+# Dabba cookbook, part 2. Same format as recipes_1.txt.
+
+@tomato_pasta|Pasta al pomodoro|Italian|L,D|1|10/25|hob|bowl pasta #F3C64E|cherry_tomato basil parmesan
+pasta! 180; canned_tomato 400; garlic 10; olive_oil 20; basil? 10; parmesan? 25; cherry_tomato? 80; chilli_flakes? 1; salt 3
+Warm the sliced {garlic} in the {olive_oil} until it smells sweet (2 min).
+Add the {canned_tomato}, {chilli_flakes} and {salt}. Simmer until glossy (15 min).
+Boil the {pasta} until just short of done (9 min). Save a cup of the water.
+Toss the {pasta} in the sauce with the {cherry_tomato} and a splash of the water (2 min).
+Tear over the {basil} and finish with {parmesan}.
+
+@aglio_olio|Spaghetti aglio e olio|Italian|L,D|1|10/15|hob|plate pasta #F5D67A|chilli_flakes parsley parmesan
+pasta! 180; garlic! 20; olive_oil! 40; chilli_flakes 2; parsley? 15; parmesan? 20; salt 3
+Boil the {pasta} in water with the {salt} until just short of done (9 min). Save a cup of the water.
+Slice the {garlic} thinly. Warm it slowly in the {olive_oil} until pale gold (4 min).
+Add the {chilli_flakes} and half the saved water and let it bubble (1 min).
+Toss in the {pasta} until the sauce clings. Finish with {parsley} and {parmesan}.
+
+@pasta_e_ceci|Pasta e ceci|Italian|L,D|1|10/30|hob|bowl soup #C9752E|chickpeas parsley parmesan
+chickpeas! 240; pasta! 120; canned_tomato 200; onion 80; carrot 60; celery? 40; garlic 8; olive_oil 20; thyme 1; stock 700; parmesan? 20; parsley? 8; salt 2
+Soften the chopped {onion}, {carrot} and {celery} in the {olive_oil} (7 min).
+Add the {garlic} and {thyme} (1 min), then the {canned_tomato}, {chickpeas} and {stock}.
+Simmer (10 min), then mash a third of the {chickpeas} in the pan and season with the {salt}.
+Add the {pasta} and cook in the soup, stirring (9 min).
+Rest (2 min) and serve with {parmesan} and {parsley}.
+
+@mushroom_risotto|Mushroom risotto|Italian|D|2|30/35|hob|bowl risotto #EBD9B4|mushroom parsley parmesan
+risotto_rice! 160; mushroom! 250; onion 80; garlic 6; stock 750; butter 25; parmesan 40; parsley? 8; cider_vinegar 8; black_pepper 1; salt 2
+Brown the sliced {mushroom} hard in half the {butter} (7 min). Lift out.
+Soften the finely chopped {onion} and {garlic} in the same pan (5 min).
+Toast the {risotto_rice} in there (2 min), then add the {cider_vinegar}.
+Add hot {stock} a ladle at a time, stirring, until the rice is creamy with a little bite (18 min).
+Beat in the rest of the {butter}, the {parmesan}, {salt} and {mushroom}. Top with {parsley} and {black_pepper}.
+
+@gnocchi_style_bake|Tomato and mozzarella pasta bake|Italian|D|1|15/40|hob+oven|karahi bake #D4502A|mozzarella basil spinach
+pasta! 180; canned_tomato 400; mozzarella 125; onion 80; garlic 8; olive_oil 15; oregano 2; parmesan? 20; basil? 8; spinach? 80; salt 3
+Soften the {onion} in the {olive_oil} (5 min). Add the {garlic}, {oregano}, {canned_tomato} and {salt} and simmer (8 min).
+Boil the {pasta} for two minutes less than the packet says (7 min). Drain.
+Stir the {pasta}, {spinach} and sauce together in an oven dish.
+Tear over the {mozzarella} and {parmesan}. Bake at 200 C until bubbling (18 min). Scatter with {basil}.
+
+@frittata|Anything-goes frittata|Italian|B,L,D|1|10/25|hob|karahi omelette #F2C23E|courgette red_pepper feta parsley
+egg! 300; courgette 150; red_pepper 100; onion 80; feta 60; olive_oil 12; parsley? 8; salt 2; black_pepper 1
+Cook the sliced {onion}, {courgette} and {red_pepper} in the {olive_oil} until soft (9 min).
+Beat the {egg} with the {salt}, {black_pepper} and half the {feta}. Pour it over.
+Cook on a low heat until the edges are firm (6 min).
+Cover the pan until the middle sets (4 min). Top with the rest of the {feta} and {parsley}.
+
+@white_bean_soup|White bean and greens soup|Italian|L,D|1|10/25|hob|bowl soup #D9CFA0|white_beans kale carrot parmesan
+white_beans! 480; kale 120; carrot 100; onion 100; garlic 10; celery? 40; olive_oil 18; stock 600; thyme 1; lemon 10; parmesan? 20; bread 80; salt 2
+Soften the {onion}, {carrot} and {celery} in the {olive_oil} (7 min). Add the {garlic} and {thyme}.
+Add the {white_beans} and {stock} and simmer (8 min). Crush some beans to thicken.
+Stir in the shredded {kale} until tender (4 min).
+Add the {lemon} and {salt}. Serve with {parmesan} and toasted {bread}.
+
+@panzanella|Panzanella|Italian|L|1|15/20|none|bowl salad #D65A35|tomato cucumber red_onion basil bread
+bread! 160; tomato! 350; cucumber 120; red_onion 50; olive_oil 30; cider_vinegar 15; basil? 10; capers? 10; salt 3
+Tear the {bread}. Leave fresh bread out to dry while you chop; stale bread is ready.
+Cut up the {tomato}, toss with the {salt} and leave to give up its juice (5 min).
+Whisk the {olive_oil} and {cider_vinegar} into the tomato juice.
+Fold in the {bread}, {cucumber}, sliced {red_onion} and {capers}. Rest (5 min), then add the {basil}.
+
+@bolognese|Weeknight ragu|Italian|D|1|15/45|hob|bowl pasta #B5452A|parmesan basil carrot
+beef_mince! 250; pasta! 180; canned_tomato 400; onion 100; carrot 80; celery? 40; garlic 8; tomato_paste? 20; olive_oil 10; oregano 2; parmesan? 20; basil? 5; salt 3
+Brown the {beef_mince} in the {olive_oil} until it catches (7 min).
+Add the finely chopped {onion}, {carrot} and {celery} (7 min), then the {garlic}, {tomato_paste} and {oregano} (1 min).
+Add the {canned_tomato} and {salt}. Simmer gently (25 min).
+Boil the {pasta} (10 min) and toss it through the sauce. Finish with {parmesan} and {basil}.
+
+@greek_salad|Greek salad with chickpeas|Greek|L|1|12/12|none|bowl salad #CFE3B4|tomato cucumber feta olives red_onion
+tomato! 250; cucumber! 200; feta 100; chickpeas 240; red_onion 50; olives? 50; olive_oil 25; lemon 15; oregano 2; salt 1
+Chop the {tomato} and {cucumber} into big pieces. Slice the {red_onion} thinly.
+Toss with the {chickpeas}, {olives}, {olive_oil}, {lemon}, {oregano} and {salt}.
+Break the {feta} over the top.
+
+@chicken_souvlaki|Chicken souvlaki plate|Greek|L,D|2|20/30|hob/oven/airfryer|plate flatbread #E9BE7C|chicken_breast tomato cucumber red_onion yogurt
+chicken_breast! 300; flatbread 180; yogurt 150; cucumber 120; tomato 120; red_onion? 40; garlic 6; lemon 20; olive_oil 15; oregano 3; salt 3
+Cube the {chicken_breast}. Toss with half the {garlic}, half the {lemon}, the {olive_oil}, {oregano} and {salt}. Rest (10 min).
+Grate the {cucumber}, squeeze it dry and stir into the {yogurt} with the rest of the {garlic} and {lemon}.
+Cook the {chicken_breast} over a high heat until golden and cooked through (9 min).
+Warm the {flatbread} and fill with {chicken_breast}, {tomato}, {red_onion} and the yogurt sauce.
+
+@lemon_potatoes_fish|Baked fish with lemon potatoes|Greek|D|1|15/50|oven|plate traybake #EBCB76|white_fish potato lemon olives parsley
+white_fish! 280; potato! 450; lemon 30; garlic 10; olive_oil 25; oregano 2; cherry_tomato 150; olives? 40; parsley? 10; salt 4
+Cut the {potato} into thin wedges. Toss on a tray with the {olive_oil}, {garlic}, {oregano}, half the {lemon} and {salt}.
+Roast at 210 C, turning once (30 min).
+Add the {cherry_tomato} and {olives}, then lay the {white_fish} on top.
+Roast until the fish flakes (12 min). Finish with the rest of the {lemon} and {parsley}.
+
+@gigantes|Baked butter beans in tomato|Greek|L,D|1|10/40|hob+oven|karahi bake #C64A2A|white_beans feta parsley
+white_beans! 480; canned_tomato 400; onion 100; carrot 60; garlic 10; olive_oil 25; oregano 2; honey 5; feta? 60; parsley? 10; bread 100; salt 3
+Soften the {onion} and {carrot} in the {olive_oil} (7 min). Add the {garlic} and {oregano} (1 min).
+Add the {canned_tomato}, {honey} and {salt} and simmer (7 min).
+Stir in the {white_beans}, tip into an oven dish and bake at 200 C until sticky at the edges (22 min).
+Top with {feta} and {parsley}. Eat with {bread}.
+
+@falafel_bowl|Crisp chickpea falafel bowl|Middle Eastern|L,D|2|25/30|hob+blender|bowl salad #C9D58F|chickpeas tomato cucumber tahini parsley
+chickpeas! 360; onion 50; garlic 8; parsley 20; coriander? 15; cumin 4; besan 40; tahini 30; lemon 20; tomato 120; cucumber 120; vegetable_oil 25; salt 3
+Pat the {chickpeas} dry. Pulse with the {onion}, {garlic}, {parsley}, {coriander}, {cumin} and {salt} until coarse.
+Stir in the {besan} and shape into small patties. Chill (5 min).
+Fry in the {vegetable_oil} until deep brown (4 min a side).
+Loosen the {tahini} with the {lemon} and cold water.
+Serve over chopped {tomato} and {cucumber} with the sauce.
+
+@mujaddara|Mujaddara|Middle Eastern|L,D|1|15/45|hob|plate grain #B98A52|onion yogurt parsley
+brown_lentils! 130; basmati_rice! 120; onion! 300; cumin 4; cinnamon 1; olive_oil 35; yogurt? 120; parsley? 10; salt 4
+Simmer the {brown_lentils} in plenty of water until half done (12 min). Drain.
+Fry the sliced {onion} in the {olive_oil}, stirring, until dark and crisp in places (18 min). Lift out half.
+Add the {cumin}, {cinnamon}, {basmati_rice} and {brown_lentils} to the pan and stir (1 min).
+Add water to cover by a finger, and the {salt}. Cover on low (14 min). Rest (5 min).
+Top with the crisp {onion}, {yogurt} and {parsley}.
+
+@tabbouleh|Tabbouleh with chickpeas|Middle Eastern|L|1|15/20|hob/kettle|bowl salad #7CB04A|parsley tomato cucumber lemon chickpeas
+bulgur! 90; parsley! 60; mint? 15; tomato 200; cucumber 120; spring_onion 30; chickpeas 240; lemon 30; olive_oil 25; salt 3
+Cover the {bulgur} with boiling water and leave until tender (12 min). Drain and cool.
+Chop the {parsley}, {mint}, {tomato}, {cucumber} and {spring_onion} finely.
+Toss everything with the {chickpeas}, {lemon}, {olive_oil} and {salt}.
+
+@kofta|Lamb kofta with bulgur|Middle Eastern|D|2|20/30|hob/oven/airfryer|plate grain #D8AE6B|lamb_mince tomato cucumber yogurt mint
+lamb_mince! 280; bulgur 120; onion 60; garlic 8; cumin 4; coriander_seed 3; parsley? 10; yogurt 120; mint? 8; cucumber 120; tomato 120; lemon 10; salt 4
+Cover the {bulgur} with boiling water and leave (12 min).
+Grate the {onion}. Work it into the {lamb_mince} with the {garlic}, {cumin}, {coriander_seed}, {parsley} and {salt}. Shape into short sausages.
+Cook over a high heat, turning, until browned and cooked through (10 min).
+Stir the {mint} and {lemon} into the {yogurt}.
+Serve over the {bulgur} with {cucumber}, {tomato} and the sauce.
+
+@couscous_veg|Seven-vegetable couscous|Moroccan|L,D|1|20/35|hob|plate grain #F0CC7A|carrot courgette chickpeas raisins coriander
+couscous! 140; chickpeas 240; carrot 120; courgette 150; sweet_potato 150; onion 100; garlic 8; cumin 3; cinnamon 2; turmeric 1; raisins? 25; olive_oil 20; stock 500; coriander? 10; salt 3
+Soften the {onion} in the {olive_oil} (5 min). Add the {garlic}, {cumin}, {cinnamon} and {turmeric} (1 min).
+Add chunks of {carrot} and {sweet_potato} with the {stock}. Simmer (10 min).
+Add the {courgette}, {chickpeas}, {raisins} and {salt} (8 min).
+Pour a ladle of hot broth over the {couscous}. Cover (5 min), then fluff.
+Pile the vegetables on top with {coriander}.
+
+@chicken_tagine|Chicken tagine with dates|Moroccan|D|2|20/50|hob/pressure|karahi curry #C9722B|chicken_thigh dates almonds coriander
+chicken_thigh! 320; onion 120; carrot 120; dates 40; chickpeas 120; garlic 10; ginger 8; cumin 3; cinnamon 2; turmeric 1; olive_oil 15; stock 350; almonds? 20; couscous 120; coriander? 10; salt 3
+Brown the {chicken_thigh} in the {olive_oil} (7 min). Lift out.
+Soften the {onion} (6 min), then stir in the {garlic}, {ginger}, {cumin}, {cinnamon} and {turmeric} (1 min).
+Return the {chicken_thigh} with the {carrot}, {chickpeas}, {dates}, {stock} and {salt}. Cover and simmer until tender (28 min).
+Cover the {couscous} with boiling water (5 min) and fluff.
+Scatter with {almonds} and {coriander}.
+
+@bean_tacos|Black bean tacos|Mexican|L,D|1|15/20|hob|plate tacos #F4CF6B|black_beans avocado red_onion coriander lime
+black_beans! 480; corn_tortilla! 156; onion 80; garlic 8; cumin 4; paprika 3; avocado? 150; tomato 120; red_onion? 30; lime 20; coriander? 10; vegetable_oil 12; salt 3
+Soften the {onion} in the {vegetable_oil} (5 min). Add the {garlic}, {cumin} and {paprika} (1 min).
+Add the {black_beans}, a splash of water and the {salt}. Cook and crush until thick (6 min).
+Chop the {tomato} and {red_onion} and toss with half the {lime}.
+Char the {corn_tortilla} in a dry pan (1 min).
+Fill with beans, salsa, {avocado}, {coriander} and the rest of the {lime}.
+
+@chilli_sin_carne|Three-tin chilli|Mexican|D|1|10/35|hob/pressure|bowl curry #8C2B1C|kidney_beans sweetcorn coriander yogurt
+kidney_beans! 240; black_beans 240; canned_tomato 400; onion 120; red_pepper 150; garlic 10; cumin 5; paprika 5; oregano 1; chilli_flakes? 2; sweetcorn? 80; vegetable_oil 15; basmati_rice 120; coriander? 8; yogurt? 60; salt 3
+Cook the {basmati_rice} (12 min) and keep it covered.
+Soften the {onion} and {red_pepper} in the {vegetable_oil} (7 min).
+Add the {garlic}, {cumin}, {paprika}, {oregano} and {chilli_flakes} (1 min).
+Add the {canned_tomato}, {kidney_beans}, {black_beans}, {sweetcorn}, {salt} and half a cup of water. Simmer until thick (20 min).
+Serve with {basmati_rice}, {yogurt} and {coriander}.
+
+@chicken_fajitas|Chicken fajitas|Mexican|D|1|20/20|hob|plate tacos #F3D9A2|chicken_breast red_pepper green_pepper avocado lime
+chicken_breast! 300; tortilla! 192; red_pepper 150; green_pepper? 100; onion 120; garlic 6; cumin 4; paprika 5; lime 20; vegetable_oil 15; avocado? 100; yogurt? 60; salt 3
+Slice the {chicken_breast} and toss with the {cumin}, {paprika}, {garlic}, half the {lime} and the {salt}.
+Sear it in half the {vegetable_oil} until cooked through (7 min). Lift out.
+Char the sliced {red_pepper}, {green_pepper} and {onion} in the rest of the oil (6 min).
+Warm the {tortilla} in a dry pan. Fill with everything, plus {avocado}, {yogurt} and {lime}.
+
+@quesadilla|Corn and cheese quesadillas|Mexican|B,L,S|1|10/15|hob|plate flatbread #E5B860|sweetcorn spring_onion coriander
+tortilla! 192; cheddar! 100; sweetcorn 120; black_beans? 100; spring_onion 20; green_chilli? 8; coriander? 8; paprika 1
+Mix the grated {cheddar} with the {sweetcorn}, {black_beans}, {spring_onion}, {green_chilli}, {coriander} and {paprika}.
+Cover half of each {tortilla} and fold over.
+Toast in a dry pan over a medium heat until crisp and melting (3 min a side).
+Cut into wedges.
+
+@burrito_bowl|Leftover-rice burrito bowl|Mexican|L,D|1|15/15|hob/microwave|bowl rice #FFF6DE|black_beans sweetcorn avocado tomato coriander
+cooked_rice! 360; black_beans 240; sweetcorn 120; tomato 120; avocado? 100; red_onion? 30; lime 20; cumin 3; paprika 2; vegetable_oil 8; lettuce? 60; coriander? 8; salt 2
+Heat the {cooked_rice} with a splash of water until steaming hot throughout (4 min).
+Warm the {black_beans} and {sweetcorn} in the {vegetable_oil} with the {cumin}, {paprika} and {salt} (4 min).
+Toss the {tomato} and {red_onion} with the {lime}.
+Build the bowls with {lettuce}, {avocado} and {coriander}.
+
+@egg_fried_rice|Egg fried rice|Chinese|B,L,D|1|12/12|hob|bowl rice #F6E2A0|egg peas carrot spring_onion
+cooked_rice! 400; egg! 150; peas 80; carrot 80; spring_onion 30; garlic 6; soy_sauce 18; sesame_oil 5; vegetable_oil 15
+Scramble the {egg} softly in a third of the {vegetable_oil} (1 min). Lift out.
+Fry the diced {carrot} and {garlic} in the rest of the oil over a high heat (3 min). Add the {peas}.
+Add the {cooked_rice}, press it flat and leave to catch. Toss until steaming hot throughout (5 min).
+Stir in the {soy_sauce}, {egg} and {spring_onion}. Finish with {sesame_oil}.
+
+@tomato_egg|Tomato and egg stir-fry|Chinese|B,L,D|1|12/15|hob|bowl rice #FFFDF5|egg tomato spring_onion
+egg! 200; tomato! 350; spring_onion 20; garlic 4; sugar 6; cornflour 4; vegetable_oil 18; basmati_rice 130; salt 3
+Cook the {basmati_rice} (12 min).
+Beat the {egg} with a pinch of the {salt}. Scramble in half the {vegetable_oil} until just set (1 min). Lift out.
+Fry the {garlic} and wedges of {tomato} in the rest of the oil until saucy (4 min).
+Add the {sugar}, {salt} and the {cornflour} mixed with a little water. Bubble (1 min).
+Fold the {egg} back in and serve over {basmati_rice} with {spring_onion}.
+
+@mapo_tofu|Mapo-style tofu|Chinese|D|2|15/20|hob|bowl curry #B8321C|firm_tofu spring_onion chilli_flakes
+firm_tofu! 350; pork_mince? 80; garlic 10; ginger 8; miso 20; chilli_flakes 3; soy_sauce 12; cornflour 6; spring_onion 20; vegetable_oil 18; stock 250; basmati_rice 130
+Cook the {basmati_rice} (12 min).
+Brown the {pork_mince} in the {vegetable_oil} (3 min).
+Add the {garlic}, {ginger}, {chilli_flakes} and {miso} and fry until the oil turns red (1 min).
+Add the {stock}, {soy_sauce} and cubes of {firm_tofu}. Simmer gently (6 min).
+Thicken with the {cornflour} mixed with water (1 min). Top with {spring_onion} and serve with {basmati_rice}.
+
+@kung_pao|Kung pao chicken|Chinese|D|2|20/25|hob|plate curry #A8431E|chicken_thigh peanuts red_pepper spring_onion
+chicken_thigh! 300; red_pepper 150; peanuts 40; spring_onion 30; garlic 8; ginger 8; chilli_flakes 2; soy_sauce 20; cider_vinegar 12; sugar 8; cornflour 8; vegetable_oil 15; basmati_rice 130
+Cook the {basmati_rice} (12 min).
+Dice the {chicken_thigh}. Toss with half the {cornflour} and a third of the {soy_sauce}.
+Mix the rest of the {soy_sauce} and {cornflour} with the {cider_vinegar}, {sugar} and two spoons of water.
+Stir-fry the {chicken_thigh} in the {vegetable_oil} until cooked through (6 min).
+Add the {chilli_flakes}, {garlic}, {ginger} and {red_pepper} (2 min). Add the sauce and bubble (1 min).
+Toss in the {peanuts} and {spring_onion}. Serve with {basmati_rice}.
+
+@veg_chow_mein|Vegetable chow mein|Chinese|L,D|1|15/18|hob|plate noodles #D9A04A|cabbage carrot bean_sprouts spring_onion
+egg_noodles! 160; cabbage 200; carrot 80; bean_sprouts? 80; spring_onion 30; garlic 6; soy_sauce 22; sesame_oil 6; sugar 3; vegetable_oil 15
+Boil the {egg_noodles} (4 min). Drain and rinse.
+Mix the {soy_sauce}, {sesame_oil} and {sugar}.
+Stir-fry the shredded {cabbage} and {carrot} in the {vegetable_oil} over a high heat (4 min). Add the {garlic}.
+Add the {egg_noodles} and sauce and toss until glossy (3 min).
+Fold in the {bean_sprouts} and {spring_onion} (1 min).
+
+@broccoli_beef|Beef and broccoli rice|Chinese|D|1|15/20|hob|bowl rice #FFFDF5|beef_mince broccoli sesame_seeds
+beef_mince! 250; broccoli! 300; garlic 8; ginger 8; soy_sauce 22; sugar 6; cornflour 6; sesame_oil 4; sesame_seeds? 5; vegetable_oil 8; basmati_rice 130
+Cook the {basmati_rice} (12 min).
+Fry the {beef_mince} in the {vegetable_oil} until crisp at the edges (7 min).
+Add the {garlic} and {ginger} (1 min), then the {broccoli} and a splash of water. Cover (4 min).
+Add the {soy_sauce}, {sugar} and the {cornflour} mixed with water. Bubble until shiny (1 min).
+Finish with {sesame_oil} and {sesame_seeds}. Serve over {basmati_rice}.
+
+@miso_soup_tofu|Miso soup with tofu and greens|Japanese|B,L|1|10/12|hob|bowl soup #D9B26A|firm_tofu spinach spring_onion
+miso! 40; firm_tofu 200; spinach 80; spring_onion 20; mushroom? 60; ginger 5; water 700; cooked_rice 300
+Simmer the {water} with the {ginger} and sliced {mushroom} (5 min).
+Add cubes of {firm_tofu} and the {spinach} (2 min).
+Take off the heat. Loosen the {miso} in a ladle of the broth and stir it in.
+Heat the {cooked_rice} until steaming hot throughout and serve alongside with {spring_onion}.
+
+@teriyaki_salmon|Teriyaki salmon with greens|Japanese|D|1|15/20|hob/oven/airfryer|plate rice #FFFDF5|salmon broccoli sesame_seeds spring_onion
+salmon! 260; soy_sauce 25; honey 18; ginger 6; garlic 4; broccoli 250; basmati_rice 130; sesame_seeds? 5; spring_onion? 15; vegetable_oil 6
+Cook the {basmati_rice} (12 min).
+Stir together the {soy_sauce}, {honey}, {ginger} and {garlic}.
+Sear the {salmon} in the {vegetable_oil}, skin side first (4 min). Turn (2 min).
+Pour in the sauce and spoon it over until sticky and the fish is cooked through (2 min).
+Steam the {broccoli} (4 min). Serve with {sesame_seeds} and {spring_onion}.
+
+@soba_salad|Cold soba with cucumber and edamame|Japanese|L|1|12/15|hob|plate noodles #A78A6D|cucumber edamame sesame_seeds spring_onion
+soba! 160; cucumber 150; edamame 120; carrot 60; soy_sauce 20; sesame_oil 10; cider_vinegar 12; honey 6; sesame_seeds? 8; spring_onion 20
+Boil the {soba} (5 min), adding the {edamame} for the last two. Rinse until cold.
+Whisk the {soy_sauce}, {sesame_oil}, {cider_vinegar} and {honey}.
+Cut the {cucumber} and {carrot} into matchsticks.
+Toss it all together and top with {sesame_seeds} and {spring_onion}.
+
+@okonomiyaki|Cabbage pancake|Japanese|L,D|2|20/25|hob|plate flatbread #C98A3A|cabbage spring_onion egg sesame_seeds
+cabbage! 350; egg! 150; flour! 90; spring_onion 30; carrot? 60; soy_sauce 10; honey 5; water 90; vegetable_oil 15; sesame_seeds? 5; salt 2
+Shred the {cabbage} finely. Whisk the {flour}, {water}, {egg} and {salt}.
+Fold in the {cabbage}, {carrot} and half the {spring_onion}.
+Fry one thick pancake in half the {vegetable_oil} until deep brown (6 min).
+Flip with a plate, add the rest of the oil and cook through (6 min).
+Brush with the {soy_sauce} mixed with {honey}. Top with {sesame_seeds} and {spring_onion}.
+
+@thai_green_style|Green vegetable coconut curry|Thai|D|2|20/30|hob+blender|bowl curry #9CBF5A|green_beans aubergine basil lime
+coconut_milk! 400; aubergine 200; green_beans 150; courgette? 100; green_chilli 15; coriander 25; garlic 10; ginger 12; shallot 40; fish_sauce 12; sugar 5; lime 15; basil? 10; vegetable_oil 12; basmati_rice 130
+Blend the {green_chilli}, {coriander}, {garlic}, {ginger} and {shallot} with a splash of water.
+Fry the paste in the {vegetable_oil} until fragrant (3 min). Cook the {basmati_rice} (12 min).
+Add half the {coconut_milk} and the {aubergine}. Simmer (8 min).
+Add the {green_beans}, {courgette} and the rest of the {coconut_milk} (6 min).
+Season with the {fish_sauce}, {sugar} and {lime}. Top with {basil} and serve with {basmati_rice}.
+
+@pad_thai|Prawn pad thai|Thai|D|2|20/25|hob|plate noodles #E0A765|prawns egg bean_sprouts peanuts lime
+rice_noodles! 150; prawns! 180; egg 100; bean_sprouts 80; spring_onion 30; garlic 6; fish_sauce 18; sugar 12; lime 20; peanuts? 30; chilli_flakes? 1; vegetable_oil 18
+Soak the {rice_noodles} in hot water until bendy (8 min). Drain.
+Mix the {fish_sauce}, {sugar} and half the {lime}.
+Fry the {prawns} in half the {vegetable_oil} until pink all through (3 min). Lift out.
+Scramble the {egg} in the rest of the oil with the {garlic} (1 min). Add the {rice_noodles} and sauce and toss (3 min).
+Return the {prawns} with the {bean_sprouts} and {spring_onion}. Top with {peanuts}, {chilli_flakes} and {lime}.
+
+@basil_chicken|Basil chicken rice|Thai|L,D|1|12/18|hob|bowl rice #FFFDF5|chicken_thigh basil green_chilli egg
+chicken_thigh! 280; basil! 25; garlic 12; green_chilli? 12; green_beans 100; fish_sauce 10; soy_sauce 12; sugar 5; egg? 100; vegetable_oil 18; basmati_rice 130
+Cook the {basmati_rice} (12 min). Chop the {chicken_thigh} very small.
+Fry the {garlic} and {green_chilli} in half the {vegetable_oil} (1 min).
+Add the {chicken_thigh} and cook until no pink remains (6 min). Add the {green_beans} (3 min).
+Stir in the {fish_sauce}, {soy_sauce}, {sugar} and {basil}.
+Fry the {egg} in the rest of the oil (2 min). Serve on top of the {basmati_rice}.
+
+@peanut_noodles|Ten-minute peanut noodles|Thai|L,D|1|10/10|hob/kettle|bowl noodles #D59A52|cucumber carrot spring_onion peanuts
+rice_noodles! 160; peanut_butter! 60; soy_sauce 20; lime 15; honey 8; chilli_flakes? 1; cucumber 120; carrot 80; spring_onion 20; peanuts? 15; water 50
+Pour boiling water over the {rice_noodles} and leave (6 min). Drain.
+Whisk the {peanut_butter}, {soy_sauce}, {lime}, {honey}, {chilli_flakes} and {water} until smooth.
+Cut the {cucumber} and {carrot} into matchsticks.
+Toss everything together. Top with {spring_onion} and {peanuts}.
+
+@prawn_soup|Hot and sour prawn soup|Thai|L,D|1|12/20|hob|bowl soup #E56A3A|prawns mushroom tomato coriander lime
+prawns! 200; mushroom 150; tomato 120; ginger 15; green_chilli? 10; fish_sauce 15; lime! 30; stock 700; rice_noodles 100; coriander? 10; sugar 4
+Simmer the {stock} with sliced {ginger} and {green_chilli} (6 min).
+Soak the {rice_noodles} in hot water (6 min). Drain.
+Add the {mushroom} and {tomato} to the broth (4 min).
+Add the {prawns} and cook until pink all through (3 min).
+Off the heat, stir in the {fish_sauce}, {sugar} and {lime}. Pour over the {rice_noodles} with {coriander}.
+
+@tofu_bibimbap|Tofu bibimbap|Korean|L,D|2|25/30|hob|bowl rice #FFFDF5|firm_tofu spinach carrot egg sesame_seeds
+firm_tofu! 220; basmati_rice! 140; spinach 120; carrot 100; mushroom 100; egg? 100; soy_sauce 22; sesame_oil 10; garlic 6; chilli_flakes 2; honey 8; vegetable_oil 12; sesame_seeds? 6
+Cook the {basmati_rice} (12 min).
+Crisp cubes of {firm_tofu} in half the {vegetable_oil} (8 min).
+Fry the {mushroom}, then the {carrot}, in the rest of the oil (3 min each). Wilt the {spinach} with a little {sesame_oil}.
+Stir the {soy_sauce}, {chilli_flakes}, {honey}, {garlic} and the rest of the {sesame_oil} into a sauce.
+Fry the {egg} (2 min). Lay everything over the {basmati_rice} with {sesame_seeds} and the sauce.
+
+@kimchi_style_rice|Spicy cabbage fried rice|Korean|L,D|1|15/18|hob|bowl rice #E9A05A|cabbage egg spring_onion sesame_seeds
+cooked_rice! 400; cabbage! 250; garlic 8; ginger 5; chilli_flakes 3; soy_sauce 18; cider_vinegar 10; sesame_oil 8; egg 100; spring_onion 20; vegetable_oil 15; sesame_seeds? 5
+Fry the chopped {cabbage} in the {vegetable_oil} over a high heat until charred in places (6 min).
+Add the {garlic}, {ginger}, {chilli_flakes}, {soy_sauce} and {cider_vinegar} (1 min).
+Add the {cooked_rice} and toss until steaming hot throughout (5 min). Stir in the {sesame_oil}.
+Fry the {egg} (2 min) and serve on top with {spring_onion} and {sesame_seeds}.
+
+@jollof|One-pot jollof rice|West African|L,D|2|20/45|hob+blender|plate grain #E0562A|red_pepper peas onion
+basmati_rice! 180; canned_tomato 300; red_pepper 150; onion 120; green_chilli 8; garlic 8; ginger 6; tomato_paste 25; thyme 2; garam_masala 2; vegetable_oil 22; stock 280; peas? 60; salt 3
+Blend the {canned_tomato}, {red_pepper}, {green_chilli} and half the {onion}.
+Fry the rest of the {onion} in the {vegetable_oil} (5 min). Add the {tomato_paste} and fry until dark (3 min).
+Add the blended sauce, {garlic}, {ginger}, {thyme}, {garam_masala} and {salt}. Cook down (10 min).
+Stir in the rinsed {basmati_rice} and {stock}. Cover tightly on low (20 min).
+Fold in the {peas} and rest, covered (5 min).
+
+@peanut_stew|Peanut and sweet potato stew|West African|D|1|15/35|hob/pressure|bowl curry #C9702E|sweet_potato peanuts spinach coriander
+sweet_potato! 350; peanut_butter! 60; canned_tomato 300; onion 100; garlic 8; ginger 10; chilli_flakes? 1; spinach 120; stock 400; vegetable_oil 12; peanuts? 15; coriander? 8; basmati_rice 110; salt 3
+Soften the {onion}, {garlic} and {ginger} in the {vegetable_oil} (6 min).
+Add the {canned_tomato}, {chilli_flakes}, {stock}, {salt} and cubes of {sweet_potato}. Simmer until tender (17 min).
+Cook the {basmati_rice} (12 min).
+Loosen the {peanut_butter} with some of the broth and stir it in with the {spinach} (3 min).
+Top with {peanuts} and {coriander}.
+
+@jacket_potato|Jacket potato with beans and greens|British|L,D|1|8/60|oven/microwave/airfryer|plate jacket #C9974F|white_beans cheddar spring_onion
+potato! 500; white_beans 300; canned_tomato 200; paprika 2; cheddar? 50; spring_onion? 20; olive_oil 10; salt 3
+Prick the {potato}, rub with the {olive_oil} and half the {salt}.
+[oven] Bake at 200 C until crisp and soft inside (55 min).
+[airfryer] Air fry at 200 C until crisp and soft inside (40 min).
+[microwave] Microwave on high, turning once, until soft inside (10 min).
+Heat the {white_beans} with the {canned_tomato}, {paprika} and the rest of the {salt} until thick (8 min).
+Split the {potato}, pile in the beans and top with {cheddar} and {spring_onion}.
+
+@leek_potato_soup|Leek and potato soup|British|L,D|1|10/30|hob+blender|bowl soup #E6E2B0|leek cream chives
+leek! 300; potato! 300; butter 18; garlic 5; stock 650; cream? 30; chives? 6; bread 100; black_pepper 1; salt 2
+Sweat the sliced {leek} in the {butter} with the {salt}, covered, until soft (8 min). Add the {garlic}.
+Add diced {potato} and the {stock}. Simmer until very tender (15 min).
+Blend until smooth. Season with {black_pepper}.
+Swirl in the {cream}, add the {chives} and serve with {bread}.
+
+@sausage_style_traybake|Chicken and root veg traybake|British|D|1|10/45|oven|plate traybake #D98F3F|chicken_thigh carrot potato red_onion
+chicken_thigh! 320; potato 350; carrot 200; red_onion 120; garlic 10; olive_oil 22; thyme 2; mustard 10; honey 8; salt 4
+Cut the {potato}, {carrot} and {red_onion} into even chunks. Toss with the {olive_oil}, {thyme} and {salt}.
+Roast at 210 C (15 min).
+Mix the {mustard}, {honey} and {garlic} and rub over the {chicken_thigh}.
+Sit it on the vegetables and roast until the juices run clear (25 min).
+
+@bubble_squeak|Bubble and squeak|British|B,L|1|20/30|hob|karahi hash #D7C37A|cabbage egg potato
+potato! 400; cabbage! 250; onion 80; egg 200; butter 20; mustard 5; salt 3; black_pepper 1
+Boil the chopped {potato} until soft (12 min), adding the shredded {cabbage} for the last three.
+Drain well and crush roughly with the {mustard}, {salt} and {black_pepper}.
+Fry the {onion} in the {butter} (4 min). Press in the mash and leave to crust (6 min).
+Turn in pieces and crisp again (5 min). Fry or poach the {egg} and sit it on top.
+
+@tuna_bean_salad|Tuna and white bean salad|French|L|1|10/10|none|bowl salad #E4E7BE|tuna white_beans red_onion cherry_tomato parsley
+tuna! 160; white_beans! 240; red_onion 40; cherry_tomato 150; green_beans? 100; parsley? 12; olive_oil 22; lemon 18; mustard 5; salt 1; black_pepper 1
+Whisk the {olive_oil}, {lemon}, {mustard}, {salt} and {black_pepper}.
+Slice the {red_onion} thinly and let it sit in the dressing (3 min).
+Fold in the {white_beans}, {cherry_tomato}, {green_beans}, {parsley} and flakes of {tuna}.
+
+@ratatouille|Pan ratatouille|French|L,D|1|20/40|hob|karahi curry #B9402B|aubergine courgette red_pepper basil
+aubergine! 280; courgette! 250; red_pepper 150; tomato 300; onion 120; garlic 10; olive_oil 35; thyme 2; basil? 10; bread 120; salt 4
+Fry the diced {aubergine} in half the {olive_oil} until golden (8 min). Lift out.
+Fry the {courgette} and {red_pepper} (6 min). Lift out.
+Soften the {onion} in the rest of the oil (6 min). Add the {garlic}, {thyme}, chopped {tomato} and {salt} (6 min).
+Return everything and cook gently until silky (12 min). Tear in the {basil} and serve with {bread}.
+
+@omelette_herbs|Herb omelette and salad|French|B,L,D|1|10/10|hob|plate omelette #F7CF4A|chives parsley lettuce
+egg! 240; butter 15; chives? 8; parsley? 8; cheddar? 40; lettuce 100; olive_oil 8; lemon 6; salt 2; black_pepper 1
+Beat the {egg} with the {salt}, {black_pepper}, {chives} and {parsley}.
+Melt half the {butter} until foaming. Add half the egg and stir until barely set (1 min).
+Scatter over half the {cheddar}, fold and slide out. Repeat.
+Dress the {lettuce} with the {olive_oil} and {lemon}.
+
+@lentil_salad|Warm lentil and beetroot salad|French|L,D|1|15/30|hob|plate salad #8A6A48|beetroot feta walnuts parsley
+brown_lentils! 140; beetroot 240; red_onion 50; feta? 70; walnuts? 25; parsley? 12; olive_oil 22; cider_vinegar 14; mustard 5; salt 3
+Simmer the {brown_lentils} in plenty of water until tender but whole (22 min). Drain.
+Peel and dice the {beetroot} small. Boil until tender (15 min).
+Whisk the {olive_oil}, {cider_vinegar}, {mustard} and {salt}. Dress the warm lentils.
+Fold in the {beetroot}, {red_onion} and {parsley}. Top with {feta} and {walnuts}.
+
+@turkey_lettuce_cups|Turkey lettuce cups|American|L,D|1|12/15|hob|plate salad #8FC65A|turkey_mince carrot peanuts spring_onion lime
+turkey_mince! 280; lettuce! 200; carrot 80; spring_onion 25; garlic 6; ginger 8; soy_sauce 18; lime 12; honey 8; peanuts? 20; vegetable_oil 10; chilli_flakes? 1
+Fry the {turkey_mince} in the {vegetable_oil} until browned and cooked through (7 min).
+Add the {garlic}, {ginger} and {chilli_flakes} (1 min), then the {soy_sauce} and {honey} (1 min).
+Off the heat, add the {lime}.
+Spoon into {lettuce} leaves with grated {carrot}, {spring_onion} and {peanuts}.
+
+@sweet_potato_wedges|Loaded sweet potato|American|L,D|1|10/40|oven/airfryer/microwave|plate jacket #EC8030|black_beans avocado yogurt coriander
+sweet_potato! 500; black_beans 240; avocado? 100; yogurt? 80; lime 12; cumin 3; paprika 2; olive_oil 12; coriander? 8; spring_onion? 15; salt 3
+Halve the {sweet_potato}. Rub with the {olive_oil}, {paprika} and half the {salt}.
+[oven] Roast cut side down at 210 C until soft (30 min).
+[airfryer] Air fry cut side down at 200 C until soft (20 min).
+[microwave] Microwave on high until soft (9 min).
+Warm the {black_beans} with the {cumin} and the rest of the {salt} (4 min).
+Crush the flesh a little. Top with beans, {avocado}, {yogurt}, {coriander}, {spring_onion} and {lime}.
+
+@quinoa_bowl|Roast squash and quinoa bowl|American|L,D|1|15/40|hob+oven/hob+airfryer|bowl grain #E5CFA0|squash kale pumpkin_seeds tahini
+quinoa! 140; squash 400; kale 100; chickpeas? 120; tahini 30; lemon 15; olive_oil 18; cumin 2; pumpkin_seeds? 15; salt 3
+Toss cubes of {squash} with half the {olive_oil}, the {cumin} and half the {salt}. Roast at 210 C (28 min).
+Rinse the {quinoa} and simmer in twice its volume of water (13 min). Rest (5 min).
+Rub the shredded {kale} with the rest of the oil and {salt} until it softens. Add the {chickpeas}.
+Thin the {tahini} with the {lemon} and water. Build the bowls and top with {pumpkin_seeds}.
+
+@banana_flapjack|Two-minute banana oat mug|British|S,B|1|4/5|microwave|bowl porridge #D8A860|banana dates walnuts
+banana! 120; oats! 60; egg 50; cinnamon 1; baking_powder 2; dates? 20; walnuts? 15
+Mash the {banana} in two mugs. Stir in the {oats}, {egg}, {cinnamon} and {baking_powder}.
+Fold in the chopped {dates} and {walnuts}.
+Microwave until puffed and set (2 min). Rest (1 min) before eating.
+
+@apple_toast|Warm apple and peanut butter toast|American|S,B|1|8/8|hob|plate toast #D69A55|apple walnuts honey
+bread! 80; apple! 170; peanut_butter 40; cinnamon 1; butter 6; walnuts? 12; honey 8
+Slice the {apple}. Fry in the {butter} with the {cinnamon} until soft at the edges (5 min).
+Toast the {bread} and spread with the {peanut_butter}.
+Pile on the {apple}, {walnuts} and {honey}.
+
+@spiced_chickpeas|Crunchy spiced chickpeas|Middle Eastern|S|1|5/30|oven/airfryer|bowl scatter #D8A24A|chickpeas paprika lemon
+chickpeas! 240; olive_oil 10; paprika 3; cumin 2; salt 2; lemon? 5
+Dry the {chickpeas} very well in a cloth.
+Toss with the {olive_oil} and {salt}. Roast at 200 C, shaking twice, until crisp (25 min).
+Toss with the {paprika} and {cumin}. Squeeze over the {lemon} just before eating.
+
+@cucumber_raita_sticks|Vegetable sticks with mint yogurt|Indian|S|1|8/8|none|plate yogurt #FFFFFF|cucumber carrot radish mint
+yogurt! 200; cucumber 150; carrot 120; radish? 60; mint? 10; cumin 1; salt 2; lemon 5
+Stir the chopped {mint}, {cumin}, {salt} and {lemon} into the {yogurt}.
+Cut the {cucumber}, {carrot} and {radish} into sticks.
+Serve cold, for dipping.
+
+@fruit_chaat|Fruit chaat|Indian|S,B|1|10/10|none|bowl scatter #F6C55A|apple banana orange berries mint
+apple 150; banana 120; orange 130; berries? 80; lemon 10; cumin 1; chilli_flakes? 1; mint? 6; honey? 8; salt 1
+Cut the {apple}, {banana} and {orange} into small pieces.
+Toss with the {lemon}, {cumin}, {chilli_flakes}, {honey} and {salt}.
+Fold in the {berries} and {mint} and eat straight away.

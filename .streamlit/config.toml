@@ -1,0 +1,23 @@
+[server]
+# No address here: Community Cloud does not say it overrides one, and 127.0.0.1 could cut a hosted app off. app.py turns other computers away instead.
+enableStaticServing = true
+maxUploadSize = 2
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+showSidebarNavigation = false
+showErrorDetails = "type"
+
+[theme]
+base = "light"
+primaryColor = "#3A0A2A"
+backgroundColor = "#FFC7D3"
+secondaryBackgroundColor = "#FFFBF5"
+textColor = "#3A0A2A"
+font = "Anek, system-ui, sans-serif"
+headingFont = "Anek, system-ui, sans-serif"
+baseRadius = "14px"
+showWidgetBorder = true

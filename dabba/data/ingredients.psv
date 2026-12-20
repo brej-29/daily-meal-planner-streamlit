@@ -1,0 +1,175 @@
+# id | name | aliases | aisle | USDA SR Legacy description (prefix) | allergens | kind | grams per piece | days it keeps | colour | glyph | swaps, best first
+# kind: plant, dairy, egg, fish, shellfish, beef, pork, chicken, lamb, honey, alcohol. "+root" marks food that grows underground (Jain cooking avoids it).
+# days: cautious kitchen estimates for an opened or fresh item, editable in the app. 0 = keeps for months.
+onion|onion|onions,brown onion,yellow onion,white onion,pyaz|veg|Onions, raw||plant+root|110|21|#F3E3EE|ring|shallot,spring_onion,leek
+red_onion|red onion|red onions|veg|Onions, raw||plant+root|110|21|#B5487F|ring|onion,shallot,spring_onion
+shallot|shallot|shallots|veg|Shallots, raw||plant+root|25|21|#C98AA8|ring|onion,red_onion
+spring_onion|spring onion|spring onions,scallion,scallions,green onion,green onions|veg|Onions, spring or scallions||plant+root|15|6|#5DAF4C|ringlet|chives,onion
+leek|leek|leeks|veg|Leeks, (bulb and lower leaf-portion), raw||plant+root|150|10|#BFD98A|ring|onion,spring_onion
+garlic|garlic|garlic clove,garlic cloves,cloves of garlic,lehsun|veg|Garlic, raw||plant+root|4|30|#F3E6CF|nut|shallot,garlic_powder
+ginger|ginger|fresh ginger,adrak|veg|Ginger root, raw||plant+root|15|21|#DDB86A|chunk|ground_ginger
+tomato|tomato|tomatoes,tamatar|veg|Tomatoes, red, ripe, raw||plant|120|6|#E23B2E|tomato|cherry_tomato,canned_tomato
+cherry_tomato|cherry tomato|cherry tomatoes,grape tomatoes,plum tomatoes|veg|Tomatoes, red, ripe, raw||plant|15|7|#E23B2E|tomato|tomato,red_pepper
+potato|potato|potatoes,aloo,spuds|veg|Potatoes, flesh and skin, raw||plant+root|170|30|#EBCB76|chunk|sweet_potato,cauliflower
+sweet_potato|sweet potato|sweet potatoes,yam,yams|veg|Sweet potato, raw, unprepared||plant+root|180|21|#EC8030|chunk|squash,potato,carrot
+carrot|carrot|carrots,gajar|veg|Carrots, raw||plant+root|70|21|#F0802A|coin|red_pepper,squash
+beetroot|beetroot|beet,beets,beetroots|veg|Beets, raw||plant+root|120|14|#8E1F4F|chunk|carrot
+radish|radish|radishes,mooli,daikon|veg|Radishes, raw||plant+root|15|10|#E8476F|coin|cucumber
+spinach|spinach|palak,baby spinach|veg|Spinach, raw||plant||4|#2F7D3A|leaf|kale,chard,cabbage
+kale|kale|cavolo nero|veg|Kale, raw||plant||6|#2E6B45|leaf|spinach,chard,cabbage
+chard|chard|swiss chard,silverbeet|veg|Chard, swiss, raw||plant||5|#357F45|leaf|spinach,kale
+lettuce|lettuce|romaine,cos lettuce,salad leaves,little gem|veg|Lettuce, cos or romaine, raw||plant|300|6|#7FBF4D|leaf|rocket,spinach,cabbage
+rocket|rocket|arugula|veg|Arugula, raw||plant||4|#4E9A3E|leaf|spinach,lettuce
+cabbage|cabbage|white cabbage,green cabbage,patta gobi|veg|Cabbage, raw||plant|900|21|#C5DE9A|shred|red_cabbage,bok_choy,kale
+red_cabbage|red cabbage|purple cabbage|veg|Cabbage, red, raw||plant|800|21|#7A3A8C|shred|cabbage,carrot
+bok_choy|bok choy|pak choi,pak choy|veg|Cabbage, chinese (pak-choi), raw||plant|150|5|#6DB35A|leaf|cabbage,spinach,broccoli
+broccoli|broccoli||veg|Broccoli, raw||plant|300|5|#3F8F3B|floret|cauliflower,green_beans,bok_choy
+cauliflower|cauliflower|gobi|veg|Cauliflower, raw||plant|600|8|#F4ECD4|floret|broccoli,cabbage,potato
+courgette|courgette|zucchini,courgettes|veg|Squash, summer, zucchini, includes skin, raw||plant|200|6|#7DB14A|coin|aubergine,green_beans,cucumber
+aubergine|aubergine|eggplant,brinjal,baingan|veg|Eggplant, raw||plant|280|7|#5B2A6B|chunk|courgette,mushroom
+red_pepper|red pepper|bell pepper,bell peppers,peppers,capsicum,red bell pepper,red capsicum|veg|Peppers, sweet, red, raw||plant|150|8|#DE2F2B|strip|green_pepper,tomato,carrot
+green_pepper|green pepper|green bell pepper,green capsicum|veg|Peppers, sweet, green, raw||plant|150|8|#4FA03C|strip|red_pepper,courgette
+green_chilli|green chilli|green chillies,chilli,chillies,chili,jalapeno,jalapeño,hari mirch|veg|Peppers, jalapeno, raw||plant|10|10|#3FA548|chilli|chilli_flakes
+cucumber|cucumber|cucumbers,kheera|veg|Cucumber, with peel, raw||plant|300|6|#A9D36F|coin|radish,courgette
+celery|celery|celery sticks|veg|Celery, raw|celery|plant|40|12|#B5D681|coin|carrot,green_pepper
+mushroom|mushroom|mushrooms,button mushrooms,chestnut mushrooms|veg|Mushrooms, white, raw||plant|18|5|#C9A27C|mushroom|aubergine,courgette
+green_beans|green beans|french beans,fine beans,runner beans|veg|Beans, snap, green, raw||plant||6|#4C9A3F|stick|peas,broccoli,courgette
+peas|peas|frozen peas,green peas,matar|frozen|Peas, green, raw||plant||0|#6FBF44|pea|green_beans,sweetcorn,edamame
+edamame|edamame|soybeans in pod,soya beans|frozen|Soybeans, green, raw|soy|plant||0|#8CC63F|pea|peas
+sweetcorn|sweetcorn|corn,corn on the cob,canned corn|veg|Corn, sweet, yellow, raw||plant|90|5|#F9C62B|corn|peas,red_pepper
+okra|okra|bhindi,lady finger,ladies finger|veg|Okra, raw||plant|12|4|#5C9A41|coin|green_beans,courgette
+squash|butternut squash|squash,pumpkin|veg|Squash, winter, butternut, raw||plant|900|30|#F19A2A|chunk|sweet_potato,carrot
+bean_sprouts|bean sprouts|beansprouts|veg|Mung beans, mature seeds, sprouted, raw||plant||3|#F2EDD8|shred|cabbage,carrot
+avocado|avocado|avocados|fruit|Avocados, raw, all commercial varieties||plant|150|4|#9CC25A|avocado|hummus,cucumber
+lemon|lemon|lemons,lemon juice|fruit|Lemon juice, raw||plant|45|21|#FADB3A|wedge|lime,cider_vinegar
+lime|lime|limes,lime juice,nimbu|fruit|Lime juice, raw||plant|30|21|#A8CF45|wedge|lemon,cider_vinegar
+apple|apple|apples|fruit|Apples, raw, with skin||plant|170|30|#D9443A|slice|pear,banana
+pear|pear|pears|fruit|Pears, raw||plant|170|6|#C9CF5B|slice|apple
+banana|banana|bananas|fruit|Bananas, raw||plant|118|5|#FBE08A|banana|mango,apple
+mango|mango|mangos,mangoes|fruit|Mangos, raw||plant|200|5|#FBA826|chunk|banana,orange
+orange|orange|oranges|fruit|Oranges, raw, all commercial varieties||plant|130|18|#F58A1F|wedge|mango,apple
+berries|berries|blueberries,strawberries,raspberries,mixed berries,frozen berries|fruit|Blueberries, raw||plant||4|#4B4FA6|berry|apple,banana,mango
+dates|dates|medjool dates,dried dates|dry|Dates, deglet noor||plant|8|0|#6B3A22|nut|raisins
+raisins|raisins|sultanas|dry|Raisins, dark, seedless||plant||0|#5A3040|seed|dates
+coriander|fresh coriander|cilantro,coriander leaves,dhania|veg|Coriander (cilantro) leaves, raw||plant||5|#4FA64A|herb|parsley,mint
+parsley|parsley|flat-leaf parsley|veg|Parsley, fresh||plant||6|#3E9446|herb|coriander,basil
+basil|basil|fresh basil|veg|Basil, fresh||plant||4|#3C8F3F|leaf|parsley,oregano
+mint|mint|fresh mint,pudina|veg|Spearmint, fresh||plant||5|#55B072|leaf|coriander,parsley
+chives|chives||veg|Chives, raw||plant||5|#4F9F45|ringlet|spring_onion
+curry_leaves|curry leaves|kadi patta|veg|Spices, bay leaf||plant||10|#2F7A3B|leaf|
+egg|egg|eggs,anda|dairy|Egg, whole, raw, fresh|egg|egg|50|21|#FFC531|egg|
+milk|milk|whole milk,semi-skimmed milk,cow milk|dairy|Milk, whole, 3.25% milkfat, with added vitamin D|milk|dairy||6|#FFFFFF|none|oat_milk,soy_milk
+oat_milk|oat milk|oat drink,plant milk|dairy|Oat milk, unsweetened, plain, refrigerated|gluten|plant||6|#F4EBDA|none|soy_milk
+soy_milk|soy milk|soya milk|dairy|Soymilk, original and vanilla, unfortified|soy|plant||6|#F7F0DF|none|oat_milk
+yogurt|yogurt|yoghurt,curd,dahi,greek yogurt,plain yogurt|dairy|Yogurt, plain, whole milk|milk|dairy||10|#FFFFFF|dollop|coconut_yogurt
+coconut_yogurt|coconut yogurt|dairy-free yogurt,vegan yogurt|dairy|Nuts, coconut milk, canned|coconut|plant||10|#FFFFFF|dollop|yogurt
+butter|butter||dairy|Butter, salted|milk|dairy||45|#FBE27A|none|olive_oil,coconut_oil
+ghee|ghee|clarified butter|dairy|Butter, Clarified butter (ghee)|milk|dairy||0|#F7C948|none|vegetable_oil,coconut_oil
+cream|cream|double cream,heavy cream,single cream|dairy|Cream, fluid, heavy whipping|milk|dairy||6|#FFF9E8|swirl|coconut_milk
+cheddar|cheddar|cheese,grated cheese,hard cheese|dairy|Cheese, cheddar|milk|dairy||28|#F6B13C|shred|mozzarella,feta
+mozzarella|mozzarella||dairy|Cheese, mozzarella, whole milk|milk|dairy|125|6|#FFFDF3|blob|cheddar,feta,ricotta
+feta|feta|feta cheese|dairy|Cheese, feta|milk|dairy|200|12|#FFFFFF|cube|paneer,ricotta
+parmesan|parmesan|parmigiano,pecorino|dairy|Cheese, parmesan, hard|milk|dairy||45|#F7E2A0|shred|cheddar,nutritional_yeast
+ricotta|ricotta||dairy|Cheese, ricotta, whole milk|milk|dairy|250|5|#FFFFFF|dollop|feta,yogurt
+paneer|paneer|indian cottage cheese|dairy|Cheese, white, queso blanco|milk|dairy|200|7|#FFF6DE|cube|firm_tofu,feta,chickpeas
+nutritional_yeast|nutritional yeast|nooch|dry|Leavening agents, yeast, baker's, active dry||plant||0|#F2C94C|none|
+chicken_breast|chicken breast|chicken,chicken breasts|meat|Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw||chicken|175|2|#E9B77C|strip|chicken_thigh,firm_tofu,chickpeas,paneer
+chicken_thigh|chicken thigh|chicken thighs,chicken pieces|meat|Chicken, broilers or fryers, dark meat, thigh, meat only, raw||chicken|110|2|#D99A5B|chunk|chicken_breast,firm_tofu,chickpeas,mushroom
+beef_mince|beef mince|ground beef,minced beef,mince|meat|Beef, ground, 90% lean meat / 10% fat, raw||beef||2|#7C4327|crumb|lamb_mince,turkey_mince,brown_lentils
+lamb_mince|lamb mince|ground lamb,minced lamb,keema|meat|Lamb, ground, raw||lamb||2|#7C4327|crumb|beef_mince,turkey_mince,brown_lentils
+turkey_mince|turkey mince|ground turkey,minced turkey|meat|Turkey, Ground, raw||chicken||2|#B9825A|crumb|beef_mince,brown_lentils,firm_tofu
+pork_mince|pork mince|ground pork,minced pork|meat|Pork, fresh, ground, raw||pork||2|#C08A6A|crumb|turkey_mince,beef_mince,brown_lentils
+pork_loin|pork loin|pork,pork chop,pork chops|meat|Pork, fresh, loin, tenderloin, separable lean only, raw||pork|150|3|#DDA07A|strip|chicken_thigh,firm_tofu
+bacon|bacon|pancetta,lardons|meat|Pork, cured, bacon, unprepared||pork|20|7|#B8433A|strip|mushroom,smoked_tofu
+salmon|salmon|salmon fillet,salmon fillets|meat|Fish, salmon, Atlantic, farmed, raw|fish|fish|130|2|#F58D6B|fillet|white_fish,firm_tofu
+white_fish|white fish|cod,haddock,fish,fish fillet,tilapia|meat|Fish, cod, Atlantic, raw|fish|fish|130|2|#F7EBDD|fillet|salmon,firm_tofu
+tuna|canned tuna|tuna,tinned tuna,tin of tuna|tins|Fish, tuna, light, canned in water, drained solids|fish|fish|110|2|#D9A892|crumb|salmon,chickpeas
+prawns|prawns|shrimp,shrimps,king prawns|meat|Crustaceans, shrimp, raw|crustacean|shellfish|12|2|#F98B6B|prawn|white_fish,firm_tofu,chicken_breast
+firm_tofu|firm tofu|tofu,bean curd|meat|Tofu, raw, firm, prepared with calcium sulfate|soy|plant|280|5|#FBF1D9|cube|paneer,chickpeas,chicken_breast
+smoked_tofu|smoked tofu||meat|Tofu, raw, firm, prepared with calcium sulfate|soy|plant|200|5|#C98F52|cube|firm_tofu,mushroom
+tempeh|tempeh||meat|Tempeh|soy|plant|200|7|#D9B382|cube|firm_tofu
+chickpeas|chickpeas|canned chickpeas,garbanzo beans,chole,chana|tins|Chickpeas (garbanzo beans, bengal gram), mature seeds, canned, drained, rin||plant|240|3|#E9C27A|bean|white_beans,kidney_beans
+kidney_beans|kidney beans|rajma,red beans|tins|Beans, kidney, red, mature seeds, canned, drained solids, rinsed||plant|240|3|#8E2B2B|bean|black_beans,chickpeas
+black_beans|black beans||tins|Beans, black, mature seeds, canned, low sodium||plant|240|3|#2F2433|bean|kidney_beans,white_beans
+white_beans|white beans|cannellini beans,butter beans,haricot beans|tins|Beans, white, mature seeds, canned||plant|240|3|#F5EBD3|bean|chickpeas,kidney_beans
+red_lentils|red lentils|lentils,masoor dal,dal,daal|dry|Lentils, pink or red, raw||plant||0|#F08A3C|none|moong_dal
+brown_lentils|brown lentils|green lentils,puy lentils|dry|Lentils, raw||plant||0|#7A5A35|lentil|kidney_beans,chickpeas
+moong_dal|moong dal|mung dal,yellow lentils,split mung beans|dry|Mung beans, mature seeds, raw||plant||0|#F2C744|none|red_lentils
+basmati_rice|basmati rice|rice,white rice,uncooked rice|dry|Rice, white, long-grain, regular, raw, unenriched||plant||0|#FFFDF5|none|brown_rice,quinoa
+cooked_rice|cooked rice|leftover rice,cold rice,day-old rice|leftovers|Rice, white, long-grain, regular, unenriched, cooked without salt||plant||1|#FFFDF5|none|
+brown_rice|brown rice||dry|Rice, brown, long-grain, raw||plant||0|#D9B98A|none|basmati_rice,quinoa
+risotto_rice|risotto rice|arborio rice|dry|Rice, white, short-grain, raw||plant||0|#FFFBEA|none|
+flattened_rice|flattened rice|poha,aval,beaten rice|dry|Rice, white, long-grain, regular, raw, unenriched||plant||0|#FFF8E1|none|
+quinoa|quinoa||dry|Quinoa, uncooked||plant||0|#E5CFA0|none|brown_rice,couscous
+couscous|couscous||dry|Couscous, dry|gluten|plant||0|#F3D48B|none|quinoa,bulgur
+bulgur|bulgur|bulgur wheat,cracked wheat,dalia|dry|Bulgur, dry|gluten|plant||0|#D8AE6B|none|quinoa,couscous
+oats|oats|rolled oats,porridge oats,oatmeal|dry|Cereals, oats, regular and quick, not fortified, dry|gluten|plant||0|#EAD7B0|none|gf_oats
+gf_oats|gluten-free oats|certified gluten-free oats|dry|Cereals, oats, regular and quick, not fortified, dry||plant||0|#EAD7B0|none|
+semolina|semolina|rava,suji,sooji|dry|Semolina, unenriched|gluten|plant||0|#F7E6B5|none|
+flour|plain flour|flour,all-purpose flour,maida|dry|Wheat flour, white, all-purpose, unenriched|gluten|plant||0|#FFFFFF|none|
+atta|wholewheat flour|atta,whole wheat flour,wholemeal flour|dry|Wheat flour, whole-grain|gluten|plant||0|#D9B582|none|
+besan|chickpea flour|besan,gram flour|dry|Chickpea flour (besan)||plant||0|#F3CF63|none|
+cornflour|cornflour|cornstarch,corn starch|dry|Cornstarch||plant||0|#FFFFFF|none|
+pasta|pasta|spaghetti,penne,fusilli,macaroni,linguine|dry|Pasta, dry, unenriched|gluten|plant||0|#F8D67B|none|gf_pasta
+gf_pasta|gluten-free pasta||dry|Pasta, gluten-free, corn, dry||plant||0|#F8D67B|none|
+egg_noodles|egg noodles|noodles,ramen noodles,chow mein noodles|dry|Noodles, egg, dry, unenriched|gluten,egg|plant||0|#F6CB62|none|rice_noodles,soba
+rice_noodles|rice noodles|vermicelli,rice vermicelli,pad thai noodles|dry|Rice noodles, dry||plant||0|#FBF6E9|none|egg_noodles
+soba|soba noodles|soba,buckwheat noodles|dry|Noodles, japanese, soba, dry|gluten|plant||0|#A78A6D|none|rice_noodles,egg_noodles
+bread|bread|sliced bread,wholemeal bread,toast,sourdough,stale bread|bakery|Bread, whole-wheat, commercially prepared|gluten,soy|plant|40|5|#D69A55|none|gf_bread
+gf_bread|gluten-free bread||bakery|Bread, gluten-free, white, made with rice flour, corn starch|egg|plant|40|5|#E5BE85|none|
+flatbread|naan|flatbread,pitta,pita,pita bread,naan bread|bakery|Bread, naan, plain, commercially prepared, refrigerated|gluten,milk|plant|90|5|#E9BE7C|none|chapati,corn_tortilla
+chapati|chapati|chapatis,roti,rotis|bakery|Bread, chapati or roti, plain, commercially prepared|gluten|plant|45|3|#DDB070|none|corn_tortilla
+tortilla|flour tortilla|tortilla,tortillas,wrap,wraps|bakery|Tortillas, ready-to-bake or -fry, flour, refrigerated|gluten|plant|48|10|#F3D9A2|none|corn_tortilla,chapati
+corn_tortilla|corn tortilla|corn tortillas|bakery|Tortillas, ready-to-bake or -fry, corn||plant|26|14|#F4CF6B|none|tortilla
+breadcrumbs|breadcrumbs|panko|dry|Bread, crumbs, dry, grated, plain|gluten,soy|plant||0|#E0AF68|none|gf_oats
+canned_tomato|canned tomatoes|chopped tomatoes,tinned tomatoes,tin of tomatoes,passata|tins|Tomatoes, red, ripe, canned, packed in tomato juice, no salt||plant|400|4|#D8392B|none|tomato
+tomato_paste|tomato paste|tomato puree,tomato purée|tins|Tomato products, canned, paste, without salt||plant||14|#B8261D|none|canned_tomato
+coconut_milk|coconut milk|tin of coconut milk|tins|Nuts, coconut milk, canned|coconut|plant|400|3|#FFFEF8|swirl|cream,soy_milk
+desiccated_coconut|desiccated coconut|coconut,grated coconut,shredded coconut|dry|Nuts, coconut meat, dried (desiccated), not sweetened|coconut|plant||0|#FFFFFF|shred|
+olives|olives|black olives,green olives|tins|Olives, ripe, canned||plant|4|14|#3B3140|olive|capers
+capers|capers||tins|Capers, canned||plant||60|#6D7F3C|pea|olives
+peanuts|peanuts|groundnuts,roasted peanuts|dry|Peanuts, all types, dry-roasted, without salt|peanut|plant||0|#C98A4B|nut|sunflower_seeds,cashews
+peanut_butter|peanut butter||dry|Peanut butter, smooth style, without salt|peanut|plant||0|#B9793B|drizzle|tahini,sunflower_seeds
+almonds|almonds|flaked almonds|dry|Nuts, almonds|treenut|plant||0|#C58B50|nut|sunflower_seeds,pumpkin_seeds
+cashews|cashews|cashew nuts,kaju|dry|Nuts, cashew nuts, raw|treenut|plant||0|#F0D9AC|nut|sunflower_seeds,peanuts
+walnuts|walnuts||dry|Nuts, walnuts, english|treenut|plant||0|#9A6A3C|nut|sunflower_seeds,pumpkin_seeds
+pumpkin_seeds|pumpkin seeds||dry|Seeds, pumpkin and squash seed kernels, dried||plant||0|#6F8F3D|seed|sunflower_seeds
+sunflower_seeds|sunflower seeds||dry|Seeds, sunflower seed kernels, dried||plant||0|#B9AA8A|seed|pumpkin_seeds
+sesame_seeds|sesame seeds|til|dry|Seeds, sesame seeds, whole, dried|sesame|plant||0|#F7E7C0|sesame|sunflower_seeds
+tahini|tahini||dry|Seeds, sesame butter, tahini, from roasted|sesame|plant||0|#E3C58F|drizzle|sunflower_seeds
+hummus|hummus|houmous|dairy|Hummus, commercial|sesame|plant||5|#E9CF9B|dollop|white_beans
+olive_oil|olive oil|extra virgin olive oil,evoo|basics|Oil, olive, salad or cooking||plant||0|#C9C12F|none|vegetable_oil
+vegetable_oil|vegetable oil|oil,sunflower oil,canola oil,rapeseed oil,cooking oil|basics|Oil, canola||plant||0|#F2DE7A|none|olive_oil
+sesame_oil|sesame oil|toasted sesame oil|basics|Oil, sesame, salad or cooking|sesame|plant||0|#B77B2B|none|vegetable_oil
+coconut_oil|coconut oil||basics|Oil, coconut|coconut|plant||0|#FFFFFF|none|vegetable_oil
+soy_sauce|soy sauce|shoyu,light soy sauce,dark soy sauce|basics|Soy sauce made from soy and wheat (shoyu)|soy,gluten|plant||0|#3A1F14|none|tamari
+tamari|tamari|gluten-free soy sauce|basics|Soy sauce made from soy (tamari)|soy|plant||0|#3A1F14|none|coconut_aminos
+coconut_aminos|coconut aminos|soy-free seasoning sauce|basics|Soy sauce made from soy (tamari)|coconut|plant||0|#4A2A1A|none|
+fish_sauce|fish sauce|nam pla|basics|Sauce, fish, ready-to-serve|fish|fish||0|#9A5A24|none|soy_sauce
+oyster_sauce|oyster sauce||basics|Sauce, oyster, ready-to-serve|mollusc,gluten|shellfish||60|#3B2016|none|soy_sauce
+miso|miso|miso paste|basics|Miso|soy,gluten|plant||90|#B8803B|none|soy_sauce
+cider_vinegar|vinegar|cider vinegar,apple cider vinegar,white vinegar,rice vinegar|basics|Vinegar, cider||plant||0|#E9C77A|none|lemon
+balsamic|balsamic vinegar||basics|Vinegar, balsamic|sulphite|plant||0|#2F1A18|drizzle|cider_vinegar
+mustard|mustard|dijon mustard,dijon|basics|Mustard, prepared, yellow|mustard|plant||90|#E1A916|none|cider_vinegar
+mayonnaise|mayonnaise|mayo|basics|Salad dressing, mayonnaise, soybean and safflower oil, with salt|egg,mustard,soy|egg||0|#FFF3C4|none|yogurt,hummus
+honey|honey||basics|Honey||honey||0|#EDA21C|drizzle|maple_syrup,sugar
+maple_syrup|maple syrup||basics|Syrups, maple||plant||0|#A9571D|drizzle|sugar
+sugar|sugar|brown sugar,white sugar,jaggery|basics|Sugars, brown||plant||0|#C98F52|none|maple_syrup
+stock|vegetable stock|stock cube,stock,broth,vegetable broth|basics|Soup, vegetable broth, ready to serve|celery|plant||0|#D9A441|none|water
+water|water||basics|Water, tap, drinking||plant||0|#CFE8F3|none|
+salt|salt||basics|Salt, table||plant||0|#FFFFFF|none|
+black_pepper|black pepper|pepper|spices|Spices, pepper, black||plant||0|#2D2A28|pepper|chilli_flakes
+cumin|cumin|cumin seeds,ground cumin,jeera|spices|Spices, cumin seed||plant||0|#8A5A2B|none|coriander_seed
+coriander_seed|ground coriander|coriander powder,coriander seeds|spices|Spices, coriander seed||plant||0|#B98B4E|none|cumin
+turmeric|turmeric|haldi|spices|Spices, turmeric, ground||plant||0|#EFA81D|none|
+garam_masala|garam masala|curry powder|spices|Spices, curry powder|mustard|plant||0|#A9632B|none|cumin
+mustard_seeds|mustard seeds|rai|spices|Spices, mustard seed, ground|mustard|plant||0|#3A2A20|seed|cumin
+chilli_flakes|chilli flakes|chili flakes,chilli powder,red chilli powder,cayenne|spices|Spices, pepper, red or cayenne||plant||0|#C32A1C|pepper|black_pepper
+paprika|smoked paprika|paprika|spices|Spices, paprika||plant||0|#C23A1E|none|chilli_flakes
+oregano|dried oregano|oregano,italian herbs,mixed herbs|spices|Spices, oregano, dried||plant||0|#6D7F45|none|thyme
+thyme|dried thyme|thyme|spices|Spices, thyme, dried||plant||0|#6F8050|none|oregano
+cinnamon|cinnamon|ground cinnamon|spices|Spices, cinnamon, ground||plant||0|#9C5A2C|none|cardamom
+cardamom|cardamom|elaichi|spices|Spices, cardamom||plant||0|#A8B56A|none|cinnamon
+garlic_powder|garlic powder||spices|Spices, garlic powder||plant+root||0|#EFE0B5|none|
+ground_ginger|ground ginger||spices|Spices, ginger, ground||plant+root||0|#D8B36A|none|
+baking_powder|baking powder||basics|Leavening agents, baking powder, double-acting, sodium aluminum||plant||0|#FFFFFF|none|

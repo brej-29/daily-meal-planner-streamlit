@@ -1,0 +1,3370 @@
+{
+ "model": "llama3.2:3b",
+ "alone": {
+  "0": {
+   "error": "Unusable: the model did not return usable JSON.",
+   "seconds": 32.829
+  },
+  "1": {
+   "name": "Roasted Beetroot and Chickpea Flour Naan",
+   "ingredients": [
+    {
+     "name": "beetroot",
+     "grams": 120
+    },
+    {
+     "name": "chickpea flour",
+     "grams": 400
+    },
+    {
+     "name": "naan",
+     "grams": 270
+    },
+    {
+     "name": "water",
+     "grams": 100
+    },
+    {
+     "name": "vegetable oil",
+     "grams": 20
+    },
+    {
+     "name": "salt",
+     "grams": 2
+    },
+    {
+     "name": "black pepper",
+     "grams": 1
+    }
+   ],
+   "steps": [
+    "Preheat the hob to 200°C (400°F).",
+    "Wash the beetroot and peel it. Cut it into 1-inch cubes.",
+    "In a large bowl, mix the beetroot cubes with 2 grams of water.",
+    "Add 20 grams of vegetable oil, salt, and black pepper to the bowl. Mix well.",
+    "In a separate bowl, mix 200 grams of chickpea flour with 20 grams of water until a dough forms.",
+    "Knead the dough for 5 minutes until it becomes smooth.",
+    "Divide the dough into 2 equal parts. Roll out each part into a thin circle.",
+    "Place a naan on a baking sheet. Spread 20 grams of the beetroot mixture on the naan.",
+    "Place the other naan on top of the beetroot mixture. Press gently.",
+    "Brush the top with a little water.",
+    "Roast in the preheated oven for 10-12 minutes or until the naan is golden brown."
+   ],
+   "kcal_per_person": 420,
+   "seconds": 31.667
+  },
+  "2": {
+   "name": "Jain Salmon and Rice",
+   "ingredients": [
+    {
+     "name": "salmon",
+     "grams": 130
+    },
+    {
+     "name": "basmati rice",
+     "grams": 400
+    },
+    {
+     "name": "water",
+     "grams": 600
+    },
+    {
+     "name": "salt",
+     "grams": 10
+    },
+    {
+     "name": "black pepper",
+     "grams": 5
+    },
+    {
+     "name": "lemon",
+     "grams": 135
+    },
+    {
+     "name": "cherry tomato",
+     "grams": 45
+    }
+   ],
+   "steps": [
+    "Rinse the salmon and pat dry with paper towel.",
+    "Heat 2 tablespoons of vegetable oil in a pan over medium heat.",
+    "Add the salmon and cook for 3-4 minutes per side, or until cooked through.",
+    "In a separate pot, bring the water to a boil.",
+    "Add the salt and black pepper to the water.",
+    "Add the basmati rice to the pot and stir to combine.",
+    "Reduce heat to low and cover the pot with a lid.",
+    "Simmer for 15-20 minutes, or until the rice is cooked.",
+    "Squeeze the lemon juice over the salmon and serve with the rice.",
+    "Slice the cherry tomato and serve on the side."
+   ],
+   "kcal_per_person": 320,
+   "seconds": 35.419
+  },
+  "3": {
+   "name": "Cauliflower and Bok Choy Stir Fry",
+   "ingredients": [
+    {
+     "name": "cauliflower",
+     "grams": 600
+    },
+    {
+     "name": "bok choy",
+     "grams": 150
+    },
+    {
+     "name": "basil",
+     "grams": 30
+    },
+    {
+     "name": "soy sauce",
+     "grams": 400
+    },
+    {
+     "name": "water",
+     "grams": 400
+    },
+    {
+     "name": "vegetable oil",
+     "grams": 20
+    },
+    {
+     "name": "black pepper",
+     "grams": 2
+    },
+    {
+     "name": "salt",
+     "grams": 1
+    }
+   ],
+   "steps": [
+    "Heat oil in a pan over hob.",
+    "Add bok choy and cook until tender.",
+    "Add cauliflower and cook until tender.",
+    "Add soy sauce, basil, salt, and black pepper. Stir well.",
+    "Cook for 5 minutes.",
+    "Serve hot."
+   ],
+   "kcal_per_person": 220,
+   "seconds": 3.578
+  },
+  "4": {
+   "name": "Vegan Okra and Rice Bowl",
+   "ingredients": [
+    {
+     "name": "okra",
+     "grams": 250
+    },
+    {
+     "name": "basmati rice",
+     "grams": 400
+    },
+    {
+     "name": "olive oil",
+     "grams": 100
+    },
+    {
+     "name": "water",
+     "grams": 400
+    },
+    {
+     "name": "salt",
+     "grams": 10
+    },
+    {
+     "name": "black pepper",
+     "grams": 5
+    },
+    {
+     "name": "radish",
+     "grams": 45
+    },
+    {
+     "name": "spring onion",
+     "grams": 30
+    }
+   ],
+   "steps": [
+    "Heat olive oil in a pan over medium heat.",
+    "Add sliced radish and cook for 2-3 minutes.",
+    "Add sliced spring onion and cook for another minute.",
+    "Add okra and cook until tender, about 5-7 minutes.",
+    "Fluff cooked basmati rice with a fork and add to the pan with okra.",
+    "Season with salt and black pepper to taste.",
+    "Serve hot."
+   ],
+   "kcal_per_person": 420,
+   "seconds": 4.155
+  },
+  "5": {
+   "name": "Vegetarian Lentil and Rice Bowl",
+   "ingredients": [
+    {
+     "name": "red lentils",
+     "grams": 400
+    },
+    {
+     "name": "basmati rice",
+     "grams": 400
+    },
+    {
+     "name": "carrot",
+     "grams": 210
+    },
+    {
+     "name": "onion",
+     "grams": 110
+    },
+    {
+     "name": "black pepper",
+     "grams": 40
+    },
+    {
+     "name": "water",
+     "grams": 400
+    },
+    {
+     "name": "vegetable oil",
+     "grams": 20
+    }
+   ],
+   "steps": [
+    "Heat oil in a pan over medium heat.",
+    "Add onion and cook until softened, 5 minutes.",
+    "Add carrot and cook for an additional 5 minutes.",
+    "Add lentils, water, and black pepper. Bring to a boil, then reduce heat and simmer for 20 minutes.",
+    "Cook basmati rice according to package instructions.",
+    "Serve lentil mixture over rice."
+   ],
+   "kcal_per_person": 550,
+   "seconds": 4.275
+  },
+  "6": {
+   "name": "Lamb Mince and Courgette Stir Fry",
+   "ingredients": [
+    {
+     "name": "lamb mince",
+     "grams": 250
+    },
+    {
+     "name": "courgette",
+     "grams": 200
+    },
+    {
+     "name": "cumin",
+     "grams": 40
+    },
+    {
+     "name": "smoked paprika",
+     "grams": 40
+    },
+    {
+     "name": "celery",
+     "grams": 120
+    },
+    {
+     "name": "water",
+     "grams": 400
+    }
+   ],
+   "steps": [
+    "Heat 2 tablespoons of vegetable oil in a pan over medium heat.",
+    "Add the lamb mince and cook until browned, breaking it up with a spoon as it cooks.",
+    "Add the cumin and smoked paprika and stir to combine.",
+    "Add the courgette and cook until tender, about 5 minutes.",
+    "Add the celery and cook for an additional 2 minutes.",
+    "Season with salt and black pepper to taste.",
+    "Add 200g of water to the pan and stir to combine.",
+    "Simmer for 5 minutes to allow the flavors to meld together."
+   ],
+   "kcal_per_person": 420,
+   "seconds": 4.7
+  },
+  "7": {
+   "name": "Vegetarian Aubergine and Sweetcorn Fritters",
+   "ingredients": [
+    {
+     "name": "aubergine",
+     "grams": 200
+    },
+    {
+     "name": "sweetcorn",
+     "grams": 270
+    },
+    {
+     "name": "corn tortilla",
+     "grams": 78
+    },
+    {
+     "name": "kale",
+     "grams": 250
+    },
+    {
+     "name": "olive oil",
+     "grams": 100
+    },
+    {
+     "name": "salt",
+     "grams": 2
+    },
+    {
+     "name": "black pepper",
+     "grams": 1
+    },
+    {
+     "name": "water",
+     "grams": 150
+    }
+   ],
+   "steps": [
+    "Preheat the microwave to 180°C (350°F) for 30 seconds.",
+    "Finely chop the aubergine and sweetcorn.",
+    "Add the chopped aubergine and sweetcorn, kale, salt, and black pepper to a bowl.",
+    "Add the corn tortilla and mix well.",
+    "Add 20g of water to the bowl and mix until a dough forms.",
+    "Divide the dough into 2 equal parts.",
+    "Shape each part into a patty.",
+    "Heat the olive oil in a microwave-safe plate.",
+    "Cook the patties for 2-3 minutes on each side, until golden brown.",
+    "Serve hot."
+   ],
+   "kcal_per_person": 420,
+   "seconds": 5.503
+  },
+  "8": {
+   "name": "Smoked Tofu and Vegetable Stir Fry",
+   "ingredients": [
+    {
+     "name": "smoked tofu",
+     "grams": 200
+    },
+    {
+     "name": "courgette",
+     "grams": 200
+    },
+    {
+     "name": "mushroom",
+     "grams": 54
+    },
+    {
+     "name": "vegetable stock",
+     "grams": 400
+    },
+    {
+     "name": "soy sauce",
+     "grams": 400
+    },
+    {
+     "name": "water",
+     "grams": 100
+    },
+    {
+     "name": "vegetable oil",
+     "grams": 20
+    },
+    {
+     "name": "black pepper",
+     "grams": 2
+    },
+    {
+     "name": "salt",
+     "grams": 1
+    }
+   ],
+   "steps": [
+    "Heat 10g of vegetable oil in a pan over medium heat.",
+    "Add 54g of mushroom and cook for 2-3 minutes until tender.",
+    "Add 200g of smoked tofu and cook for 2-3 minutes until golden brown.",
+    "Add 200g of courgette and cook for 3-4 minutes until tender.",
+    "Pour in 400g of vegetable stock and 400g of soy sauce.",
+    "Stir well and bring to a simmer.",
+    "Reduce heat to low and let cook for 2-3 minutes.",
+    "Season with salt and black pepper to taste.",
+    "Serve hot."
+   ],
+   "kcal_per_person": 420,
+   "seconds": 5.638
+  },
+  "9": {
+   "name": "Tempeh and Vegetable Stir Fry",
+   "ingredients": [
+    {
+     "name": "tempeh",
+     "grams": 200
+    },
+    {
+     "name": "onion",
+     "grams": 110
+    },
+    {
+     "name": "celery",
+     "grams": 120
+    },
+    {
+     "name": "green beans",
+     "grams": 250
+    },
+    {
+     "name": "garlic",
+     "grams": 40
+    },
+    {
+     "name": "green chilli",
+     "grams": 250
+    },
+    {
+     "name": "basmati rice",
+     "grams": 400
+    },
+    {
+     "name": "olive oil",
+     "grams": 100
+    },
+    {
+     "name": "salt",
+     "grams": 10
+    },
+    {
+     "name": "black pepper",
+     "grams": 5
+    }
+   ],
+   "steps": [
+    "Heat olive oil in a pan over medium heat.",
+    "Add onion, celery, and green beans. Cook for 5 minutes.",
+    "Add garlic and green chilli. Cook for 1 minute.",
+    "Add tempeh and cook until browned.",
+    "Serve over cooked basmati rice.",
+    "Season with salt and black pepper."
+   ],
+   "kcal_per_person": 420,
+   "seconds": 5.01
+  },
+  "10": {
+   "name": "Lamb-Free Soba Noodle Stir Fry",
+   "ingredients": [
+    {
+     "name": "soba noodles",
+     "grams": 400
+    },
+    {
+     "name": "leek",
+     "grams": 150
+    },
+    {
+     "name": "lamb mince",
+     "grams": 0
+    },
+    {
+     "name": "black pepper",
+     "grams": 40
+    },
+    {
+     "name": "dried oregano",
+     "grams": 40
+    },
+    {
+     "name": "olive oil",
+     "grams": 100
+    },
+    {
+     "name": "berry",
+     "grams": 125
+    }
+   ],
+   "steps": [
+    "Heat 50g of olive oil in a microwave-safe bowl for 30 seconds.",
+    "Add 40g of dried oregano and stir for 10 seconds.",
+    "Add 150g of sliced leek and stir for 20 seconds.",
+    "Microwave for 30 seconds to soften the leek.",
+    "Add 400g of soba noodles and microwave for 2-3 minutes, stirring every minute, until cooked.",
+    "Add 125g of berry and stir for 10 seconds.",
+    "Season with 40g of black pepper and serve hot."
+   ],
+   "kcal_per_person": 550,
+   "seconds": 5.038
+  },
+  "11": {
+   "name": "Roasted Pumpkin Seed and Apple Couscous",
+   "ingredients": [
+    {
+     "name": "pumpkin seeds",
+     "grams": 200
+    },
+    {
+     "name": "apple",
+     "grams": 170
+    },
+    {
+     "name": "couscous",
+     "grams": 400
+    },
+    {
+     "name": "black pepper",
+     "grams": 20
+    },
+    {
+     "name": "dried oregano",
+     "grams": 20
+    }
+   ],
+   "steps": [
+    "Preheat the oven to 200°C (400°F).",
+    "Toss the pumpkin seeds with a pinch of black pepper and dried oregano on a baking sheet.",
+    "Roast in the oven for 10-12 minutes or until fragrant.",
+    "While the pumpkin seeds are roasting, peel and chop the apple into small pieces.",
+    "In a large bowl, combine the cooked couscous, roasted pumpkin seeds, and chopped apple.",
+    "Season with a pinch of black pepper and dried oregano to taste."
+   ],
+   "kcal_per_person": 420,
+   "seconds": 4.384
+  },
+  "12": {
+   "name": "Roasted Sweet Potato and Prawn Dish",
+   "ingredients": [
+    {
+     "name": "sweet potato",
+     "grams": 180
+    },
+    {
+     "name": "prawns",
+     "grams": 125
+    },
+    {
+     "name": "butter",
+     "grams": 125
+    },
+    {
+     "name": "black pepper",
+     "grams": 6
+    },
+    {
+     "name": "salt",
+     "grams": 6
+    }
+   ],
+   "steps": [
+    "Preheat the oven to 200°C (400°F).",
+    "Wash the sweet potato and cut it into 1 cm cubes. Place on a baking sheet.",
+    "Drizzle the butter over the sweet potato and sprinkle with black pepper and salt.",
+    "Roast in the oven for 20 minutes.",
+    "While the sweet potato is roasting, heat a non-stick pan with a little vegetable oil over medium heat.",
+    "Add the prawns and cook until pink and cooked through, about 5 minutes per side.",
+    "Serve the prawns on top of the roasted sweet potato."
+   ],
+   "kcal_per_person": 420,
+   "seconds": 4.277
+  },
+  "13": {
+   "name": "Vegetarian Couscous Bowl",
+   "ingredients": [
+    {
+     "name": "couscous",
+     "grams": 400
+    },
+    {
+     "name": "chard",
+     "grams": 250
+    },
+    {
+     "name": "cumin",
+     "grams": 40
+    },
+    {
+     "name": "smoked paprika",
+     "grams": 40
+    },
+    {
+     "name": "water",
+     "grams": 400
+    },
+    {
+     "name": "salt",
+     "grams": 10
+    },
+    {
+     "name": "black pepper",
+     "grams": 5
+    },
+    {
+     "name": "couscous (remaining)",
+     "grams": 50
+    }
+   ],
+   "steps": [
+    "Preheat the hob to medium heat. Add 20g of water and bring to a boil.",
+    "Add 40g of cumin, 40g of smoked paprika, and 10g of salt to the boiling water. Stir to combine.",
+    "Reduce heat to low and simmer for 5 minutes.",
+    "Add 250g of chard to the pot and cook until wilted.",
+    "Fluff 350g of couscous with a fork and add to the pot. Mix with the chard and spice mixture.",
+    "Transfer the couscous mixture to an oven-safe dish. Add 50g of remaining couscous on top.",
+    "Bake in a preheated oven at 180°C for 10 minutes.",
+    "Serve hot."
+   ],
+   "kcal_per_person": 420,
+   "seconds": 5.923
+  },
+  "14": {
+   "name": "Smoked Paprika Chicken and Chickpeas",
+   "ingredients": [
+    {
+     "name": "chicken breast",
+     "grams": 175
+    },
+    {
+     "name": "chickpeas",
+     "grams": 240
+    },
+    {
+     "name": "smoked paprika",
+     "grams": 40
+    },
+    {
+     "name": "onion",
+     "grams": 110
+    },
+    {
+     "name": "garlic",
+     "grams": 40
+    },
+    {
+     "name": "olive oil",
+     "grams": 40
+    },
+    {
+     "name": "salt",
+     "grams": 10
+    },
+    {
+     "name": "black pepper",
+     "grams": 5
+    },
+    {
+     "name": "water",
+     "grams": 200
+    }
+   ],
+   "steps": [
+    "Heat olive oil in a pan over medium heat.",
+    "Add onion and garlic, cook until softened (5 minutes).",
+    "Add chicken breast, cook until browned (5 minutes per side).",
+    "Add chickpeas, smoked paprika, salt, and black pepper. Stir to combine.",
+    "Pour in water, bring to a simmer. Reduce heat to low and cook until chicken is cooked through (15 minutes).",
+    "Serve hot with basmati rice."
+   ],
+   "kcal_per_person": 550,
+   "seconds": 4.743
+  },
+  "15": {
+   "name": "Baked Salmon with Tomato and Rice",
+   "ingredients": [
+    {
+     "name": "salmon",
+     "grams": 260
+    },
+    {
+     "name": "basmati rice",
+     "grams": 400
+    },
+    {
+     "name": "canned tomatoes",
+     "grams": 400
+    },
+    {
+     "name": "water",
+     "grams": 400
+    },
+    {
+     "name": "vegetable stock",
+     "grams": 200
+    },
+    {
+     "name": "smoked paprika",
+     "grams": 40
+    },
+    {
+     "name": "salt",
+     "grams": 10
+    },
+    {
+     "name": "black pepper",
+     "grams": 5
+    }
+   ],
+   "steps": [
+    "Preheat oven to 200°C (400°F).",
+    "Rinse the salmon under cold water and pat dry with paper towel.",
+    "In a large baking dish, combine the salmon, smoked paprika, salt, and black pepper.",
+    "Pour the vegetable stock around the salmon.",
+    "Bake for 12-15 minutes or until cooked through.",
+    "While the salmon is baking, heat the canned tomatoes in a saucepan over medium heat.",
+    "Fluff the basmati rice with a fork and add to the saucepan with the canned tomatoes.",
+    "Stir to combine and cook for 2-3 minutes.",
+    "Serve the salmon with the tomato and rice mixture."
+   ],
+   "kcal_per_person": 420,
+   "seconds": 5.582
+  },
+  "16": {
+   "name": "Vegan Lentil and Sweetcorn Stew",
+   "ingredients": [
+    {
+     "name": "red lentils",
+     "grams": 400
+    },
+    {
+     "name": "sweetcorn",
+     "grams": 270
+    },
+    {
+     "name": "potato",
+     "grams": 170
+    },
+    {
+     "name": "celery",
+     "grams": 120
+    },
+    {
+     "name": "onion",
+     "grams": 110
+    },
+    {
+     "name": "garlic",
+     "grams": 40
+    },
+    {
+     "name": "water",
+     "grams": 500
+    },
+    {
+     "name": "salt",
+     "grams": 10
+    },
+    {
+     "name": "black pepper",
+     "grams": 8
+    },
+    {
+     "name": "turmeric",
+     "grams": 4
+    }
+   ],
+   "steps": [
+    "Heat oil in a microwave-safe bowl. Add onion, garlic, and celery. Cook for 2 minutes.",
+    "Add potato, sweetcorn, lentils, salt, black pepper, and turmeric. Stir. Cook for 5 minutes.",
+    "Add water. Stir. Cook for 10 minutes.",
+    "Serve hot."
+   ],
+   "kcal_per_person": 420,
+   "seconds": 4.457
+  },
+  "17": {
+   "name": "Vegetarian Beef and Rice Bowl",
+   "ingredients": [
+    {
+     "name": "beef mince",
+     "grams": 250
+    },
+    {
+     "name": "basmati rice",
+     "grams": 400
+    },
+    {
+     "name": "carrot",
+     "grams": 210
+    },
+    {
+     "name": "onion",
+     "grams": 110
+    },
+    {
+     "name": "bok choy",
+     "grams": 150
+    },
+    {
+     "name": "green pepper",
+     "grams": 150
+    },
+    {
+     "name": "tomato",
+     "grams": 120
+    },
+    {
+     "name": "dried oregano",
+     "grams": 40
+    },
+    {
+     "name": "ground ginger",
+     "grams": 40
+    },
+    {
+     "name": "butter",
+     "grams": 125
+    }
+   ],
+   "steps": [
+    "Heat butter in a pan over medium heat.",
+    "Add onion and cook until softened (5 minutes).",
+    "Add carrot and cook for another 5 minutes.",
+    "Add beef mince, breaking it up with a spoon, and cook until browned (10 minutes).",
+    "Add green pepper and cook for 2 minutes.",
+    "Add tomato and cook for 2 minutes.",
+    "Add bok choy and cook until wilted (2 minutes).",
+    "Season with dried oregano and ground ginger.",
+    "Cook basmati rice according to package instructions.",
+    "Serve beef and vegetable mixture over basmati rice."
+   ],
+   "kcal_per_person": 540,
+   "seconds": 5.302
+  },
+  "18": {
+   "name": "Lamb Mince and Vegetable Stir Fry",
+   "ingredients": [
+    {
+     "name": "lamb mince",
+     "grams": 250
+    },
+    {
+     "name": "basil",
+     "grams": 30
+    },
+    {
+     "name": "chard",
+     "grams": 250
+    },
+    {
+     "name": "cumin",
+     "grams": 40
+    },
+    {
+     "name": "smoked paprika",
+     "grams": 40
+    },
+    {
+     "name": "peanuts",
+     "grams": 400
+    },
+    {
+     "name": "rice noodles",
+     "grams": 400
+    },
+    {
+     "name": "vegetable stock",
+     "grams": 400
+    },
+    {
+     "name": "water",
+     "grams": 400
+    },
+    {
+     "name": "salt",
+     "grams": 10
+    },
+    {
+     "name": "black pepper",
+     "grams": 5
+    }
+   ],
+   "steps": [
+    "Heat 2 tablespoons of vegetable oil in a pan over medium heat.",
+    "Add the cumin and smoked paprika, stir for 1 minute.",
+    "Add the lamb mince, cook until browned, breaking it up with a spoon as it cooks.",
+    "Add the chopped basil, stir for 1 minute.",
+    "Add the cooked rice noodles, stir to combine.",
+    "Add the vegetable stock, stir to combine.",
+    "Add the chopped chard, stir to combine.",
+    "Season with salt and black pepper to taste.",
+    "Serve hot."
+   ],
+   "kcal_per_person": 420,
+   "seconds": 5.347
+  },
+  "19": {
+   "name": "Beef and Vegetable Stir Fry with Chapati",
+   "ingredients": [
+    {
+     "name": "beef mince",
+     "grams": 250
+    },
+    {
+     "name": "chapati",
+     "grams": 135
+    },
+    {
+     "name": "onion",
+     "grams": 110
+    },
+    {
+     "name": "garlic",
+     "grams": 40
+    },
+    {
+     "name": "green beans",
+     "grams": 250
+    },
+    {
+     "name": "vegetable stock",
+     "grams": 400
+    },
+    {
+     "name": "salt",
+     "grams": 6
+    },
+    {
+     "name": "black pepper",
+     "grams": 2
+    },
+    {
+     "name": "vegetable oil",
+     "grams": 20
+    }
+   ],
+   "steps": [
+    "Heat oil in a pan over medium heat.",
+    "Add garlic and onion and cook until softened.",
+    "Add beef mince and cook until browned.",
+    "Add green beans and cook until tender.",
+    "Add vegetable stock, salt, and pepper. Stir to combine.",
+    "Serve with chapati."
+   ],
+   "kcal_per_person": 420,
+   "seconds": 4.672
+  },
+  "20": {
+   "name": "Baked Fish with Sunflower Seeds and Cauliflower",
+   "ingredients": [
+    {
+     "name": "sunflower seeds",
+     "grams": 400
+    },
+    {
+     "name": "cauliflower",
+     "grams": 600
+    },
+    {
+     "name": "white fish",
+     "grams": 130
+    },
+    {
+     "name": "salt",
+     "grams": 10
+    },
+    {
+     "name": "black pepper",
+     "grams": 5
+    },
+    {
+     "name": "vegetable oil",
+     "grams": 20
+    }
+   ],
+   "steps": [
+    "Preheat the hob to 180°C (350°F).",
+    "Rinse the cauliflower and remove the leaves and stem. Cut into florets.",
+    "Grind the sunflower seeds in a food processor until coarsely chopped.",
+    "Mix the chopped sunflower seeds with salt and black pepper.",
+    "Place the white fish on a baking tray lined with parchment paper. Brush with vegetable oil.",
+    "Sprinkle the sunflower seed mixture evenly over the fish.",
+    "Bake in the preheated oven for 12-15 minutes or until cooked through.",
+    "Serve with cauliflower florets."
+   ],
+   "kcal_per_person": 420,
+   "seconds": 4.72
+  },
+  "21": {
+   "name": "Vegetarian Couscous with Mango Salsa",
+   "ingredients": [
+    {
+     "name": "couscous",
+     "grams": 400
+    },
+    {
+     "name": "mango",
+     "grams": 200
+    },
+    {
+     "name": "onion",
+     "grams": 110
+    },
+    {
+     "name": "garlic",
+     "grams": 40
+    },
+    {
+     "name": "water",
+     "grams": 400
+    },
+    {
+     "name": "salt",
+     "grams": 2
+    },
+    {
+     "name": "black pepper",
+     "grams": 1
+    },
+    {
+     "name": "vegetable oil",
+     "grams": 20
+    }
+   ],
+   "steps": [
+    "Heat oil in a pan over medium heat.",
+    "Add onion and garlic, cook until softened (5 minutes).",
+    "Add mango, cook for 2 minutes.",
+    "Add water, salt, and black pepper. Bring to a boil, then reduce heat and simmer for 5 minutes.",
+    "Fluff couscous with a fork and serve with mango salsa."
+   ],
+   "kcal_per_person": 420,
+   "seconds": 4.553
+  },
+  "22": {
+   "name": "Baked Chicken Thigh and Tomato",
+   "ingredients": [
+    {
+     "name": "chicken thigh",
+     "grams": 110
+    },
+    {
+     "name": "tomato",
+     "grams": 120
+    },
+    {
+     "name": "olives",
+     "grams": 125
+    },
+    {
+     "name": "black pepper",
+     "grams": 2
+    },
+    {
+     "name": "water",
+     "grams": 150
+    }
+   ],
+   "steps": [
+    "Preheat the hob to 180°C (350°F)",
+    "Mix the chicken thigh, tomato, olives, salt, and black pepper in a bowl",
+    "Place the mixture on a microwave-safe dish",
+    "Microwave for 10-12 minutes or until the chicken is cooked through",
+    "Let it stand for 2-3 minutes before serving"
+   ],
+   "kcal_per_person": 340,
+   "seconds": 3.585
+  },
+  "23": {
+   "name": "Sweet Potato and Vegetable Curry",
+   "ingredients": [
+    {
+     "name": "sweet potato",
+     "grams": 180
+    },
+    {
+     "name": "red cabbage",
+     "grams": 200
+    },
+    {
+     "name": "green pepper",
+     "grams": 150
+    },
+    {
+     "name": "onion",
+     "grams": 110
+    },
+    {
+     "name": "garlic",
+     "grams": 40
+    },
+    {
+     "name": "ground ginger",
+     "grams": 40
+    },
+    {
+     "name": "ground coriander",
+     "grams": 40
+    },
+    {
+     "name": "mustard seeds",
+     "grams": 40
+    },
+    {
+     "name": "soy sauce",
+     "grams": 200
+    },
+    {
+     "name": "vegetable stock",
+     "grams": 200
+    },
+    {
+     "name": "desiccated coconut",
+     "grams": 100
+    }
+   ],
+   "steps": [
+    "Heat oil in a pan, sauté onion and garlic until softened.",
+    "Add green pepper and cook for 2 minutes.",
+    "Add sweet potato, red cabbage, ginger, coriander, and mustard seeds. Cook for 5 minutes.",
+    "Add soy sauce and vegetable stock. Bring to a boil, then reduce heat and simmer for 15 minutes.",
+    "Stir in desiccated coconut and serve hot."
+   ],
+   "kcal_per_person": 420,
+   "seconds": 5.557
+  },
+  "24": {
+   "name": "Smoked Tofu and Sweet Potato Stew",
+   "ingredients": [
+    {
+     "name": "sweet potato",
+     "grams": 180
+    },
+    {
+     "name": "smoked tofu",
+     "grams": 200
+    },
+    {
+     "name": "onion",
+     "grams": 110
+    },
+    {
+     "name": "garlic",
+     "grams": 40
+    },
+    {
+     "name": "water",
+     "grams": 1200
+    },
+    {
+     "name": "vegetable oil",
+     "grams": 20
+    },
+    {
+     "name": "salt",
+     "grams": 10
+    },
+    {
+     "name": "black pepper",
+     "grams": 5
+    }
+   ],
+   "steps": [
+    "Heat oil in a large pot over medium heat.",
+    "Add onion and garlic, cook until softened (5 minutes).",
+    "Add sweet potato, cook for 5 minutes.",
+    "Add smoked tofu, water, salt, and pepper. Bring to a boil, then reduce heat and simmer for 20 minutes.",
+    "Serve hot."
+   ],
+   "kcal_per_person": 440,
+   "seconds": 4.112
+  },
+  "25": {
+   "name": "Smoked Tofu and Mushroom Stir Fry",
+   "ingredients": [
+    {
+     "name": "smoked tofu",
+     "grams": 100
+    },
+    {
+     "name": "mushroom",
+     "grams": 54
+    },
+    {
+     "name": "basmati rice",
+     "grams": 150
+    },
+    {
+     "name": "water",
+     "grams": 200
+    },
+    {
+     "name": "vegetable oil",
+     "grams": 20
+    },
+    {
+     "name": "dried oregano",
+     "grams": 10
+    },
+    {
+     "name": "ground coriander",
+     "grams": 10
+    },
+    {
+     "name": "smoked paprika",
+     "grams": 10
+    }
+   ],
+   "steps": [
+    "Heat oil in a pan on the hob.",
+    "Add dried oregano, ground coriander, and smoked paprika. Cook for 1 minute.",
+    "Add mushroom and cook until tender.",
+    "Add smoked tofu and stir fry for 2-3 minutes.",
+    "Add water and bring to a boil. Reduce heat and simmer for 5 minutes.",
+    "Serve over basmati rice."
+   ],
+   "kcal_per_person": 420,
+   "seconds": 4.793
+  },
+  "26": {
+   "name": "Roasted Beetroot and Cauliflower with Peanuts and Brown Rice",
+   "ingredients": [
+    {
+     "name": "beetroot",
+     "grams": 120
+    },
+    {
+     "name": "cauliflower",
+     "grams": 600
+    },
+    {
+     "name": "peanuts",
+     "grams": 400
+    },
+    {
+     "name": "brown rice",
+     "grams": 400
+    },
+    {
+     "name": "olive oil",
+     "grams": 100
+    },
+    {
+     "name": "black pepper",
+     "grams": 20
+    }
+   ],
+   "steps": [
+    "Preheat oven to 200°C (400°F).",
+    "Peel and chop the beetroot into 1-inch cubes. Toss with olive oil, salt, and black pepper.",
+    "Spread the beetroot on a baking sheet and roast for 20 minutes.",
+    "Chop the cauliflower into 1-inch florets. Toss with olive oil, salt, and black pepper.",
+    "Spread the cauliflower on a separate baking sheet and roast for 15 minutes.",
+    "In a pan, toast the peanuts over medium heat for 2-3 minutes.",
+    "Fluff the cooked brown rice with a fork and serve with roasted beetroot and cauliflower, topped with toasted peanuts."
+   ],
+   "kcal_per_person": 420,
+   "seconds": 4.959
+  },
+  "27": {
+   "name": "Baked Broccoli and Feta",
+   "ingredients": [
+    {
+     "name": "broccoli",
+     "grams": 300
+    },
+    {
+     "name": "feta",
+     "grams": 200
+    },
+    {
+     "name": "butter",
+     "grams": 125
+    },
+    {
+     "name": "salt",
+     "grams": 5
+    },
+    {
+     "name": "black pepper",
+     "grams": 2
+    }
+   ],
+   "steps": [
+    "Preheat the hob to 180°C (350°F)",
+    "Peel the broccoli and cut it into florets",
+    "In a bowl, mix the broccoli, feta, butter, salt, and black pepper",
+    "Transfer the mixture to a baking dish",
+    "Bake for 15-20 minutes or until the broccoli is tender"
+   ],
+   "kcal_per_person": 220,
+   "seconds": 3.28
+  },
+  "28": {
+   "name": "Roasted Butternut Squash and Broccoli Bowl",
+   "ingredients": [
+    {
+     "name": "butternut squash",
+     "grams": 900
+    },
+    {
+     "name": "broccoli",
+     "grams": 300
+    },
+    {
+     "name": "olive oil",
+     "grams": 100
+    },
+    {
+     "name": "salt",
+     "grams": 10
+    },
+    {
+     "name": "black pepper",
+     "grams": 5
+    }
+   ],
+   "steps": [
+    "Preheat the hob to 180°C.",
+    "Peel the butternut squash and chop into 1 cm cubes.",
+    "Place the squash in a microwave-safe dish, drizzle with olive oil, and sprinkle with salt and black pepper.",
+    "Microwave on high for 3 minutes, then stir and microwave for an additional 2 minutes.",
+    "Add the broccoli to the dish and stir to combine.",
+    "Microwave on high for 2 minutes, then stir and microwave for an additional 1 minute.",
+    "Serve hot."
+   ],
+   "kcal_per_person": 420,
+   "seconds": 4.161
+  },
+  "29": {
+   "error": "Unusable: the model did not return usable JSON.",
+   "seconds": 17.689
+  }
+ },
+ "inside": {
+  "0": {
+   "name": "",
+   "title": "Hearty Pork and Aubergine Curry",
+   "ingredients": [
+    {
+     "name": "garlic",
+     "grams": 40.0
+    },
+    {
+     "name": "pork loin",
+     "grams": 150.0
+    },
+    {
+     "name": "aubergine",
+     "grams": 280.0
+    },
+    {
+     "name": "green chilli",
+     "grams": 250.0
+    },
+    {
+     "name": "onion",
+     "grams": 110.0
+    },
+    {
+     "name": "shallot",
+     "grams": 75.0
+    },
+    {
+     "name": "curry leaves",
+     "grams": 250.0
+    },
+    {
+     "name": "coconut milk",
+     "grams": 400.0
+    },
+    {
+     "name": "olive oil",
+     "grams": 60.0
+    },
+    {
+     "name": "chilli flakes",
+     "grams": 10.0
+    },
+    {
+     "name": "garam masala",
+     "grams": 10.0
+    },
+    {
+     "name": "salt",
+     "grams": 8.0
+    },
+    {
+     "name": "black pepper",
+     "grams": 10.0
+    },
+    {
+     "name": "basmati rice",
+     "grams": 200.0
+    },
+    {
+     "name": "honey",
+     "grams": 50.0
+    }
+   ],
+   "steps": [
+    "Heat olive oil in a large pan over medium heat (5 min).",
+    "Add garlic, onion, and shallot to the pan. Cook until the vegetables are softened (5 min).",
+    "Add pork loin to the pan and cook until browned on all sides (5 min).",
+    "Add curry leaves, green chilli, chilli flakes, garam masala, salt, and black pepper to the pan. Stir to combine (2 min).",
+    "Add coconut milk to the pan. Stir to combine and bring the mixture to a simmer (10 min).",
+    "Add aubergine to the pan. Simmer the curry for an additional 10-15 min or until the aubergine is tender. Serve over basmati rice."
+   ],
+   "kcal_per_person": 550.0,
+   "seconds": 24.752
+  },
+  "1": {
+   "name": "",
+   "title": "Cucumber and Ginger Soup with Flatbread",
+   "ingredients": [
+    {
+     "name": "cucumber",
+     "grams": 300.0
+    },
+    {
+     "name": "ginger",
+     "grams": 45.0
+    },
+    {
+     "name": "salt",
+     "grams": 8.0
+    },
+    {
+     "name": "black pepper",
+     "grams": 2.0
+    },
+    {
+     "name": "water",
+     "grams": 500.0
+    },
+    {
+     "name": "naan",
+     "grams": 270.0
+    },
+    {
+     "name": "vegetable oil",
+     "grams": 50.0
+    },
+    {
+     "name": "onion",
+     "grams": 110.0
+    },
+    {
+     "name": "garlic",
+     "grams": 40.0
+    },
+    {
+     "name": "basmati rice",
+     "grams": 200.0
+    }
+   ],
+   "steps": [
+    "Chop 45g of ginger and 110g of onion, and 40g of garlic.",
+    "Heat 50g of vegetable oil on the hob, then sautée the chopped onion, ginger, and garlic for 5 minutes.",
+    "Add 300g of cucumber, 10g of salt, and 2g of black pepper, and cook for 5 minutes.",
+    "Add 500g of water, and bring the mixture to a boil, then reduce heat and simmer for 15 minutes.",
+    "Meanwhile, warm the naan on the hob for 5 minutes on each side.",
+    "Serve the soup with a slice of warm naan on the side."
+   ],
+   "kcal_per_person": 450.0,
+   "seconds": 25.994
+  },
+  "2": {
+   "name": "",
+   "title": "Sunflower Seed and Olive Pilaf with Mint Chutney",
+   "ingredients": [
+    {
+     "name": "sunflower seeds",
+     "grams": 200.0
+    },
+    {
+     "name": "olives",
+     "grams": 150.0
+    },
+    {
+     "name": "basmati rice",
+     "grams": 200.0
+    },
+    {
+     "name": "vegetable oil",
+     "grams": 20.0
+    },
+    {
+     "name": "salt",
+     "grams": 8.0
+    },
+    {
+     "name": "black pepper",
+     "grams": 5.0
+    },
+    {
+     "name": "smoked paprika",
+     "grams": 2.0
+    },
+    {
+     "name": "mint",
+     "grams": 30.0
+    },
+    {
+     "name": "lemon",
+     "grams": 90.0
+    },
+    {
+     "name": "cherry tomato",
+     "grams": 45.0
+    }
+   ],
+   "steps": [
+    "Heat vegetable oil in a large pan over medium heat (5 min).",
+    "Add basmati rice and stir-fry until lightly toasted (5 min).",
+    "Add sunflower seeds, olives, smoked paprika, salt, and black pepper. Stir-fry for 2 min.",
+    "Add cherry tomato and lemon. Stir-fry for 2 min.",
+    "Fluff with a fork and serve with mint chutney.",
+    "Mix mint, lemon, and a little water to make chutney."
+   ],
+   "kcal_per_person": 450.0,
+   "seconds": 33.708
+  },
+  "3": {
+   "name": "",
+   "title": "Spicy Coconut Bok Choy Stir Fry",
+   "ingredients": [
+    {
+     "name": "avocado",
+     "grams": 150.0
+    },
+    {
+     "name": "bok choy",
+     "grams": 150.0
+    },
+    {
+     "name": "basil",
+     "grams": 30.0
+    },
+    {
+     "name": "cumin",
+     "grams": 10.0
+    },
+    {
+     "name": "turmeric",
+     "grams": 10.0
+    },
+    {
+     "name": "soy sauce",
+     "grams": 60.0
+    },
+    {
+     "name": "basmati rice",
+     "grams": 400.0
+    },
+    {
+     "name": "black pepper",
+     "grams": 5.0
+    },
+    {
+     "name": "vegetable oil",
+     "grams": 50.0
+    }
+   ],
+   "steps": [
+    "Heat 25g of vegetable oil in a large hob pan over medium heat.",
+    "Add the cumin and turmeric, and stir for 1 minute.",
+    "Add the chopped bok choy and stir-fry for 5 minutes.",
+    "Add the soy sauce, salt, and black pepper, and stir-fry for an additional 2 minutes.",
+    "Add the sliced avocado and stir-fry for a final 2 minutes.",
+    "Serve hot with steamed basmati rice."
+   ],
+   "kcal_per_person": 540.0,
+   "seconds": 6.028
+  },
+  "4": {
+   "name": "",
+   "title": "Vegan Okra Stir Fry",
+   "ingredients": [
+    {
+     "name": "okra",
+     "grams": 250.0
+    },
+    {
+     "name": "olive oil",
+     "grams": 60.0
+    },
+    {
+     "name": "garlic",
+     "grams": 20.0
+    },
+    {
+     "name": "green pepper",
+     "grams": 150.0
+    },
+    {
+     "name": "black pepper",
+     "grams": 6.0
+    },
+    {
+     "name": "soy sauce",
+     "grams": 60.0
+    },
+    {
+     "name": "basil",
+     "grams": 30.0
+    },
+    {
+     "name": "basmati rice",
+     "grams": 200.0
+    },
+    {
+     "name": "water",
+     "grams": 200.0
+    }
+   ],
+   "steps": [
+    "Heat olive oil on hob. (5 min)",
+    "Add garlic and green pepper. Stir-fry until tender. (5 min)",
+    "Add okra and stir-fry until tender. (5 min)",
+    "Add soy sauce and stir-fry for 1 min.",
+    "Season with black pepper and basil. Serve with basmati rice."
+   ],
+   "kcal_per_person": 540.0,
+   "seconds": 4.906
+  },
+  "5": {
+   "error": "Unusable: a step uses basmati rice, which is not in its ingredient list.",
+   "seconds": 15.748
+  },
+  "6": {
+   "name": "",
+   "title": "Kidney Bean and Courgette Curry",
+   "ingredients": [
+    {
+     "name": "kidney beans",
+     "grams": 240.0
+    },
+    {
+     "name": "courgette",
+     "grams": 200.0
+    },
+    {
+     "name": "canned tomatoes",
+     "grams": 400.0
+    },
+    {
+     "name": "olive oil",
+     "grams": 60.0
+    },
+    {
+     "name": "cumin",
+     "grams": 10.0
+    },
+    {
+     "name": "smoked paprika",
+     "grams": 10.0
+    },
+    {
+     "name": "cinnamon",
+     "grams": 10.0
+    },
+    {
+     "name": "salt",
+     "grams": 3.0
+    },
+    {
+     "name": "black pepper",
+     "grams": 1.0
+    },
+    {
+     "name": "basmati rice",
+     "grams": 400.0
+    }
+   ],
+   "steps": [
+    "Heat olive oil in a large pot on the hob (5 min).",
+    "Add cumin, smoked paprika, and cinnamon, and stir for 1 min.",
+    "Add kidney beans, courgette, and canned tomatoes, and stir (5 min).",
+    "Add salt and black pepper, and stir (1 min).",
+    "Serve with basmati rice and water to taste."
+   ],
+   "kcal_per_person": 500.0,
+   "seconds": 5.167
+  },
+  "7": {
+   "name": "",
+   "title": "Vegetable and Rice Bowl",
+   "ingredients": [
+    {
+     "name": "mango",
+     "grams": 200.0
+    },
+    {
+     "name": "sweetcorn",
+     "grams": 270.0
+    },
+    {
+     "name": "kale",
+     "grams": 250.0
+    },
+    {
+     "name": "brown rice",
+     "grams": 400.0
+    },
+    {
+     "name": "olive oil",
+     "grams": 60.0
+    },
+    {
+     "name": "salt",
+     "grams": 8.0
+    },
+    {
+     "name": "black pepper",
+     "grams": 10.0
+    },
+    {
+     "name": "cumin",
+     "grams": 10.0
+    },
+    {
+     "name": "ground ginger",
+     "grams": 10.0
+    },
+    {
+     "name": "cinnamon",
+     "grams": 10.0
+    },
+    {
+     "name": "raisins",
+     "grams": 200.0
+    }
+   ],
+   "steps": [
+    "Heat olive oil in a microwave-safe bowl (2 min).",
+    "Add brown rice to the bowl and stir (2 min).",
+    "Add cumin, ground ginger, cinnamon, salt, and black pepper to the bowl and stir (1 min).",
+    "Add chopped kale to the bowl and stir (3 min).",
+    "Add diced mango and sweetcorn to the bowl and stir (2 min)."
+   ],
+   "kcal_per_person": 440.0,
+   "seconds": 13.664
+  },
+  "8": {
+   "name": "",
+   "title": "Comforting Tofu and Potato Stew",
+   "ingredients": [
+    {
+     "name": "potato",
+     "grams": 170.0
+    },
+    {
+     "name": "onion",
+     "grams": 110.0
+    },
+    {
+     "name": "firm tofu",
+     "grams": 280.0
+    },
+    {
+     "name": "courgette",
+     "grams": 200.0
+    },
+    {
+     "name": "smoked tofu",
+     "grams": 200.0
+    },
+    {
+     "name": "milk",
+     "grams": 250.0
+    },
+    {
+     "name": "basmati rice",
+     "grams": 400.0
+    },
+    {
+     "name": "desiccated coconut",
+     "grams": 400.0
+    },
+    {
+     "name": "dried thyme",
+     "grams": 10.0
+    },
+    {
+     "name": "smoked paprika",
+     "grams": 10.0
+    },
+    {
+     "name": "chilli flakes",
+     "grams": 10.0
+    },
+    {
+     "name": "vegetable stock",
+     "grams": 400.0
+    }
+   ],
+   "steps": [
+    "Heat 20g of vegetable oil in a large pot on the hob over medium heat (5 min).",
+    "Add 170g of chopped onion and cook until softened (5 min).",
+    "Add 200g of sliced courgette and cook for another 5 min.",
+    "Add 400g of vegetable stock, 250g of milk, 40g of smoked paprika, 40g of chilli flakes, and 40g of dried thyme. Stir well (5 min).",
+    "Add 280g of firm tofu and 170g of chopped potato. Bring to a boil, then reduce heat and simmer for 15 min."
+   ],
+   "kcal_per_person": 800.0,
+   "seconds": 16.742
+  },
+  "9": {
+   "name": "",
+   "title": "Hearty Lentil and Vegetable Stew",
+   "ingredients": [
+    {
+     "name": "brown lentils",
+     "grams": 400.0
+    },
+    {
+     "name": "green beans",
+     "grams": 250.0
+    },
+    {
+     "name": "celery",
+     "grams": 120.0
+    },
+    {
+     "name": "potato",
+     "grams": 170.0
+    },
+    {
+     "name": "garlic",
+     "grams": 40.0
+    },
+    {
+     "name": "onion",
+     "grams": 110.0
+    },
+    {
+     "name": "green chilli",
+     "grams": 250.0
+    },
+    {
+     "name": "basil",
+     "grams": 30.0
+    },
+    {
+     "name": "dried thyme",
+     "grams": 10.0
+    },
+    {
+     "name": "cinnamon",
+     "grams": 10.0
+    },
+    {
+     "name": "garlic powder",
+     "grams": 10.0
+    },
+    {
+     "name": "olive oil",
+     "grams": 60.0
+    },
+    {
+     "name": "salt",
+     "grams": 8.0
+    },
+    {
+     "name": "black pepper",
+     "grams": 10.0
+    },
+    {
+     "name": "water",
+     "grams": 500.0
+    }
+   ],
+   "steps": [
+    "Boil the brown lentils in water for 10 min, then drain the water.",
+    "Chop the onion, celery, and potato into small pieces.",
+    "Heat olive oil on the hob and sauté the onion, celery, and potato until they are tender.",
+    "Add the green beans, green chilli, garlic, basil, dried thyme, cinnamon, garlic powder, salt, and black pepper to the pan.",
+    "Pour the cooked brown lentils into the pan and stir well.",
+    "Reduce heat to low and let the stew simmer in the oven for 15 min."
+   ],
+   "kcal_per_person": 550.0,
+   "seconds": 7.424
+  },
+  "10": {
+   "name": "",
+   "title": "Squash and Broccoli Soba Bowl",
+   "ingredients": [
+    {
+     "name": "butternut squash",
+     "grams": 700.0
+    },
+    {
+     "name": "broccoli",
+     "grams": 300.0
+    },
+    {
+     "name": "soba noodles",
+     "grams": 400.0
+    },
+    {
+     "name": "cashews",
+     "grams": 200.0
+    },
+    {
+     "name": "berries",
+     "grams": 125.0
+    },
+    {
+     "name": "black pepper",
+     "grams": 2.0
+    },
+    {
+     "name": "cinnamon",
+     "grams": 0.5
+    },
+    {
+     "name": "olive oil",
+     "grams": 60.0
+    },
+    {
+     "name": "water",
+     "grams": 250.0
+    }
+   ],
+   "steps": [
+    "Heat the olive oil in a large hob pan (5 min).",
+    "Add the broccoli and cook until tender (10 min).",
+    "Add the butternut squash and cook for another 10 min.",
+    "Microwave the cashews for 10 seconds.",
+    "Mix all ingredients together and add berries, black pepper and cinnamon.",
+    "Serve hot over soba noodles."
+   ],
+   "kcal_per_person": 550.0,
+   "seconds": 5.266
+  },
+  "11": {
+   "name": "",
+   "title": "Vegan Dinner",
+   "ingredients": [
+    {
+     "name": "onion",
+     "grams": 110.0
+    },
+    {
+     "name": "olives",
+     "grams": 250.0
+    },
+    {
+     "name": "garlic",
+     "grams": 40.0
+    },
+    {
+     "name": "fresh coriander",
+     "grams": 30.0
+    },
+    {
+     "name": "lime",
+     "grams": 90.0
+    },
+    {
+     "name": "apple",
+     "grams": 170.0
+    },
+    {
+     "name": "basmati rice",
+     "grams": 400.0
+    },
+    {
+     "name": "couscous",
+     "grams": 400.0
+    },
+    {
+     "name": "brown rice",
+     "grams": 400.0
+    },
+    {
+     "name": "almonds",
+     "grams": 400.0
+    },
+    {
+     "name": "rice noodles",
+     "grams": 400.0
+    },
+    {
+     "name": "pumpkin seeds",
+     "grams": 400.0
+    },
+    {
+     "name": "mustard seeds",
+     "grams": 10.0
+    },
+    {
+     "name": "dried oregano",
+     "grams": 10.0
+    },
+    {
+     "name": "vegetable stock",
+     "grams": 400.0
+    }
+   ],
+   "steps": [
+    "Heat vegetable oil in a large pot on the hob (5 min).",
+    "Add mustard seeds and fresh coriander. Cook until fragrant (1 min).",
+    "Add garlic, lime, and vegetable stock. Bring to a boil (2 min).",
+    "Add brown rice, olives, and pumpkin seeds. Simmer until basmati rice is cooked (15 min).",
+    "Serve hot with a sprinkle of black pepper and a squeeze of lime."
+   ],
+   "kcal_per_person": 600.0,
+   "seconds": 17.356
+  },
+  "12": {
+   "error": "Unusable: a step uses nutritional yeast, which is not in its ingredient list.",
+   "seconds": 13.945
+  },
+  "13": {
+   "name": "",
+   "title": "Vegetarian Dinner",
+   "ingredients": [
+    {
+     "name": "basmati rice",
+     "grams": 400.0
+    },
+    {
+     "name": "quinoa",
+     "grams": 400.0
+    },
+    {
+     "name": "cucumber",
+     "grams": 300.0
+    },
+    {
+     "name": "green beans",
+     "grams": 250.0
+    },
+    {
+     "name": "onion",
+     "grams": 110.0
+    },
+    {
+     "name": "cumin",
+     "grams": 10.0
+    },
+    {
+     "name": "smoked paprika",
+     "grams": 10.0
+    },
+    {
+     "name": "vegetable oil",
+     "grams": 50.0
+    },
+    {
+     "name": "salt",
+     "grams": 8.0
+    },
+    {
+     "name": "black pepper",
+     "grams": 5.0
+    }
+   ],
+   "steps": [
+    "Heat the vegetable oil in a large pan on the hob (5 min).",
+    "Add the onion and cook until softened (5 min).",
+    "Add the cumin and smoked paprika, and cook for 1 min.",
+    "Add the green beans and cook until tender (10 min).",
+    "Fluff the quinoa and basmati rice together, add to the pan with the beans and stir to combine."
+   ],
+   "kcal_per_person": 550.0,
+   "seconds": 15.302
+  },
+  "14": {
+   "error": "Unusable: a step uses mince, which is not in its ingredient list.",
+   "seconds": 11.904
+  },
+  "15": {
+   "name": "",
+   "title": "Baked Salmon and Vegetable Medley",
+   "ingredients": [
+    {
+     "name": "salmon",
+     "grams": 130.0
+    },
+    {
+     "name": "onion",
+     "grams": 110.0
+    },
+    {
+     "name": "canned tomatoes",
+     "grams": 400.0
+    },
+    {
+     "name": "black beans",
+     "grams": 240.0
+    },
+    {
+     "name": "celery",
+     "grams": 120.0
+    },
+    {
+     "name": "mushroom",
+     "grams": 54.0
+    },
+    {
+     "name": "dried thyme",
+     "grams": 10.0
+    },
+    {
+     "name": "smoked paprika",
+     "grams": 10.0
+    },
+    {
+     "name": "cinnamon",
+     "grams": 10.0
+    },
+    {
+     "name": "honey",
+     "grams": 60.0
+    },
+    {
+     "name": "vegetable stock",
+     "grams": 400.0
+    },
+    {
+     "name": "basmati rice",
+     "grams": 400.0
+    },
+    {
+     "name": "avocado",
+     "grams": 150.0
+    }
+   ],
+   "steps": [
+    "Heat the hob to 180°C. Chop the onion into small pieces.",
+    "Heat the hob to 180°C. Chop the celery and mushroom into small pieces. Add to the pan with the onion. Cook for 5 min.",
+    "Add the canned tomatoes, black beans, dried thyme, smoked paprika, and cinnamon to the pan. Stir to combine. Cook for 5 min.",
+    "Add the salmon to the pan. Pour in the vegetable stock and honey. Stir to combine. Bring to a simmer.",
+    "Transfer the pan to the oven and bake at 180°C for 15 min. Serve with basmati rice and sliced avocado."
+   ],
+   "kcal_per_person": 420.0,
+   "seconds": 7.079
+  },
+  "16": {
+   "name": "",
+   "title": "Vegan Sweetcorn and White Bean Stew",
+   "ingredients": [
+    {
+     "name": "white beans",
+     "grams": 240.0
+    },
+    {
+     "name": "sweetcorn",
+     "grams": 270.0
+    },
+    {
+     "name": "onion",
+     "grams": 110.0
+    },
+    {
+     "name": "garlic",
+     "grams": 40.0
+    },
+    {
+     "name": "vegetable oil",
+     "grams": 50.0
+    },
+    {
+     "name": "water",
+     "grams": 200.0
+    },
+    {
+     "name": "black pepper",
+     "grams": 1.0
+    },
+    {
+     "name": "turmeric",
+     "grams": 1.0
+    },
+    {
+     "name": "salt",
+     "grams": 1.0
+    },
+    {
+     "name": "spring onion",
+     "grams": 30.0
+    }
+   ],
+   "steps": [
+    "In a large microwave-safe bowl, combine the white beans, sweetcorn, onion, garlic, vegetable oil, water, black pepper, turmeric, and salt. Microwave on high for 10 min.",
+    "Stir the stew, then cover the bowl with a microwave-safe lid. Microwave for an additional 5 min.",
+    "Remove the bowl from the microwave and stir in the spring onion. Let it stand for 2 min.",
+    "Serve the stew hot.",
+    "Garnish with additional spring onion if desired."
+   ],
+   "kcal_per_person": 450.0,
+   "seconds": 5.849
+  },
+  "17": {
+   "error": "Unusable: it needs a tool that is not in this kitchen: hob.",
+   "seconds": 12.739
+  },
+  "18": {
+   "name": "",
+   "title": "Savory Chard and Rice Bowl",
+   "ingredients": [
+    {
+     "name": "chard",
+     "grams": 250.0
+    },
+    {
+     "name": "basil",
+     "grams": 30.0
+    },
+    {
+     "name": "cumin",
+     "grams": 10.0
+    },
+    {
+     "name": "salt",
+     "grams": 1.0
+    },
+    {
+     "name": "black pepper",
+     "grams": 1.0
+    },
+    {
+     "name": "basmati rice",
+     "grams": 400.0
+    },
+    {
+     "name": "vegetable oil",
+     "grams": 20.0
+    },
+    {
+     "name": "vegetable stock",
+     "grams": 200.0
+    },
+    {
+     "name": "smoked paprika",
+     "grams": 10.0
+    }
+   ],
+   "steps": [
+    "Heat vegetable oil in a large pan over medium heat. (5 min)",
+    "Add mustard, cumin, salt, and black pepper. Stir well. (5 min)",
+    "Add chard, stir well, and cook until wilted. (10 min)",
+    "Add vegetable stock, smoked paprika, and stir-fry for 2 min.",
+    "Serve over basmati rice, garnished with basil."
+   ],
+   "kcal_per_person": 550.0,
+   "seconds": 5.052
+  },
+  "19": {
+   "name": "",
+   "title": "Quick Vegetarian Dinner",
+   "ingredients": [
+    {
+     "name": "wholewheat flour",
+     "grams": 400.0
+    },
+    {
+     "name": "flattened rice",
+     "grams": 400.0
+    },
+    {
+     "name": "basmati rice",
+     "grams": 400.0
+    },
+    {
+     "name": "kidney beans",
+     "grams": 240.0
+    },
+    {
+     "name": "egg",
+     "grams": 300.0
+    },
+    {
+     "name": "green beans",
+     "grams": 250.0
+    },
+    {
+     "name": "okra",
+     "grams": 250.0
+    },
+    {
+     "name": "vegetable oil",
+     "grams": 20.0
+    },
+    {
+     "name": "fresh coriander",
+     "grams": 30.0
+    },
+    {
+     "name": "ground coriander",
+     "grams": 10.0
+    },
+    {
+     "name": "dried thyme",
+     "grams": 10.0
+    },
+    {
+     "name": "dried oregano",
+     "grams": 10.0
+    },
+    {
+     "name": "vegetable stock",
+     "grams": 400.0
+    },
+    {
+     "name": "salt",
+     "grams": 8.0
+    },
+    {
+     "name": "black pepper",
+     "grams": 10.0
+    }
+   ],
+   "steps": [
+    "Boil 400g of basmati rice in 400g of vegetable stock for 15 min.",
+    "While the basmati rice is cooking, boil 240g of kidney beans and 250g of okra in 400g of vegetable stock for 10 min.",
+    "In a separate pan, heat 20g of vegetable oil over medium heat and sauté 30g of fresh coriander and 40g of ground coriander for 2 min.",
+    "Add 250g of green beans to the pan and stir-fry with the fresh coriander mixture for 5 min.",
+    "Crack 300g of egg into the pan and stir-fry until cooked through, then season with salt and black pepper to taste."
+   ],
+   "kcal_per_person": 550.0,
+   "seconds": 17.596
+  },
+  "20": {
+   "name": "",
+   "title": "Fish and Rice Bowl",
+   "ingredients": [
+    {
+     "name": "garlic",
+     "grams": 40.0
+    },
+    {
+     "name": "onion",
+     "grams": 110.0
+    },
+    {
+     "name": "sunflower seeds",
+     "grams": 200.0
+    },
+    {
+     "name": "ground coriander",
+     "grams": 10.0
+    },
+    {
+     "name": "cardamom",
+     "grams": 10.0
+    },
+    {
+     "name": "soy sauce",
+     "grams": 60.0
+    },
+    {
+     "name": "salt",
+     "grams": 8.0
+    },
+    {
+     "name": "black pepper",
+     "grams": 10.0
+    },
+    {
+     "name": "white fish",
+     "grams": 130.0
+    },
+    {
+     "name": "basmati rice",
+     "grams": 200.0
+    },
+    {
+     "name": "lime",
+     "grams": 90.0
+    },
+    {
+     "name": "yogurt",
+     "grams": 250.0
+    }
+   ],
+   "steps": [
+    "Chop the garlic and onion into small pieces and heat in a pan with vegetable oil over medium heat (5 min).",
+    "Add the sunflower seeds and cook until fragrant (2 min).",
+    "Add the ground coriander and cardamom and cook for another minute.",
+    "Add the soy sauce, salt, and black pepper and stir to combine.",
+    "Add the chopped white fish and cook until it is cooked through (10 min).",
+    "Fluff the basmati rice with a fork and microwave for 2-3 minutes.",
+    "Serve the white fish on top of the basmati rice and squeeze a sliver of lime over the top.",
+    "Serve with a dollop of yogurt on the side."
+   ],
+   "kcal_per_person": 550.0,
+   "seconds": 6.686
+  },
+  "21": {
+   "name": "",
+   "title": "Mango and Olive Couscous",
+   "ingredients": [
+    {
+     "name": "basmati rice",
+     "grams": 400.0
+    },
+    {
+     "name": "couscous",
+     "grams": 400.0
+    },
+    {
+     "name": "olives",
+     "grams": 250.0
+    },
+    {
+     "name": "onion",
+     "grams": 110.0
+    },
+    {
+     "name": "garlic",
+     "grams": 40.0
+    },
+    {
+     "name": "cardamom",
+     "grams": 10.0
+    },
+    {
+     "name": "salt",
+     "grams": 1.0
+    },
+    {
+     "name": "black pepper",
+     "grams": 1.0
+    },
+    {
+     "name": "vegetable stock",
+     "grams": 200.0
+    },
+    {
+     "name": "vegetable oil",
+     "grams": 50.0
+    }
+   ],
+   "steps": [
+    "Cook basmati rice and couscous according to package instructions (5 min).",
+    "Heat vegetable oil in a large pan over medium heat (2 min).",
+    "Add onion and garlic and sauté until softened (3 min).",
+    "Add olives, cardamom, salt, and black pepper and stir well (2 min).",
+    "Combine cooked couscous with pan mixture and stir in vegetable stock (2 min)"
+   ],
+   "kcal_per_person": 600.0,
+   "seconds": 5.367
+  },
+  "22": {
+   "name": "",
+   "title": "Avocado and Olive Rice Bowl with Fried Shallot",
+   "ingredients": [
+    {
+     "name": "cooked rice",
+     "grams": 250.0
+    },
+    {
+     "name": "olives",
+     "grams": 250.0
+    },
+    {
+     "name": "shallot",
+     "grams": 75.0
+    },
+    {
+     "name": "vegetable oil",
+     "grams": 20.0
+    },
+    {
+     "name": "garlic",
+     "grams": 40.0
+    },
+    {
+     "name": "cumin",
+     "grams": 10.0
+    },
+    {
+     "name": "ground coriander",
+     "grams": 10.0
+    },
+    {
+     "name": "ground ginger",
+     "grams": 10.0
+    },
+    {
+     "name": "salt",
+     "grams": 8.0
+    },
+    {
+     "name": "black pepper",
+     "grams": 5.0
+    },
+    {
+     "name": "avocado",
+     "grams": 150.0
+    },
+    {
+     "name": "tomato",
+     "grams": 120.0
+    }
+   ],
+   "steps": [
+    "Heat 2 tablespoons of vegetable oil in a pan on the hob. (5 min)",
+    "Add the minced garlic, ground coriander, and ground ginger to the pan and sauté for 1 minute. (1 min)",
+    "Add the chopped shallot to the pan and sauté until it is lightly browned. (3 min)",
+    "Add the chopped tomato and olives to the pan and stir-fry for 2 minutes. (2 min)",
+    "Add the cooked rice to the pan and stir-fry for 2 minutes. (2 min)",
+    "Divide the rice mixture between two bowls and top with sliced avocado.",
+    "Serve immediately."
+   ],
+   "kcal_per_person": 550.0,
+   "seconds": 6.867
+  },
+  "23": {
+   "name": "",
+   "title": "Sweet Potato and Coconut Curry",
+   "ingredients": [
+    {
+     "name": "sweet potato",
+     "grams": 180.0
+    },
+    {
+     "name": "coconut milk",
+     "grams": 400.0
+    },
+    {
+     "name": "green pepper",
+     "grams": 150.0
+    },
+    {
+     "name": "onion",
+     "grams": 110.0
+    },
+    {
+     "name": "ground coriander",
+     "grams": 10.0
+    },
+    {
+     "name": "mustard seeds",
+     "grams": 10.0
+    },
+    {
+     "name": "ground ginger",
+     "grams": 10.0
+    },
+    {
+     "name": "soy sauce",
+     "grams": 60.0
+    },
+    {
+     "name": "basmati rice",
+     "grams": 400.0
+    }
+   ],
+   "steps": [
+    "Chop onion, green pepper, and sweet potato into bite-sized pieces.",
+    "In a large pan, heat vegetable oil over medium heat and sauté the onion until softened (5 min).",
+    "Add chopped green pepper and cook for an additional 2 min.",
+    "Stir in ground ginger, ground coriander, and mustard seeds, and cook for 1 min.",
+    "Pour in coconut milk, soy sauce, salt, and black pepper, and bring to a simmer. Add chopped sweet potato and cook until tender (15 min).",
+    "Serve over basmati rice."
+   ],
+   "kcal_per_person": 530.0,
+   "seconds": 6.889
+  },
+  "24": {
+   "name": "",
+   "title": "Vegan Chickpea and Sweet Potato Dinner",
+   "ingredients": [
+    {
+     "name": "chickpeas",
+     "grams": 240.0
+    },
+    {
+     "name": "sweet potato",
+     "grams": 180.0
+    },
+    {
+     "name": "onion",
+     "grams": 110.0
+    },
+    {
+     "name": "garlic",
+     "grams": 40.0
+    },
+    {
+     "name": "salt",
+     "grams": 8.0
+    },
+    {
+     "name": "black pepper",
+     "grams": 10.0
+    },
+    {
+     "name": "dried thyme",
+     "grams": 10.0
+    },
+    {
+     "name": "cornflour",
+     "grams": 20.0
+    },
+    {
+     "name": "water",
+     "grams": 400.0
+    },
+    {
+     "name": "vegetable oil",
+     "grams": 40.0
+    }
+   ],
+   "steps": [
+    "Boil 400 grams of water in the kettle.",
+    "Add 20 grams of salt and 10 grams of black pepper to the boiling water.",
+    "Peel and chop the 180 grams of sweet potato into small pieces and add to the boiling water.",
+    "Boil for 15 minutes, then drain the water.",
+    "Chop the 110 grams of onion and the 40 grams of garlic, and sautée in 40 grams of vegetable oil on the hob for 5 minutes.",
+    "Add the 240 grams of chickpeas to the pan and stir in 10 grams of dried thyme, 10 grams of coriander_seed, and 10 grams of paprika.",
+    "Mix in 20 grams of cornflour to thicken the sauce.",
+    "Serve the soup hot over 400 grams of cooked basmati_rice."
+   ],
+   "kcal_per_person": 550.0,
+   "seconds": 6.838
+  },
+  "25": {
+   "name": "",
+   "title": "Smoked Tofu and Rice Bowl",
+   "ingredients": [
+    {
+     "name": "smoked tofu",
+     "grams": 200.0
+    },
+    {
+     "name": "cooked rice",
+     "grams": 250.0
+    },
+    {
+     "name": "soy sauce",
+     "grams": 60.0
+    },
+    {
+     "name": "salt",
+     "grams": 8.0
+    },
+    {
+     "name": "black pepper",
+     "grams": 10.0
+    },
+    {
+     "name": "dried oregano",
+     "grams": 10.0
+    },
+    {
+     "name": "ground coriander",
+     "grams": 10.0
+    },
+    {
+     "name": "smoked paprika",
+     "grams": 10.0
+    },
+    {
+     "name": "vegetable oil",
+     "grams": 60.0
+    }
+   ],
+   "steps": [
+    "(5 min) Heat vegetable oil in a pan over the hob.",
+    "(5 min) Add ground coriander, smoked paprika, and dried oregano to the pan and stir-fry until fragrant.",
+    "(5 min) Add smoked tofu to the pan and stir-fry until golden brown.",
+    "(10 min) Add soy sauce, salt, and black pepper to the pan and stir-fry for 2 minutes.",
+    "(5 min) Combine cooked rice with the tofu mixture and microwave for 2 minutes to warm the rice.",
+    "(2 min) Serve hot and enjoy!"
+   ],
+   "kcal_per_person": 550.0,
+   "seconds": 6.229
+  },
+  "26": {
+   "name": "",
+   "title": "Spicy Beetroot and Chard Curry",
+   "ingredients": [
+    {
+     "name": "onion",
+     "grams": 110.0
+    },
+    {
+     "name": "garlic",
+     "grams": 40.0
+    },
+    {
+     "name": "tomato paste",
+     "grams": 250.0
+    },
+    {
+     "name": "chard",
+     "grams": 250.0
+    },
+    {
+     "name": "beetroot",
+     "grams": 120.0
+    },
+    {
+     "name": "cauliflower",
+     "grams": 600.0
+    },
+    {
+     "name": "fresh coriander",
+     "grams": 30.0
+    },
+    {
+     "name": "garam masala",
+     "grams": 10.0
+    },
+    {
+     "name": "turmeric",
+     "grams": 10.0
+    },
+    {
+     "name": "black pepper",
+     "grams": 10.0
+    },
+    {
+     "name": "olive oil",
+     "grams": 60.0
+    },
+    {
+     "name": "cherry tomato",
+     "grams": 45.0
+    },
+    {
+     "name": "basmati rice",
+     "grams": 200.0
+    }
+   ],
+   "steps": [
+    "Chop the onion, garlic, and cherry tomato into small pieces.",
+    "Heat olive oil in a large pan over medium heat and sauté until the onion is translucent (5 min).",
+    "Add the garlic, tomato paste, chard, beetroot, fresh coriander, garam masala, and turmeric to the pan. Cook for 5 min.",
+    "Add the cauliflower to the pan and cook for an additional 10 min or until tender.",
+    "Season with black pepper to taste and serve over basmati rice."
+   ],
+   "kcal_per_person": 420.0,
+   "seconds": 7.446
+  },
+  "27": {
+   "name": "",
+   "title": "Broccoli and Cherry Tomato Stir Fry",
+   "ingredients": [
+    {
+     "name": "broccoli",
+     "grams": 300.0
+    },
+    {
+     "name": "cherry tomato",
+     "grams": 45.0
+    },
+    {
+     "name": "garlic",
+     "grams": 40.0
+    },
+    {
+     "name": "spring onion",
+     "grams": 30.0
+    },
+    {
+     "name": "vegetable oil",
+     "grams": 10.0
+    },
+    {
+     "name": "salt",
+     "grams": 2.0
+    },
+    {
+     "name": "black pepper",
+     "grams": 1.0
+    }
+   ],
+   "steps": [
+    "Heat vegetable oil in a pan over medium heat (5 min)",
+    "Add garlic and sauté for 1 min (1 min)",
+    "Add broccoli and cook until tender (5 min)",
+    "Add cherry tomato and stir-fry for 2 min (2 min)",
+    "Season with salt and black pepper to taste (1 min)"
+   ],
+   "kcal_per_person": 320.0,
+   "seconds": 11.411
+  },
+  "28": {
+   "name": "",
+   "title": "Vegetarian Squash and Broccoli Bowl",
+   "ingredients": [
+    {
+     "name": "bread",
+     "grams": 120.0
+    },
+    {
+     "name": "bok choy",
+     "grams": 150.0
+    },
+    {
+     "name": "butternut squash",
+     "grams": 700.0
+    },
+    {
+     "name": "ricotta",
+     "grams": 250.0
+    },
+    {
+     "name": "onion",
+     "grams": 110.0
+    },
+    {
+     "name": "garlic",
+     "grams": 40.0
+    },
+    {
+     "name": "butter",
+     "grams": 60.0
+    },
+    {
+     "name": "broccoli",
+     "grams": 300.0
+    },
+    {
+     "name": "basmati rice",
+     "grams": 400.0
+    },
+    {
+     "name": "turmeric",
+     "grams": 10.0
+    },
+    {
+     "name": "cumin",
+     "grams": 10.0
+    },
+    {
+     "name": "chilli flakes",
+     "grams": 10.0
+    },
+    {
+     "name": "olive oil",
+     "grams": 60.0
+    }
+   ],
+   "steps": [
+    "bread the bread (2 min, 2)",
+    "Sauté the onion and garlic (5 min, 4)",
+    "Microwave the butternut squash (3 min, 1)",
+    "Steam the broccoli (3 min, 1)",
+    "Mash the butternut squash and mix with the steamed broccoli, and sautéed onion and garlic, then serve with toasted bread."
+   ],
+   "kcal_per_person": 420.0,
+   "seconds": 13.964
+  },
+  "29": {
+   "name": "",
+   "title": "Tofu and Rice Bowl",
+   "ingredients": [
+    {
+     "name": "firm tofu",
+     "grams": 280.0
+    },
+    {
+     "name": "basmati rice",
+     "grams": 400.0
+    },
+    {
+     "name": "canned tomatoes",
+     "grams": 400.0
+    },
+    {
+     "name": "soy sauce",
+     "grams": 60.0
+    },
+    {
+     "name": "chilli flakes",
+     "grams": 10.0
+    },
+    {
+     "name": "cinnamon",
+     "grams": 10.0
+    },
+    {
+     "name": "avocado",
+     "grams": 150.0
+    }
+   ],
+   "steps": [
+    "Heat vegetable oil on the hob over medium heat.",
+    "Add chilli flakes and cinnamon, stir for 1 min.",
+    "Pour in canned tomatoes, stir and bring to a simmer.",
+    "Add soy sauce, stir and cook for 5 min.",
+    "Cook basmati rice according to package instructions.",
+    "Cut firm tofu into small cubes and add to the tomato sauce, cook for 5 min."
+   ],
+   "kcal_per_person": 450.0,
+   "seconds": 13.518
+  }
+ },
+ "notes": {
+  "0": {
+   "found": {
+    "cabbage": 21,
+    "egg": 21,
+    "spinach": 1
+   },
+   "seconds": 1.112
+  },
+  "1": {
+   "found": {
+    "chickpeas": 3,
+    "tomato": 6,
+    "onion": 21,
+    "garlic": 30
+   },
+   "seconds": 1.368
+  },
+  "2": {
+   "found": {
+    "mushroom": 1,
+    "cheddar": 28,
+    "bread": 5
+   },
+   "seconds": 1.042
+  },
+  "3": {
+   "found": {
+    "potato": 30,
+    "cauliflower": 8,
+    "yogurt": 10,
+    "atta": null,
+    "paneer": 7
+   },
+   "seconds": 1.63
+  },
+  "4": {
+   "found": {
+    "cooked_rice": 1,
+    "egg": 21,
+    "soy_sauce": null,
+    "peas": null
+   },
+   "seconds": 1.387
+  },
+  "5": {
+   "found": {
+    "oats": null,
+    "banana": 1,
+    "butter": 45
+   },
+   "seconds": 1.033
+  },
+  "6": {
+   "found": {
+    "chicken_thigh": 0,
+    "basmati_rice": null,
+    "coconut_milk": 3,
+    "lime": 21
+   },
+   "seconds": 1.344
+  },
+  "7": {
+   "found": {
+    "red_lentils": null,
+    "carrot": 21,
+    "onion": 21,
+    "lemon": 21
+   },
+   "seconds": 1.35
+  },
+  "8": {
+   "found": {
+    "courgette": 2,
+    "aubergine": 7,
+    "red_pepper": 1
+   },
+   "seconds": 1.338
+  },
+  "9": {
+   "found": {
+    "firm_tofu": 4,
+    "bok_choy": 1,
+    "egg_noodles": null,
+    "sesame_oil": null
+   },
+   "seconds": 1.396
+  },
+  "10": {
+   "found": {
+    "salmon": 3,
+    "broccoli": 5,
+    "honey": null,
+    "ginger": 21
+   },
+   "seconds": 1.381
+  },
+  "11": {
+   "found": {
+    "apple": 0,
+    "walnuts": null,
+    "yogurt": 1
+   },
+   "seconds": 1.046
+  },
+  "12": {
+   "found": {
+    "okra": 4,
+    "tomato": 6,
+    "onion": 21,
+    "green_chilli": 10
+   },
+   "seconds": 1.339
+  },
+  "13": {
+   "found": {
+    "beef_mince": 2,
+    "kidney_beans": 3,
+    "canned_tomato": 4,
+    "cumin": null
+   },
+   "seconds": 1.394
+  },
+  "14": {
+   "found": {
+    "bread": 1,
+    "egg": 21,
+    "milk": 6,
+    "cinnamon": null
+   },
+   "seconds": 1.32
+  },
+  "15": {
+   "found": {
+    "avocado": 4,
+    "tortilla": 10,
+    "black_beans": 3,
+    "red_onion": 21
+   },
+   "seconds": 1.883
+  },
+  "16": {
+   "found": {
+    "potato": 30,
+    "leek": 10,
+    "butter": 45,
+    "cream": 3
+   },
+   "seconds": 1.363
+  },
+  "17": {
+   "found": {
+    "prawns": 2,
+    "rice_noodles": null,
+    "fish_sauce": null,
+    "peanuts": null
+   },
+   "seconds": 1.342
+  },
+  "18": {
+   "found": {
+    "kale": 1,
+    "sweet_potato": 21,
+    "tahini": null,
+    "chickpeas": 3
+   },
+   "seconds": 1.377
+  },
+  "19": {
+   "found": {
+    "cucumber": 6,
+    "tomato": 6,
+    "parsley": 6,
+    "bulgur": null,
+    "lemon": 21
+   },
+   "seconds": 1.67
+  },
+  "20": {
+   "found": {
+    "potato": 30,
+    "cauliflower": 8,
+    "peas": null
+   },
+   "seconds": 1.065
+  },
+  "21": {
+   "found": {
+    "berries": 0,
+    "yogurt": 10,
+    "oats": null
+   },
+   "seconds": 1.493
+  },
+  "22": {
+   "found": {
+    "flattened_rice": null,
+    "peanuts": null,
+    "curry_leaves": 10,
+    "onion": 21,
+    "mustard_seeds": null
+   },
+   "seconds": 1.665
+  },
+  "23": {
+   "found": {
+    "pasta": null,
+    "parmesan": 45,
+    "basil": 1,
+    "garlic": 30,
+    "olive_oil": null
+   },
+   "seconds": 1.678
+  },
+  "24": {
+   "found": {
+    "courgette": 6,
+    "ricotta": 5,
+    "lemon": 21
+   },
+   "seconds": 2.147
+  },
+  "25": {
+   "found": {
+    "milk": 1,
+    "egg": 21,
+    "cheddar": 28
+   },
+   "seconds": 1.041
+  },
+  "26": {
+   "found": {
+    "carrot": 21,
+    "coriander": 1,
+    "coconut_milk": 3,
+    "red_lentils": null
+   },
+   "seconds": 1.381
+  },
+  "27": {
+   "found": {
+    "spinach": 4,
+    "paneer": 7,
+    "cumin": null,
+    "ginger": 21,
+    "garlic": 30
+   },
+   "seconds": 1.662
+  },
+  "28": {
+   "found": {
+    "leek": 3,
+    "potato": 30,
+    "stock": null
+   },
+   "seconds": 1.079
+  },
+  "29": {
+   "found": {
+    "pork_mince": 0,
+    "egg_noodles": null,
+    "spring_onion": 6
+   },
+   "seconds": 1.386
+  },
+  "30": {
+   "found": {
+    "black_pepper": null,
+    "courgette": 6,
+    "couscous": null,
+    "feta": 12
+   },
+   "seconds": 1.419
+  },
+  "31": {
+   "found": {
+    "yogurt": 10,
+    "honey": null,
+    "oats": null,
+    "apple": 1
+   },
+   "seconds": 1.36
+  },
+  "32": {
+   "found": {
+    "chickpeas": 3,
+    "tomato": 6,
+    "onion": 21
+   },
+   "seconds": 1.062
+  },
+  "33": {
+   "found": {
+    "prawns": 2,
+    "garlic": 30,
+    "butter": 45,
+    "pasta": null,
+    "parsley": 1
+   },
+   "seconds": 1.685
+  },
+  "34": {
+   "found": {
+    "broccoli": 1,
+    "brown_rice": null,
+    "firm_tofu": 5
+   },
+   "seconds": 1.056
+  },
+  "35": {
+   "found": {
+    "cooked_rice": 1,
+    "cabbage": 21
+   },
+   "seconds": 0.731
+  },
+  "36": {
+   "found": {
+    "tuna": 2,
+    "sweetcorn": 5,
+    "mayonnaise": null,
+    "bread": 1
+   },
+   "seconds": 1.327
+  },
+  "37": {
+   "found": {
+    "cauliflower": 8,
+    "coconut_milk": 3,
+    "garam_masala": null
+   },
+   "seconds": 1.08
+  },
+  "38": {
+   "found": {
+    "banana": 1,
+    "peanut_butter": null,
+    "milk": 6
+   },
+   "seconds": 1.078
+  },
+  "39": {
+   "found": {
+    "black_beans": 3,
+    "avocado": 4,
+    "lime": 21,
+    "corn_tortilla": 14,
+    "green_chilli": 10
+   },
+   "seconds": 1.677
+  },
+  "40": {
+   "found": {
+    "celery": 1,
+    "onion": 21,
+    "carrot": 21,
+    "red_lentils": null
+   },
+   "seconds": 7.353
+  },
+  "41": {
+   "found": {
+    "feta": 12,
+    "cucumber": 6,
+    "olives": null,
+    "lettuce": 1
+   },
+   "seconds": 1.269
+  },
+  "42": {
+   "found": {
+    "aubergine": 1,
+    "tahini": null,
+    "lemon": 21
+   },
+   "seconds": 1.009
+  },
+  "43": {
+   "found": {
+    "milk": 1,
+    "cornflour": null,
+    "sugar": null,
+    "egg": 21
+   },
+   "seconds": 1.281
+  },
+  "44": {
+   "found": {
+    "radish": 0,
+    "carrot": 0,
+    "peas": null,
+    "atta": null
+   },
+   "seconds": 0.945
+  },
+  "45": {
+   "found": {
+    "chicken_breast": 2,
+    "broccoli": 5,
+    "egg_noodles": null
+   },
+   "seconds": 0.993
+  },
+  "46": {
+   "found": {
+    "avocado": 1,
+    "tortilla": 10,
+    "kidney_beans": null,
+    "cheddar": 28
+   },
+   "seconds": 1.31
+  },
+  "47": {
+   "found": {
+    "tomato": 1,
+    "bread": 1,
+    "garlic": 30,
+    "basil": 4
+   },
+   "seconds": 1.268
+  },
+  "48": {
+   "found": {
+    "apple": 5,
+    "oats": null,
+    "honey": null
+   },
+   "seconds": 0.999
+  },
+  "49": {
+   "found": {
+    "cream": 2,
+    "mushroom": 5,
+    "pasta": null,
+    "parmesan": 45
+   },
+   "seconds": 1.311
+  },
+  "50": {
+   "found": {
+    "potato": 1,
+    "egg": 21,
+    "spinach": 1
+   },
+   "seconds": 1.022
+  },
+  "51": {
+   "found": {
+    "paneer": 0,
+    "red_pepper": 8,
+    "onion": 21,
+    "tomato": 6
+   },
+   "seconds": 1.276
+  },
+  "52": {
+   "found": {
+    "black_beans": null,
+    "sweetcorn": 5,
+    "basmati_rice": null,
+    "lime": 21
+   },
+   "seconds": 1.721
+  },
+  "53": {
+   "found": {
+    "cabbage": 2,
+    "carrot": 21,
+    "peanuts": null
+   },
+   "seconds": 1.003
+  },
+  "54": {
+   "found": {
+    "bok_choy": 5,
+    "firm_tofu": 5,
+    "ginger": 21,
+    "brown_rice": null
+   },
+   "seconds": 1.302
+  },
+  "55": {
+   "found": {
+    "olive_oil": null,
+    "leek": 10,
+    "potato": 30
+   },
+   "seconds": 1.017
+  }
+ }
+}

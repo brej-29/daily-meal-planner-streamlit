@@ -1,144 +1,139 @@
 <div align="center">
-  <h1>🥗 Daily Meal Planner</h1>
-  <p><i>Generate healthy, web-styled daily meal plans with images and narration — powered by Streamlit & OpenAI</i></p>
-</div>
 
-<br>
+# dabba
 
-<div align="center">
-  <a href="https://github.com/brej-29/daily-meal-planner-streamlit">
-    <img alt="Last Commit" src="https://img.shields.io/github/last-commit/brej-29/daily-meal-planner-streamlit">
-  </a>
-  <img alt="Language" src="https://img.shields.io/badge/Language-Python-blue">
-  <img alt="Framework" src="https://img.shields.io/badge/Framework-Streamlit-ff4b4b">
-  <img alt="API" src="https://img.shields.io/badge/API-OpenAI-orange">
-  <img alt="Libraries" src="https://img.shields.io/badge/Libraries-Requests%20%7C%20Pillow%20%7C%20BeautifulSoup%20%7C%20lxml-brightgreen">
-  <img alt="License" src="https://img.shields.io/badge/License-MIT-black">
-</div>
+**Dinner from what you already have.**
 
-<div align="center">
-  <br>
-  <b>Built with the tools and technologies:</b>
-  <br><br>
-  <code>Python</code> | <code>Streamlit</code> | <code>OpenAI</code> | <code>Requests</code> | <code>Pillow</code> | <code>BeautifulSoup</code> | <code>lxml</code>
+Tell it what is in the kitchen. It finds dinner in it, starting with whatever is about to turn,
+and never with something someone at the table cannot eat.
+
+`Python` · `Streamlit 1.68` · `no API key needed` · `optional AI: Ollama, LM Studio, OmniRoute or your own cloud key`
+
+<img src="docs/kitchen.png" alt="The kitchen page: a headline about cooked rice on its last day, next to a painted bowl" width="900">
+
 </div>
 
 ---
 
-## **Screenshot**
+## The problem
 
-<img width="1915" height="921" alt="image" src="https://github.com/user-attachments/assets/96461c50-526f-43bd-951d-f6caad31b2a2" />
+| What the evidence says | Source |
+|---|---|
+| Homes throw away 631 million tonnes of food a year, 60% of all food wasted | [UNEP Food Waste Index, 2024](https://www.unep.org/resources/publication/food-waste-index-report-2024) |
+| In the UK, nearly 40% of the edible food binned at home simply was not used in time. It costs a family of four about £1,000 a year | [WRAP, 2025](https://www.wrap.ngo/resources/report/household-food-and-drink-waste-united-kingdom-2021-22) |
+| People can change: simple planning help cut household food waste by 31% in a randomised trial (54 homes against 58) | [van der Werf and others](https://doi.org/10.1177/0013916519875180) |
+| Asking a chatbot is not safe enough: ChatGPT put almond milk in a nut-free menu | [Niszczota and Rybicka, 2023](https://pubmed.ncbi.nlm.nih.gov/37269717/) |
+| Chatbots also miss calorie targets: over half of Gemini's plans were more than 20% off | [Nutrients, 2025](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11768065/) |
 
+Recipe sites start from a dish and send you shopping. Dabba starts from the shelf.
 
-<img width="1919" height="928" alt="image" src="https://github.com/user-attachments/assets/869f4a05-bb58-464a-bae7-169b0cce1f8d" />
+## What it does
 
+| Page | What you get |
+|---|---|
+| **Kitchen** | Type "half a cabbage, 3 eggs, spinach that's going off". It becomes a shelf with dates, and the best thing to cook right now |
+| **Any dish** | Swaps worked out and explained, what was left out and why, amounts for your table, tappable step timers, food-safety notes |
+| **Tiffin** | One to seven days packed at once: each day a stack of tins, with the shortest shopping list that fills them |
+| **Cookbook** | 95 dishes from 16 cuisines, sorted by how close they are to your table, and the reason each other one is left out |
+| **Why** | The evidence, the benchmark and the limits, inside the app |
 
-<img width="1919" height="922" alt="image" src="https://github.com/user-attachments/assets/0da6deff-f139-4999-902a-ca360a3f6b13" />
+You can filter by allergy (14 of them), diet (Jain, vegan, eggless and more), foods somebody hates, tools, time, difficulty, cuisine, number of people, calories, and how much shopping you are willing to do: none, a few bits, or any.
 
----
+**It improvises.** When no recipe fits, 13 cook's formulas (fried rice, curry, soup, frittata, traybake and so on) are filled from your shelf. No AI involved.
 
-## **Table of Contents**
-* [Overview](#overview)
-* [Features](#features)
-* [Getting Started](#getting-started)
-    * [Project Structure](#project-structure)
-    * [Prerequisites](#prerequisites)
-    * [Installation](#installation)
-    * [Configuration](#configuration)
-    * [Usage](#usage)
-* [License](#license)
-* [Contact](#contact)
+**Every picture is painted by code from the real ingredient list**, so swapping spinach for kale changes the plate. There are no image files and nothing to download.
 
----
+## Where AI comes in, and where it does not
 
-## **Overview**
+| Job | Without AI | With a model connected |
+|---|---|---|
+| Reading your notes | Built-in reader | Copes better with slang and odd phrasing |
+| Choosing dishes, planning, swaps, shopping | Rules | Rules |
+| **Allergies, diets and tools** | **Rules** | **Rules. A model is never asked whether something is safe** |
+| Calories | Added up from USDA data | The same. A model's own number is shown only to compare |
+| Inventing a dish | 13 formulas | Writes a new one, which is rejected unless it passes every check |
+| Questions while cooking | Not available | Answers about the dish you have open |
 
-Daily Meal Planner is an interactive Streamlit application that generates professional, web-styled daily meal plans (Breakfast, Lunch, Dinner) from user-provided ingredients and calorie targets. The app renders clean HTML fragments, generates optional dish images, and produces text-to-speech narration for each meal. It also persists generated images in session so your gallery remains visible while you continue exploring plans.
+## Does it work?
 
-<br>
+| Clean dinners, out of 30 homes | On its own | In Dabba |
+|---|---|---|
+| Llama 3.2 3B, laptop | 9 | **26** |
+| Qwen 2.5 7B, laptop | 6 | **21** |
+| gpt-oss 20B, cloud | 13 | **25** |
+| gpt-oss 120B, cloud | 27 | **30** |
+| Dabba, no AI | | **27** |
 
-### **Project Highlights**
+A dinner is clean if a separate checker finds no allergen, nothing against the diet, no food or tool the home lacks and no absurd amounts. Every dinner Dabba lost in this table was one it refused to give, not an unsafe one.
 
-- **Web-Style Rendering:** Clean HTML fragment output (no full-page boilerplate) displayed safely in-app.
-- **TTS Narration:** Convert any selected meal into MP3 narration.
-- **Image Generation:** Create dish images and keep them in an in-app gallery.
-- **Session Persistence:** Previously generated images remain visible during new actions.
-- **Secure Secrets:** Use Streamlit Secrets for your OpenAI API key (no keys committed).
+- **Where it helps most:** small models that run offline. The largest model was already careful: on its own it matched Dabba without AI, 27 of 30.
+- **Waste:** in a simulation of 100 homes, planning by date threw away 22% less food than picking any dish they could make.
+- **Coverage:** 125 of 150 random homes get a dinner without shopping. The cookbook alone manages 96.
+- **Weak spot:** without AI, the note reader caught only 6 of 11 "use this soon" hints in notes it had never seen. You can tap any food to set its date.
 
----
+The homes are invented, the sample is small, and the recipes were checked by rules rather than cooked in a test kitchen. More in [docs/BENCHMARK.md](docs/BENCHMARK.md).
 
-## **Features**
+## Run it
 
-- Generate daily meal plans from a comma-separated ingredient list.
-- Enforce calorie ceilings per day (configurable).
-- Professional HTML fragment rendering for a polished, website-like presentation.
-- Extract clean, human-readable text from HTML for narration (no CSS/boilerplate readouts).
-- Generate and download dish images; images persist via session state.
-- Download narrated MP3 for any selected meal.
+Needs Python 3.12 or newer and [uv](https://docs.astral.sh/uv/).
 
----
+```bash
+git clone https://github.com/brej-29/daily-meal-planner-streamlit
+cd daily-meal-planner-streamlit
+uv venv --python 3.12 && uv pip install -r requirements.txt
+uv run --no-project streamlit run app.py
+```
 
-## **Getting Started**
+That is all. It works offline from here, and your kitchen is kept in one file on your computer. There is no login, so other computers are turned away. To open it from your phone at home, start it with `DABBA_LAN=1`. Anyone on your Wi-Fi can then use it and change its AI settings, so only do that on a network you trust.
 
-Follow these steps to set up and run the project locally.
+**Optional AI.** Press *AI helper* in the app and pick where the model runs:
 
-### **Project Structure**
+| Choice | Needs |
+|---|---|
+| Ollama | `ollama pull llama3.2:3b`, about 2 GB. Free and offline |
+| LM Studio | Its local server switched on |
+| OmniRoute or any OpenAI-compatible gateway | The address, and a key if it has one. Or set `DABBA_BASE_URL`, `DABBA_API_KEY` and `DABBA_MODEL` |
+| OpenAI, Gemini, Groq, OpenRouter | Your own key |
 
-    meal-planner/
-    ├─ app.py
-    ├─ services/
-    │  └─ openai_ops.py
-    ├─ .streamlit/
-    │  └─ secrets.toml           # contains your OPENAI_API_KEY (not committed)
-    ├─ requirements.txt
-    ├─ LICENSE                   # MIT License
-    └─ README.md
+## Put it online (Streamlit Community Cloud)
 
-### **Prerequisites**
-- Python 3.9+ recommended
-- An OpenAI API key
+1. Go to [share.streamlit.io](https://share.streamlit.io), choose this repository, set the main file to `app.py` and, under advanced settings, Python 3.12 or newer.
+2. Deploy. **Add no secrets**: it needs none.
 
-### **Installation**
-1) Navigate to your project folder and (optionally) create a virtual environment.
+It notices that it is hosted and changes how it behaves:
 
-        python -m venv .venv
-        # Windows:
-        .venv\Scripts\activate
-        # macOS/Linux:
-        source .venv/bin/activate
+- A visitor's kitchen stays in their own browser. Nothing is written on the server.
+- Only fixed cloud providers are offered, with the visitor's own key. A key lives in that session and is never stored.
+- Custom addresses are switched off, so nobody can point your server at a private network.
+- Any key in the server's environment is ignored, so visitors cannot spend it.
 
-2) Install dependencies.
+To try that mode at home: set `DABBA_HOSTED=1`.
 
-        pip install -r requirements.txt
+## How it is built
 
-### **Configuration**
-1) Create `.streamlit/secrets.toml` (the folder and file may not exist by default).
+```
+app.py               page setup and routing
+dabba/engine.py      what can be cooked, swapped, skipped and bought. No model anywhere in it
+dabba/improvise.py   cook's formulas filled from the shelf
+dabba/pantry.py      reads plain-language notes and wishes
+dabba/ai.py          optional helper, and the gate every invented dish must pass
+dabba/catalog.py     loads the foods and recipes in dabba/data
+dabba/store.py       one small file per kitchen, cleaned on every load
+dabba/ui/            the look, and plate.js, which paints the food
+bench/               benchmark, its independent judge, every raw answer
+```
 
-        OPENAI_API_KEY = "sk-...your-key..."
+```bash
+uv pip install pytest && uv run --no-project pytest      # the test suite
+uv run --no-project python -m bench.score                # score the saved answers again
+```
 
-2) Confirm that `app.py` reads from `st.secrets["OPENAI_API_KEY"]` (already wired).
+## Limits
 
-3) Ensure you have **not** committed any secrets; `.streamlit/` stays local when you push to GitHub.
+- It cannot read a label. With an allergy, check every packet. Do not rely on any app for a severe one.
+- It knows about 170 foods. Others are reported as unknown, never guessed.
+- Use-by dates are estimates until you set them.
 
-### **Usage**
-1) Run the Streamlit app.
+## Credits
 
-        streamlit run app.py
-
-2) In the sidebar, set your daily kcal target and other generation preferences.
-
-3) Enter ingredients (comma-separated) and generate your meal plan.
-
-4) Use the **Images** section to generate dish images; images persist in the in-app gallery.
-
-5) Use **Text-to-Speech** to create MP3 narration for any meal and download it.
-
----
-
-## **License**
-This project is licensed under the MIT License. See the `LICENSE` file for details.
-
----
-
-## **Contact**
-For questions or feedback, connect with me on [LinkedIn](https://www.linkedin.com/in/brejesh-balakrishnan-7855051b9/)
+Nutrition: [USDA FoodData Central](https://fdc.nal.usda.gov/), SR Legacy, public domain. Fonts: Shrikhand and Anek Latin, SIL Open Font License. Code: [MIT](LICENSE).
