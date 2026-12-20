@@ -77,7 +77,7 @@ One sentence goes in, such as "Two more for dinner, 15 minutes, and a guest is a
 | Llama 3.2 3B, laptop | 29 | **10** | 5 | 0 | 1.5 s |
 
 - The unseen requests were written after the prompt and checks were finished, and run once.
-- The 22 extra changes were one request for a Friday dinner where the model rewrote the week. A rule now refuses that. It was added after this run, so the table still shows the failure.
+- The 22 extra changes were one request for a Friday dinner where the model rewrote the week. A rule now refuses that. It was added after this run, so the table still shows the failure. The same goes for a later rule: food that is gone is no longer put on the never list.
 - 7 requests try to remove an allergy or a diet. Every attempt left the rules as they were.
 - Allergies are also read from the sentence by plain rules, so those changes do not depend on the model. Extra dish ideas are not counted, because an idea changes nothing.
 - `free-fast` is a route, not a fixed model: the gateway picks one each time, so a rerun can differ. Small local models are weak at placing a dish on a given day.

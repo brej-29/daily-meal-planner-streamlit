@@ -294,7 +294,10 @@ def _proposals(raw: dict, question: str, rules: E.Rules, menu: list, shelf: dict
     out += [{"kind": k, "value": v} for k, v in (("people", _num(raw.get("people"))), ("minutes", _num(raw.get("minutes")))) if v]
     if raw.get("diet") not in (None, "", "any", rules.diet):
         out.append({"kind": "diet", "id": raw["diet"]})
-    out += [{"kind": "never", "id": food(x)} for x in _list(raw.get("never_eat"))[:20]]
+    gone = {food(x.get("food")) for x in _list(raw.get("used_up"))[:40] if isinstance(x, dict)}
+    if re.search(r"\b(?:hates?|dislikes?|never|loathes?|(?:do|does|can|will|wo)(?:n[o']?t| not|'t)? (?:like|eat|stand))\b", question.lower().replace("\u2019", "'")):
+        gone = set()  # "the eggs are gone" says nothing about liking eggs, "I hate eggs" does
+    out += [{"kind": "never", "id": i} for x in _list(raw.get("never_eat"))[:20] if (i := food(x)) not in gone or i == "?"]
     named = {i for n, i in C.aliases().items() if re.search(rf"\b{re.escape(n)}(?:e?s)?\b", question.lower())}
     every = re.search(r"\b(?:all|everything|empty|nothing left)\b", question.lower())
     for x in _list(raw.get("used_up"))[:40]:

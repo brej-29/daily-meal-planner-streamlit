@@ -173,6 +173,15 @@ def test_reply_never_points_at_dish_numbers(monkeypatch):
         assert ai.talk(CFG, S.blank(), DAY, "Dinner?")["reply"] == shown
 
 
+def test_food_that_is_gone_is_not_food_they_hate(monkeypatch):
+    doc = S.blank()
+    doc["shelf"] = {"egg": {"g": 180, "by": None}}
+    monkeypatch.setattr(ai, "ask_json", lambda *a, **k: {"reply": "", "never_eat": ["eggs"], "used_up": [{"food": "eggs", "grams": 0}]})
+    kinds = lambda q: [a["kind"] for a in ai.talk(CFG, doc, DAY, q)["actions"]]
+    assert [k for k in kinds("4 of us tonight, one has a nut allergy, and the eggs are gone") if k != "allergy"] == ["remove_food"]
+    assert kinds("I hate eggs, so I threw the eggs out") == ["never", "remove_food"]
+
+
 def test_form_becomes_checked_actions(monkeypatch):
     doc = S.blank()
     doc["shelf"].update(egg={"g": 300, "by": None}, potato={"g": 400, "by": None})
